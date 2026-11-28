@@ -1,0 +1,171 @@
+table Sales
+	lineageTag: e409131d-8c7c-419f-842a-fdf3409aed43
+
+	measure 'Total Revenue' = SUM(Sales[Sales])
+		formatString: $#,##0.00
+		lineageTag: de5b7d05-a42d-47d9-b3ea-fe1413f9eddf
+
+	measure 'Total Profit' = SUM(Sales[Profit])
+		formatString: $#,##0.00
+		lineageTag: dab8e8c1-7f6e-4014-820d-02a6725adb28
+
+	measure 'Profit Margin' = DIVIDE([Total Profit], [Total Revenue])
+		formatString: 0.00%
+		lineageTag: 4096e682-8010-48ef-8b62-fa7020f76ea6
+
+	measure Orders = DISTINCTCOUNT(Sales[Order_ID])
+		formatString: #,##0
+		lineageTag: 0918752a-7d41-4e19-b2ff-de5047014b98
+
+	measure 'Average Order Value' = DIVIDE([Total Revenue], [Orders])
+		formatString: $#,##0.00
+		lineageTag: afef08ed-27a6-44e7-95e4-d878575daf30
+
+	measure 'Units Sold' = SUM(Sales[Quantity])
+		formatString: #,##0
+		lineageTag: 8b4e3632-0ce0-429e-abf5-e33704a3082c
+
+	column 'Order_ID'
+		dataType: string
+		lineageTag: 1d070fef-6b55-4f74-9d19-04a81086d5c3
+		summarizeBy: none
+		sourceColumn: Order_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order_Date'
+		dataType: dateTime
+		lineageTag: b703d7ec-6f4f-4189-91ac-7dd66d629145
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: Order_Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer_ID'
+		dataType: string
+		lineageTag: 73e4a6b2-6b94-4451-9b23-64dadf401b29
+		summarizeBy: none
+		sourceColumn: Customer_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer_Name'
+		dataType: string
+		lineageTag: 1ced6d9f-642e-4c5a-8f45-b68298b43ce4
+		summarizeBy: none
+		sourceColumn: Customer_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product'
+		dataType: string
+		lineageTag: 7096c426-298e-4ce2-badc-d679f92f1aa2
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Category'
+		dataType: string
+		lineageTag: cd653ffe-2f9f-422d-9cc1-9b5003710547
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region'
+		dataType: string
+		lineageTag: 1ab30855-6a3d-477c-affd-1ff7dd6cbf9a
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'City'
+		dataType: string
+		lineageTag: 8449226a-28f1-480c-8b7d-ba0f19d9cbd5
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quantity'
+		dataType: int64
+		lineageTag: c1c24e13-b0bc-4ddf-ae0b-bcb98229009c
+		formatString: #,##0
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit_Price'
+		dataType: decimal
+		lineageTag: fcdeb9f7-3cd7-4f23-a9b5-6d0487b3dc7e
+		formatString: $#,##0.00
+		summarizeBy: sum
+		sourceColumn: Unit_Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales'
+		dataType: decimal
+		lineageTag: cf1ad999-4796-4f7a-8210-9eb18e05fe82
+		formatString: $#,##0.00
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost'
+		dataType: decimal
+		lineageTag: 964e1c16-096c-4a10-a97d-fcefeab52e09
+		formatString: $#,##0.00
+		summarizeBy: sum
+		sourceColumn: Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Profit'
+		dataType: decimal
+		lineageTag: c71e061c-faf2-42a5-b05b-e972a34cf33f
+		formatString: $#,##0.00
+		summarizeBy: sum
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Payment_Mode'
+		dataType: string
+		lineageTag: 80f777d7-dea8-42bc-9098-d84a41e42051
+		summarizeBy: none
+		sourceColumn: Payment_Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year Month'
+		dataType: string
+		lineageTag: e91db420-67b2-4778-a20a-dafbdafe6b02
+		summarizeBy: none
+		sourceColumn: Year Month
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Sales = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents("C:\Users\harsh\OneDrive\Desktop\sales_project\sales_data.csv"), [Delimiter=",", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
+			        {"Order_ID", type text}, {"Order_Date", type date},
+			        {"Customer_ID", type text}, {"Customer_Name", type text},
+			        {"Product", type text}, {"Category", type text},
+			        {"Region", type text}, {"City", type text},
+			        {"Quantity", Int64.Type}, {"Unit_Price", Currency.Type},
+			        {"Sales", Currency.Type}, {"Cost", Currency.Type},
+			        {"Profit", Currency.Type}, {"Payment_Mode", type text}
+			    }),
+			    AddedYearMonth = Table.AddColumn(ChangedTypes, "Year Month", each Date.ToText([Order_Date], "yyyy-MM"), type text)
+			in
+			    AddedYearMonth

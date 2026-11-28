@@ -1,0 +1,1501 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Product,Category,Region,City,Quantity,Unit_Price,Sales,Cost,Profit,Payment_Mode
+ORD-000001,2024-03-06,CUST-0095,Skyler Ross,Office Chair,Furniture,Central,Chicago,3,331.81,995.43,637.13,358.3,Bank Transfer
+ORD-000002,2025-05-11,CUST-0028,Morgan Diaz,Coffee Maker,Appliances,East,Philadelphia,2,152.97,305.94,193.04,112.9,Cash
+ORD-000003,2025-05-25,CUST-0031,Harper Price,Pen Set,Office Supplies,Central,Minneapolis,4,16.3,65.2,22.7,42.5,Credit Card
+ORD-000004,2024-03-11,CUST-0200,Taylor Hayes,Monitor,Electronics,West,San Francisco,4,248.16,992.64,708.36,284.28,Bank Transfer
+ORD-000005,2025-03-18,CUST-0130,Taylor Ward,Pen Set,Office Supplies,South,Miami,2,20.17,40.34,14.39,25.95,Cash
+ORD-000006,2024-11-17,CUST-0046,Elliot Kelly,Keyboard,Electronics,West,Seattle,1,131.82,131.82,71.18,60.64,Cash
+ORD-000007,2025-08-27,CUST-0098,Rowan Bell,Keyboard,Electronics,Central,St. Louis,2,112.82,225.64,127.62,98.02,Bank Transfer
+ORD-000008,2024-12-02,CUST-0214,Sage Gray,Monitor,Electronics,South,Atlanta,1,470.71,470.71,320.15,150.56,Debit Card
+ORD-000009,2024-12-05,CUST-0249,Morgan James,Headphones,Electronics,East,Baltimore,1,164.24,164.24,96.78,67.46,Credit Card
+ORD-000010,2025-07-16,CUST-0184,Drew Parker,Standing Desk,Furniture,West,San Francisco,2,694.67,1389.34,1051.09,338.25,Cash
+ORD-000011,2024-12-26,CUST-0166,Rowan Diaz,Standing Desk,Furniture,East,Philadelphia,6,723.64,4341.84,2942.5,1399.34,Debit Card
+ORD-000012,2024-12-08,CUST-0149,Cameron Bell,Stapler,Office Supplies,West,Phoenix,5,23.65,118.25,51.76,66.49,Bank Transfer
+ORD-000013,2024-01-13,CUST-0010,Taylor Bennett,Blender,Appliances,Central,Minneapolis,3,138.42,415.26,262.37,152.89,Credit Card
+ORD-000014,2024-08-02,CUST-0203,Skyler James,Notebook,Office Supplies,South,Houston,3,6.01,18.03,6.9,11.13,Digital Wallet
+ORD-000015,2024-01-12,CUST-0025,Parker Reed,Headphones,Electronics,South,Houston,7,247.2,1730.4,968.27,762.13,Bank Transfer
+ORD-000016,2024-03-27,CUST-0146,Jordan Bailey,Desk Lamp,Furniture,Central,Detroit,1,38.86,38.86,20.01,18.85,Digital Wallet
+ORD-000017,2025-06-09,CUST-0060,Harper Price,Notebook,Office Supplies,South,Miami,2,5.52,11.04,4.18,6.86,Bank Transfer
+ORD-000018,2024-09-13,CUST-0010,Taylor Bennett,Stapler,Office Supplies,West,Phoenix,1,16.57,16.57,6.85,9.72,Debit Card
+ORD-000019,2025-01-11,CUST-0071,Emerson Brooks,Pen Set,Office Supplies,West,Los Angeles,2,14.47,28.94,10.51,18.43,Digital Wallet
+ORD-000020,2025-11-29,CUST-0137,Morgan Cook,Blender,Appliances,South,Atlanta,7,131.69,921.83,576.53,345.3,Cash
+ORD-000021,2024-11-21,CUST-0170,Reese Morgan,Standing Desk,Furniture,South,Houston,1,892.87,892.87,670.91,221.96,Bank Transfer
+ORD-000022,2025-06-24,CUST-0134,Casey Bailey,Desk Lamp,Furniture,East,Boston,6,93.43,560.58,275.02,285.56,Debit Card
+ORD-000023,2025-03-15,CUST-0131,Skyler Diaz,Pen Set,Office Supplies,Central,St. Louis,2,18.25,36.5,12.42,24.08,Debit Card
+ORD-000024,2025-07-26,CUST-0174,Drew Diaz,Standing Desk,Furniture,South,Houston,8,510.88,4087.04,2983.36,1103.68,Debit Card
+ORD-000025,2025-09-13,CUST-0142,Sage Carter,Coffee Maker,Appliances,Central,Chicago,4,67.97,271.88,174.96,96.92,Credit Card
+ORD-000026,2024-10-14,CUST-0203,Skyler James,Office Chair,Furniture,Central,Detroit,1,466.35,466.35,314.92,151.43,Cash
+ORD-000027,2024-06-21,CUST-0048,Drew Price,Coffee Maker,Appliances,East,Baltimore,4,163.99,655.96,402.49,253.47,Digital Wallet
+ORD-000028,2024-01-30,CUST-0077,Logan Bell,Keyboard,Electronics,South,Miami,5,39.26,196.3,110.3,86.0,Debit Card
+ORD-000029,2024-11-28,CUST-0038,Emerson Diaz,Coffee Maker,Appliances,East,Philadelphia,2,55.18,110.36,67.22,43.14,Bank Transfer
+ORD-000030,2024-01-29,CUST-0042,Elliot Turner,Pen Set,Office Supplies,Central,Detroit,5,5.62,28.1,10.03,18.07,Debit Card
+ORD-000031,2024-09-03,CUST-0058,Skyler Ward,Stapler,Office Supplies,West,Phoenix,1,9.49,9.49,4.22,5.27,Cash
+ORD-000032,2025-04-15,CUST-0220,Parker Morgan,Standing Desk,Furniture,Central,St. Louis,7,662.78,4639.46,3316.55,1322.91,Credit Card
+ORD-000033,2024-08-04,CUST-0190,Riley Hayes,Keyboard,Electronics,East,Boston,4,79.86,319.44,179.47,139.97,Credit Card
+ORD-000034,2024-06-25,CUST-0053,Jamie Price,Stapler,Office Supplies,West,Los Angeles,1,26.86,26.86,11.94,14.92,Digital Wallet
+ORD-000035,2024-05-28,CUST-0166,Rowan Diaz,Stapler,Office Supplies,South,Miami,2,14.03,28.06,11.09,16.97,Bank Transfer
+ORD-000036,2024-12-28,CUST-0125,Elliot Ward,Headphones,Electronics,East,Baltimore,4,160.92,643.68,394.38,249.3,Cash
+ORD-000037,2025-09-15,CUST-0163,Jordan Kelly,Printer Paper,Office Supplies,East,Philadelphia,6,13.71,82.26,37.05,45.21,Credit Card
+ORD-000038,2025-04-17,CUST-0120,Casey Price,Standing Desk,Furniture,East,New York,4,449.93,1799.72,1230.57,569.15,Credit Card
+ORD-000039,2025-06-24,CUST-0237,Casey Ross,Notebook,Office Supplies,East,Baltimore,2,8.63,17.26,6.62,10.64,Digital Wallet
+ORD-000040,2025-05-05,CUST-0139,Logan Brooks,Laptop,Electronics,Central,Chicago,5,757.46,3787.3,2814.12,973.18,Debit Card
+ORD-000041,2025-07-01,CUST-0221,Casey Reed,Office Chair,Furniture,East,New York,7,387.1,2709.7,1696.36,1013.34,Bank Transfer
+ORD-000042,2024-06-05,CUST-0079,Sage Flores,Notebook,Office Supplies,Central,St. Louis,2,11.02,22.04,8.57,13.47,Debit Card
+ORD-000043,2025-06-10,CUST-0221,Casey Reed,Standing Desk,Furniture,West,San Francisco,1,419.5,419.5,290.6,128.9,Credit Card
+ORD-000044,2025-08-25,CUST-0122,Parker Ross,Printer Paper,Office Supplies,West,Phoenix,2,5.21,10.42,5.05,5.37,Credit Card
+ORD-000045,2025-06-26,CUST-0120,Casey Price,Blender,Appliances,Central,St. Louis,2,168.81,337.62,198.05,139.57,Digital Wallet
+ORD-000046,2024-01-27,CUST-0091,Taylor Morgan,Printer Paper,Office Supplies,Central,Detroit,6,6.59,39.54,17.9,21.64,Digital Wallet
+ORD-000047,2024-03-18,CUST-0142,Sage Carter,Headphones,Electronics,West,Phoenix,2,59.99,119.98,66.3,53.68,Cash
+ORD-000048,2024-01-06,CUST-0063,Taylor Price,Keyboard,Electronics,East,Philadelphia,1,149.06,149.06,82.23,66.83,Credit Card
+ORD-000049,2024-09-18,CUST-0043,Cameron Turner,Laptop,Electronics,Central,Chicago,3,1154.71,3464.13,2770.97,693.16,Cash
+ORD-000050,2025-07-16,CUST-0171,Parker Parker,Laptop,Electronics,South,Dallas,6,1433.06,8598.36,6862.74,1735.62,Debit Card
+ORD-000051,2025-10-28,CUST-0167,Morgan Bailey,Notebook,Office Supplies,East,Boston,2,4.1,8.2,2.95,5.25,Credit Card
+ORD-000052,2024-10-20,CUST-0159,Morgan Turner,Stapler,Office Supplies,East,Boston,2,11.71,23.42,10.29,13.13,Digital Wallet
+ORD-000053,2025-10-12,CUST-0133,Avery Bailey,Printer Paper,Office Supplies,Central,St. Louis,2,5.69,11.38,5.14,6.24,Cash
+ORD-000054,2024-03-30,CUST-0063,Taylor Price,Laptop,Electronics,East,Boston,2,1094.71,2189.42,1695.68,493.74,Debit Card
+ORD-000055,2024-08-30,CUST-0043,Cameron Turner,Pen Set,Office Supplies,Central,Detroit,2,10.07,20.14,6.86,13.28,Cash
+ORD-000056,2024-04-04,CUST-0005,Sage Diaz,Standing Desk,Furniture,East,Boston,4,343.39,1373.56,1041.21,332.35,Cash
+ORD-000057,2025-12-11,CUST-0039,Elliot Carter,Stapler,Office Supplies,South,Miami,1,18.1,18.1,7.27,10.83,Credit Card
+ORD-000058,2025-12-15,CUST-0128,Morgan Brooks,Stapler,Office Supplies,West,Los Angeles,3,13.45,40.35,17.85,22.5,Digital Wallet
+ORD-000059,2024-01-22,CUST-0167,Morgan Bailey,Office Chair,Furniture,Central,Detroit,1,434.74,434.74,302.19,132.55,Bank Transfer
+ORD-000060,2025-06-28,CUST-0003,Morgan Flores,Laptop,Electronics,South,Dallas,6,790.42,4742.52,3680.6,1061.92,Debit Card
+ORD-000061,2025-11-11,CUST-0121,Rowan Gray,Blender,Appliances,Central,Chicago,3,114.4,343.2,209.93,133.27,Credit Card
+ORD-000062,2024-05-10,CUST-0002,Harper James,Printer Paper,Office Supplies,South,Atlanta,1,17.22,17.22,7.47,9.75,Debit Card
+ORD-000063,2025-01-25,CUST-0163,Jordan Kelly,Stapler,Office Supplies,East,Philadelphia,2,8.67,17.34,7.04,10.3,Cash
+ORD-000064,2024-03-10,CUST-0217,Parker Carter,Desk Lamp,Furniture,South,Atlanta,2,52.19,104.38,57.14,47.24,Bank Transfer
+ORD-000065,2025-04-01,CUST-0190,Riley Hayes,Printer Paper,Office Supplies,West,Los Angeles,2,16.18,32.36,15.45,16.91,Digital Wallet
+ORD-000066,2025-07-15,CUST-0008,Rowan Flores,Keyboard,Electronics,Central,St. Louis,7,70.64,494.48,287.59,206.89,Debit Card
+ORD-000067,2025-12-09,CUST-0171,Parker Parker,Standing Desk,Furniture,Central,Minneapolis,4,407.1,1628.4,1120.17,508.23,Digital Wallet
+ORD-000068,2025-02-08,CUST-0054,Elliot Ward,Printer Paper,Office Supplies,South,Atlanta,6,12.0,72.0,32.64,39.36,Bank Transfer
+ORD-000069,2025-04-08,CUST-0063,Taylor Price,Headphones,Electronics,South,Houston,1,174.77,174.77,97.66,77.11,Cash
+ORD-000070,2025-11-17,CUST-0149,Cameron Bell,Headphones,Electronics,West,Seattle,7,178.18,1247.26,739.12,508.14,Credit Card
+ORD-000071,2025-09-02,CUST-0132,Sage Hayes,Standing Desk,Furniture,South,Atlanta,5,404.53,2022.65,1489.72,532.93,Digital Wallet
+ORD-000072,2025-06-02,CUST-0090,Morgan Kelly,Standing Desk,Furniture,West,Phoenix,2,268.64,537.28,388.03,149.25,Digital Wallet
+ORD-000073,2025-01-07,CUST-0219,Reese James,Blender,Appliances,Central,Chicago,3,95.44,286.32,179.29,107.03,Credit Card
+ORD-000074,2024-08-29,CUST-0056,Parker Turner,Headphones,Electronics,West,Phoenix,3,141.4,424.2,255.31,168.89,Digital Wallet
+ORD-000075,2024-07-13,CUST-0096,Rowan Cooper,Laptop,Electronics,East,Baltimore,7,743.54,5204.78,4009.82,1194.96,Digital Wallet
+ORD-000076,2024-12-21,CUST-0163,Jordan Kelly,Pen Set,Office Supplies,East,New York,2,9.78,19.56,7.17,12.39,Credit Card
+ORD-000077,2024-12-15,CUST-0169,Quinn Ross,Headphones,Electronics,West,San Francisco,3,57.4,172.2,95.15,77.05,Digital Wallet
+ORD-000078,2025-05-12,CUST-0088,Harper Brooks,Printer Paper,Office Supplies,Central,St. Louis,1,9.5,9.5,4.19,5.31,Credit Card
+ORD-000079,2025-07-17,CUST-0204,Skyler Morgan,Desk Lamp,Furniture,Central,Chicago,1,70.8,70.8,36.48,34.32,Cash
+ORD-000080,2025-05-24,CUST-0016,Reese Kelly,Notebook,Office Supplies,West,San Francisco,2,3.44,6.88,2.47,4.41,Cash
+ORD-000081,2025-10-17,CUST-0018,Skyler Reed,Office Chair,Furniture,Central,Detroit,2,239.53,479.06,303.62,175.44,Digital Wallet
+ORD-000082,2025-09-12,CUST-0203,Skyler James,Office Chair,Furniture,South,Houston,4,270.82,1083.28,680.85,402.43,Bank Transfer
+ORD-000083,2024-03-18,CUST-0106,Quinn Morgan,Stapler,Office Supplies,East,Philadelphia,3,19.59,58.77,24.15,34.62,Debit Card
+ORD-000084,2025-09-11,CUST-0135,Sage Bell,Headphones,Electronics,West,Phoenix,1,159.99,159.99,90.03,69.96,Bank Transfer
+ORD-000085,2025-02-27,CUST-0190,Riley Hayes,Office Chair,Furniture,Central,Detroit,3,396.1,1188.3,792.8,395.5,Bank Transfer
+ORD-000086,2025-06-13,CUST-0080,Elliot Bell,Office Chair,Furniture,South,Houston,1,334.37,334.37,207.49,126.88,Digital Wallet
+ORD-000087,2025-09-01,CUST-0087,Quinn Carter,Coffee Maker,Appliances,South,Atlanta,4,213.01,852.04,504.35,347.69,Cash
+ORD-000088,2025-10-24,CUST-0109,Jordan Ward,Printer Paper,Office Supplies,West,Phoenix,3,13.78,41.34,20.1,21.24,Cash
+ORD-000089,2025-08-21,CUST-0084,Casey Carter,Printer Paper,Office Supplies,West,Seattle,2,14.89,29.78,13.51,16.27,Bank Transfer
+ORD-000090,2025-05-06,CUST-0003,Morgan Flores,Standing Desk,Furniture,West,Seattle,2,646.04,1292.08,970.9,321.18,Digital Wallet
+ORD-000091,2025-07-11,CUST-0204,Skyler Morgan,Laptop,Electronics,East,Philadelphia,4,995.4,3981.6,3062.39,919.21,Credit Card
+ORD-000092,2024-07-30,CUST-0056,Parker Turner,Laptop,Electronics,East,Baltimore,1,689.78,689.78,529.45,160.33,Credit Card
+ORD-000093,2025-11-23,CUST-0157,Alex Parker,Pen Set,Office Supplies,East,New York,2,5.95,11.9,4.12,7.78,Credit Card
+ORD-000094,2024-04-17,CUST-0204,Skyler Morgan,Blender,Appliances,East,New York,8,170.91,1367.28,842.09,525.19,Debit Card
+ORD-000095,2025-03-27,CUST-0249,Morgan James,Pen Set,Office Supplies,East,Philadelphia,4,19.52,78.08,27.03,51.05,Digital Wallet
+ORD-000096,2025-11-23,CUST-0214,Sage Gray,Blender,Appliances,West,Seattle,1,45.76,45.76,26.84,18.92,Digital Wallet
+ORD-000097,2024-06-17,CUST-0156,Jordan Bennett,Desk Lamp,Furniture,East,Baltimore,1,92.36,92.36,47.52,44.84,Cash
+ORD-000098,2025-10-12,CUST-0163,Jordan Kelly,Headphones,Electronics,East,Baltimore,2,210.71,421.42,253.11,168.31,Debit Card
+ORD-000099,2024-10-03,CUST-0247,Sage Carter,Coffee Maker,Appliances,West,Seattle,2,71.38,142.76,86.61,56.15,Credit Card
+ORD-000100,2024-04-15,CUST-0050,Riley Cook,Notebook,Office Supplies,West,Los Angeles,1,6.21,6.21,2.24,3.97,Bank Transfer
+ORD-000101,2025-08-13,CUST-0172,Drew Cooper,Monitor,Electronics,South,Atlanta,3,221.94,665.82,452.43,213.39,Digital Wallet
+ORD-000102,2025-07-29,CUST-0029,Harper Cook,Pen Set,Office Supplies,East,Boston,3,12.35,37.05,12.73,24.32,Debit Card
+ORD-000103,2024-06-02,CUST-0050,Riley Cook,Pen Set,Office Supplies,South,Miami,3,11.03,33.09,11.7,21.39,Bank Transfer
+ORD-000104,2024-07-14,CUST-0049,Avery Morgan,Blender,Appliances,Central,Detroit,6,110.0,660.0,415.46,244.54,Digital Wallet
+ORD-000105,2024-10-20,CUST-0205,Avery Flores,Blender,Appliances,East,Philadelphia,7,90.46,633.22,399.79,233.43,Cash
+ORD-000106,2025-10-12,CUST-0236,Logan Brooks,Laptop,Electronics,South,Dallas,1,1013.43,1013.43,827.41,186.02,Debit Card
+ORD-000107,2024-11-10,CUST-0032,Parker Bell,Office Chair,Furniture,West,Los Angeles,1,227.0,227.0,146.2,80.8,Credit Card
+ORD-000108,2024-10-25,CUST-0194,Riley Flores,Desk Lamp,Furniture,East,New York,5,68.37,341.85,187.09,154.76,Credit Card
+ORD-000109,2024-11-18,CUST-0052,Elliot Bailey,Laptop,Electronics,South,Miami,1,1049.13,1049.13,820.37,228.76,Bank Transfer
+ORD-000110,2025-07-07,CUST-0191,Sage Parker,Printer Paper,Office Supplies,Central,St. Louis,1,15.95,15.95,7.4,8.55,Cash
+ORD-000111,2025-12-07,CUST-0110,Jamie Gray,Laptop,Electronics,South,Atlanta,5,811.48,4057.4,3331.0,726.4,Cash
+ORD-000112,2025-07-04,CUST-0221,Casey Reed,Blender,Appliances,East,Baltimore,3,172.81,518.43,321.78,196.65,Cash
+ORD-000113,2025-11-29,CUST-0014,Jamie Kelly,Stapler,Office Supplies,East,New York,2,25.09,50.18,21.01,29.17,Bank Transfer
+ORD-000114,2024-05-04,CUST-0068,Taylor Parker,Monitor,Electronics,Central,Detroit,2,388.78,777.56,529.81,247.75,Cash
+ORD-000115,2025-12-02,CUST-0003,Morgan Flores,Monitor,Electronics,East,Baltimore,4,345.18,1380.72,949.24,431.48,Debit Card
+ORD-000116,2024-07-22,CUST-0180,Emerson Bennett,Printer Paper,Office Supplies,South,Miami,1,14.76,14.76,6.62,8.14,Digital Wallet
+ORD-000117,2025-03-18,CUST-0052,Elliot Bailey,Monitor,Electronics,West,Phoenix,2,286.16,572.32,386.93,185.39,Bank Transfer
+ORD-000118,2024-11-20,CUST-0183,Reese Cook,Keyboard,Electronics,South,Houston,3,157.65,472.95,267.6,205.35,Credit Card
+ORD-000119,2025-04-16,CUST-0046,Elliot Kelly,Keyboard,Electronics,Central,St. Louis,6,121.45,728.7,399.17,329.53,Credit Card
+ORD-000120,2024-10-07,CUST-0219,Reese James,Coffee Maker,Appliances,South,Miami,3,155.39,466.17,281.25,184.92,Bank Transfer
+ORD-000121,2025-12-13,CUST-0208,Riley Kelly,Monitor,Electronics,West,Phoenix,5,339.1,1695.5,1221.71,473.79,Credit Card
+ORD-000122,2024-05-02,CUST-0179,Morgan Hayes,Stapler,Office Supplies,South,Houston,1,7.21,7.21,3.16,4.05,Bank Transfer
+ORD-000123,2025-08-13,CUST-0234,Sage Price,Standing Desk,Furniture,Central,Minneapolis,1,690.97,690.97,468.46,222.51,Debit Card
+ORD-000124,2025-08-02,CUST-0239,Drew Bailey,Office Chair,Furniture,West,Los Angeles,1,474.05,474.05,322.28,151.77,Digital Wallet
+ORD-000125,2024-05-11,CUST-0069,Rowan Bell,Blender,Appliances,South,Atlanta,2,65.26,130.52,82.66,47.86,Cash
+ORD-000126,2025-07-26,CUST-0177,Skyler Brooks,Laptop,Electronics,East,New York,1,1357.12,1357.12,1119.55,237.57,Bank Transfer
+ORD-000127,2025-10-11,CUST-0034,Harper Parker,Laptop,Electronics,East,New York,2,1265.49,2530.98,1996.28,534.7,Cash
+ORD-000128,2024-02-22,CUST-0051,Rowan James,Blender,Appliances,Central,St. Louis,2,185.52,371.04,210.3,160.74,Credit Card
+ORD-000129,2024-07-23,CUST-0010,Taylor Bennett,Office Chair,Furniture,West,Phoenix,2,305.76,611.52,416.62,194.9,Cash
+ORD-000130,2024-03-20,CUST-0230,Harper Hayes,Monitor,Electronics,South,Houston,2,281.53,563.06,374.29,188.77,Credit Card
+ORD-000131,2024-09-08,CUST-0131,Skyler Diaz,Keyboard,Electronics,East,New York,1,72.34,72.34,40.41,31.93,Credit Card
+ORD-000132,2024-11-12,CUST-0043,Cameron Turner,Desk Lamp,Furniture,Central,St. Louis,4,92.24,368.96,200.51,168.45,Credit Card
+ORD-000133,2024-12-11,CUST-0233,Quinn Cooper,Standing Desk,Furniture,Central,Detroit,4,416.68,1666.72,1134.5,532.22,Cash
+ORD-000134,2025-03-26,CUST-0011,Drew Bennett,Pen Set,Office Supplies,East,Baltimore,4,17.97,71.88,26.25,45.63,Cash
+ORD-000135,2024-01-21,CUST-0222,Drew Bailey,Standing Desk,Furniture,West,San Francisco,3,370.9,1112.7,821.4,291.3,Debit Card
+ORD-000136,2025-08-31,CUST-0218,Elliot Parker,Pen Set,Office Supplies,East,New York,4,20.14,80.56,27.17,53.39,Debit Card
+ORD-000137,2025-05-13,CUST-0176,Avery Turner,Monitor,Electronics,West,Los Angeles,1,356.48,356.48,238.16,118.32,Bank Transfer
+ORD-000138,2025-05-15,CUST-0237,Casey Ross,Laptop,Electronics,West,Seattle,2,922.65,1845.3,1397.84,447.46,Credit Card
+ORD-000139,2025-03-09,CUST-0102,Parker Cook,Keyboard,Electronics,South,Houston,1,102.24,102.24,58.16,44.08,Bank Transfer
+ORD-000140,2025-08-18,CUST-0119,Casey Bailey,Keyboard,Electronics,South,Miami,3,39.12,117.36,62.74,54.62,Debit Card
+ORD-000141,2025-01-20,CUST-0068,Taylor Parker,Keyboard,Electronics,West,Los Angeles,2,48.48,96.96,55.32,41.64,Digital Wallet
+ORD-000142,2024-06-27,CUST-0004,Emerson Cook,Pen Set,Office Supplies,Central,Chicago,3,9.58,28.74,10.22,18.52,Bank Transfer
+ORD-000143,2024-05-19,CUST-0104,Emerson Flores,Headphones,Electronics,Central,Minneapolis,6,190.75,1144.5,625.99,518.51,Credit Card
+ORD-000144,2025-01-26,CUST-0016,Reese Kelly,Stapler,Office Supplies,East,Baltimore,3,17.46,52.38,22.45,29.93,Credit Card
+ORD-000145,2024-11-01,CUST-0032,Parker Bell,Standing Desk,Furniture,East,Boston,2,603.02,1206.04,901.74,304.3,Debit Card
+ORD-000146,2025-10-02,CUST-0037,Harper Bennett,Standing Desk,Furniture,Central,Detroit,2,493.26,986.52,731.13,255.39,Cash
+ORD-000147,2025-06-22,CUST-0241,Jamie Parker,Blender,Appliances,Central,Detroit,6,98.18,589.08,333.63,255.45,Credit Card
+ORD-000148,2025-12-05,CUST-0219,Reese James,Printer Paper,Office Supplies,West,Seattle,3,7.27,21.81,9.66,12.15,Cash
+ORD-000149,2024-03-03,CUST-0117,Parker Reed,Laptop,Electronics,East,Baltimore,1,820.62,820.62,632.76,187.86,Digital Wallet
+ORD-000150,2024-12-08,CUST-0053,Jamie Price,Office Chair,Furniture,Central,Minneapolis,1,219.38,219.38,142.97,76.41,Bank Transfer
+ORD-000151,2024-02-04,CUST-0017,Harper Reed,Keyboard,Electronics,South,Dallas,1,138.23,138.23,80.41,57.82,Cash
+ORD-000152,2024-07-17,CUST-0225,Avery Turner,Coffee Maker,Appliances,West,Phoenix,7,171.81,1202.67,783.1,419.57,Credit Card
+ORD-000153,2025-10-22,CUST-0032,Parker Bell,Headphones,Electronics,South,Atlanta,1,176.72,176.72,97.24,79.48,Digital Wallet
+ORD-000154,2025-01-10,CUST-0010,Taylor Bennett,Printer Paper,Office Supplies,West,Seattle,7,5.21,36.47,15.98,20.49,Debit Card
+ORD-000155,2024-04-20,CUST-0100,Riley Bell,Monitor,Electronics,East,Boston,1,382.16,382.16,252.27,129.89,Bank Transfer
+ORD-000156,2024-01-02,CUST-0041,Morgan Ward,Monitor,Electronics,South,Dallas,5,150.69,753.45,557.65,195.8,Credit Card
+ORD-000157,2024-10-05,CUST-0137,Morgan Cook,Headphones,Electronics,South,Atlanta,4,216.74,866.96,532.15,334.81,Credit Card
+ORD-000158,2025-08-04,CUST-0005,Sage Diaz,Pen Set,Office Supplies,Central,Chicago,4,21.84,87.36,30.22,57.14,Debit Card
+ORD-000159,2025-01-18,CUST-0205,Avery Flores,Headphones,Electronics,East,Boston,5,64.42,322.1,179.53,142.57,Digital Wallet
+ORD-000160,2025-11-11,CUST-0178,Sage Morgan,Desk Lamp,Furniture,Central,St. Louis,2,87.26,174.52,93.91,80.61,Cash
+ORD-000161,2025-02-09,CUST-0012,Rowan Parker,Office Chair,Furniture,East,Baltimore,2,446.4,892.8,574.13,318.67,Digital Wallet
+ORD-000162,2025-12-05,CUST-0084,Casey Carter,Office Chair,Furniture,Central,Chicago,1,389.84,389.84,255.15,134.69,Debit Card
+ORD-000163,2025-09-20,CUST-0208,Riley Kelly,Stapler,Office Supplies,West,Phoenix,2,22.1,44.2,18.44,25.76,Credit Card
+ORD-000164,2024-10-09,CUST-0213,Rowan Ward,Coffee Maker,Appliances,West,Los Angeles,1,152.31,152.31,93.2,59.11,Bank Transfer
+ORD-000165,2024-12-14,CUST-0006,Logan Turner,Office Chair,Furniture,West,Los Angeles,2,277.75,555.5,369.75,185.75,Bank Transfer
+ORD-000166,2025-03-13,CUST-0068,Taylor Parker,Coffee Maker,Appliances,Central,Detroit,1,134.05,134.05,87.36,46.69,Cash
+ORD-000167,2025-07-10,CUST-0217,Parker Carter,Notebook,Office Supplies,West,Phoenix,1,8.43,8.43,3.37,5.06,Bank Transfer
+ORD-000168,2024-09-17,CUST-0074,Sage Price,Desk Lamp,Furniture,South,Houston,4,21.45,85.8,43.25,42.55,Credit Card
+ORD-000169,2024-11-16,CUST-0107,Jamie Hayes,Pen Set,Office Supplies,Central,St. Louis,4,20.53,82.12,29.87,52.25,Credit Card
+ORD-000170,2025-05-03,CUST-0087,Quinn Carter,Desk Lamp,Furniture,West,Los Angeles,2,49.5,99.0,50.26,48.74,Cash
+ORD-000171,2025-07-29,CUST-0135,Sage Bell,Headphones,Electronics,East,Boston,3,235.2,705.6,412.82,292.78,Debit Card
+ORD-000172,2024-02-04,CUST-0149,Cameron Bell,Stapler,Office Supplies,West,Phoenix,2,13.31,26.62,11.48,15.14,Credit Card
+ORD-000173,2024-04-25,CUST-0002,Harper James,Laptop,Electronics,West,San Francisco,2,667.92,1335.84,1001.45,334.39,Debit Card
+ORD-000174,2024-01-13,CUST-0219,Reese James,Notebook,Office Supplies,East,Boston,6,8.47,50.82,20.01,30.81,Digital Wallet
+ORD-000175,2025-06-17,CUST-0067,Rowan Parker,Office Chair,Furniture,Central,St. Louis,7,301.1,2107.7,1316.16,791.54,Debit Card
+ORD-000176,2024-10-10,CUST-0219,Reese James,Office Chair,Furniture,Central,St. Louis,1,282.79,282.79,185.28,97.51,Cash
+ORD-000177,2024-10-04,CUST-0054,Elliot Ward,Headphones,Electronics,Central,St. Louis,1,192.27,192.27,116.91,75.36,Digital Wallet
+ORD-000178,2024-06-11,CUST-0022,Logan Ross,Office Chair,Furniture,East,Philadelphia,3,418.71,1256.13,800.78,455.35,Bank Transfer
+ORD-000179,2025-03-28,CUST-0165,Jamie Cook,Blender,Appliances,West,Los Angeles,2,135.51,271.02,169.67,101.35,Digital Wallet
+ORD-000180,2025-08-28,CUST-0148,Harper Cooper,Laptop,Electronics,Central,St. Louis,1,708.23,708.23,567.62,140.61,Digital Wallet
+ORD-000181,2025-03-02,CUST-0242,Emerson Gray,Printer Paper,Office Supplies,Central,Detroit,7,7.16,50.12,23.98,26.14,Digital Wallet
+ORD-000182,2024-07-12,CUST-0247,Sage Carter,Blender,Appliances,East,Baltimore,1,123.94,123.94,76.54,47.4,Credit Card
+ORD-000183,2025-01-15,CUST-0171,Parker Parker,Laptop,Electronics,Central,Detroit,3,1263.97,3791.91,2912.98,878.93,Credit Card
+ORD-000184,2025-05-17,CUST-0076,Avery Cooper,Headphones,Electronics,South,Houston,2,107.27,214.54,125.46,89.08,Cash
+ORD-000185,2024-04-09,CUST-0125,Elliot Ward,Coffee Maker,Appliances,West,Los Angeles,1,102.09,102.09,62.76,39.33,Cash
+ORD-000186,2024-09-21,CUST-0081,Riley Cook,Laptop,Electronics,East,Philadelphia,1,949.84,949.84,780.94,168.9,Cash
+ORD-000187,2024-02-03,CUST-0212,Reese Bailey,Printer Paper,Office Supplies,West,Seattle,6,15.91,95.46,44.09,51.37,Credit Card
+ORD-000188,2024-01-29,CUST-0118,Quinn Ross,Stapler,Office Supplies,South,Dallas,4,13.12,52.48,23.11,29.37,Credit Card
+ORD-000189,2024-04-24,CUST-0054,Elliot Ward,Blender,Appliances,Central,Minneapolis,1,156.86,156.86,93.31,63.55,Credit Card
+ORD-000190,2025-07-21,CUST-0183,Reese Cook,Keyboard,Electronics,West,Phoenix,2,165.04,330.08,183.92,146.16,Credit Card
+ORD-000191,2024-01-16,CUST-0019,Sage Turner,Laptop,Electronics,East,Philadelphia,3,1417.39,4252.17,3448.72,803.45,Bank Transfer
+ORD-000192,2024-11-12,CUST-0097,Morgan Gray,Monitor,Electronics,South,Houston,1,281.28,281.28,196.61,84.67,Digital Wallet
+ORD-000193,2025-10-09,CUST-0163,Jordan Kelly,Headphones,Electronics,East,New York,1,73.65,73.65,41.64,32.01,Digital Wallet
+ORD-000194,2024-06-17,CUST-0243,Parker Bailey,Stapler,Office Supplies,East,New York,3,17.09,51.27,22.37,28.9,Bank Transfer
+ORD-000195,2025-08-22,CUST-0155,Parker Parker,Standing Desk,Furniture,Central,St. Louis,5,765.59,3827.95,2649.93,1178.02,Debit Card
+ORD-000196,2024-08-08,CUST-0165,Jamie Cook,Desk Lamp,Furniture,West,Seattle,3,83.77,251.31,124.35,126.96,Bank Transfer
+ORD-000197,2024-05-24,CUST-0069,Rowan Bell,Notebook,Office Supplies,South,Atlanta,1,9.33,9.33,3.34,5.99,Digital Wallet
+ORD-000198,2025-05-28,CUST-0012,Rowan Parker,Coffee Maker,Appliances,West,Phoenix,2,136.34,272.68,166.1,106.58,Debit Card
+ORD-000199,2024-12-01,CUST-0047,Parker Brooks,Pen Set,Office Supplies,South,Miami,2,17.91,35.82,11.9,23.92,Debit Card
+ORD-000200,2024-09-24,CUST-0008,Rowan Flores,Stapler,Office Supplies,South,Atlanta,2,10.76,21.52,9.03,12.49,Credit Card
+ORD-000201,2025-02-24,CUST-0150,Taylor Ross,Coffee Maker,Appliances,South,Dallas,1,158.5,158.5,99.98,58.52,Bank Transfer
+ORD-000202,2025-11-03,CUST-0054,Elliot Ward,Keyboard,Electronics,East,Philadelphia,2,172.51,345.02,180.23,164.79,Debit Card
+ORD-000203,2025-12-10,CUST-0008,Rowan Flores,Notebook,Office Supplies,South,Miami,2,6.71,13.42,4.91,8.51,Digital Wallet
+ORD-000204,2024-03-15,CUST-0138,Cameron Turner,Laptop,Electronics,South,Miami,4,1337.24,5348.96,4057.86,1291.1,Credit Card
+ORD-000205,2024-08-24,CUST-0167,Morgan Bailey,Stapler,Office Supplies,South,Atlanta,1,26.07,26.07,10.85,15.22,Cash
+ORD-000206,2024-08-21,CUST-0027,Sage Gray,Office Chair,Furniture,Central,Minneapolis,4,363.77,1455.08,997.37,457.71,Cash
+ORD-000207,2024-04-23,CUST-0131,Skyler Diaz,Laptop,Electronics,West,Los Angeles,6,929.93,5579.58,4319.83,1259.75,Cash
+ORD-000208,2024-05-28,CUST-0247,Sage Carter,Coffee Maker,Appliances,South,Houston,3,114.93,344.79,202.94,141.85,Credit Card
+ORD-000209,2024-07-08,CUST-0129,Alex Parker,Office Chair,Furniture,South,Dallas,1,474.18,474.18,325.05,149.13,Debit Card
+ORD-000210,2025-11-21,CUST-0095,Skyler Ross,Stapler,Office Supplies,West,Los Angeles,4,23.68,94.72,39.52,55.2,Cash
+ORD-000211,2025-01-22,CUST-0133,Avery Bailey,Pen Set,Office Supplies,West,Phoenix,2,14.29,28.58,10.11,18.47,Credit Card
+ORD-000212,2025-05-16,CUST-0153,Taylor Parker,Notebook,Office Supplies,South,Atlanta,2,5.72,11.44,4.31,7.13,Bank Transfer
+ORD-000213,2024-10-25,CUST-0165,Jamie Cook,Pen Set,Office Supplies,Central,St. Louis,6,17.07,102.42,36.55,65.87,Cash
+ORD-000214,2024-03-01,CUST-0139,Logan Brooks,Pen Set,Office Supplies,West,San Francisco,2,7.38,14.76,5.1,9.66,Bank Transfer
+ORD-000215,2024-11-07,CUST-0226,Jamie Bell,Pen Set,Office Supplies,West,San Francisco,1,12.15,12.15,4.26,7.89,Cash
+ORD-000216,2025-10-10,CUST-0072,Alex Bennett,Laptop,Electronics,Central,Detroit,1,707.21,707.21,524.23,182.98,Debit Card
+ORD-000217,2025-09-23,CUST-0014,Jamie Kelly,Keyboard,Electronics,South,Miami,2,29.85,59.7,32.96,26.74,Cash
+ORD-000218,2025-04-23,CUST-0130,Taylor Ward,Blender,Appliances,South,Dallas,3,91.6,274.8,166.6,108.2,Credit Card
+ORD-000219,2025-01-29,CUST-0150,Taylor Ross,Printer Paper,Office Supplies,Central,Detroit,6,7.78,46.68,22.08,24.6,Debit Card
+ORD-000220,2025-04-01,CUST-0023,Avery Bailey,Notebook,Office Supplies,South,Houston,2,3.68,7.36,2.87,4.49,Bank Transfer
+ORD-000221,2024-05-02,CUST-0031,Harper Price,Standing Desk,Furniture,Central,St. Louis,2,589.2,1178.4,816.79,361.61,Cash
+ORD-000222,2025-12-14,CUST-0079,Sage Flores,Notebook,Office Supplies,East,New York,2,6.94,13.88,5.05,8.83,Debit Card
+ORD-000223,2024-10-03,CUST-0095,Skyler Ross,Headphones,Electronics,West,Seattle,2,85.93,171.86,102.41,69.45,Bank Transfer
+ORD-000224,2024-01-14,CUST-0076,Avery Cooper,Keyboard,Electronics,East,Boston,3,89.46,268.38,141.82,126.56,Bank Transfer
+ORD-000225,2024-07-29,CUST-0213,Rowan Ward,Monitor,Electronics,South,Houston,4,222.84,891.36,629.68,261.68,Digital Wallet
+ORD-000226,2024-04-13,CUST-0164,Skyler Cook,Office Chair,Furniture,South,Atlanta,4,214.51,858.04,583.54,274.5,Credit Card
+ORD-000227,2024-11-30,CUST-0242,Emerson Gray,Pen Set,Office Supplies,West,San Francisco,2,19.31,38.62,13.47,25.15,Bank Transfer
+ORD-000228,2025-12-10,CUST-0244,Sage Hayes,Headphones,Electronics,East,Baltimore,4,194.63,778.52,458.86,319.66,Bank Transfer
+ORD-000229,2024-03-12,CUST-0021,Rowan Carter,Stapler,Office Supplies,West,Seattle,1,25.91,25.91,11.04,14.87,Digital Wallet
+ORD-000230,2024-08-28,CUST-0092,Reese Bailey,Coffee Maker,Appliances,East,Philadelphia,1,186.65,186.65,109.45,77.2,Debit Card
+ORD-000231,2025-07-06,CUST-0216,Jamie Hayes,Blender,Appliances,West,Seattle,2,126.21,252.42,150.17,102.25,Bank Transfer
+ORD-000232,2024-04-05,CUST-0249,Morgan James,Stapler,Office Supplies,Central,St. Louis,1,27.53,27.53,11.74,15.79,Credit Card
+ORD-000233,2024-11-15,CUST-0211,Skyler Brooks,Desk Lamp,Furniture,South,Houston,5,92.16,460.8,238.16,222.64,Debit Card
+ORD-000234,2024-07-29,CUST-0217,Parker Carter,Office Chair,Furniture,Central,Minneapolis,1,389.37,389.37,246.17,143.2,Bank Transfer
+ORD-000235,2025-09-19,CUST-0206,Elliot Morgan,Laptop,Electronics,Central,Chicago,1,1052.09,1052.09,797.73,254.36,Bank Transfer
+ORD-000236,2025-08-29,CUST-0184,Drew Parker,Blender,Appliances,East,Boston,3,55.38,166.14,101.08,65.06,Cash
+ORD-000237,2025-01-13,CUST-0084,Casey Carter,Keyboard,Electronics,South,Atlanta,2,154.45,308.9,175.89,133.01,Cash
+ORD-000238,2024-10-02,CUST-0079,Sage Flores,Stapler,Office Supplies,South,Atlanta,1,27.12,27.12,11.48,15.64,Digital Wallet
+ORD-000239,2025-10-12,CUST-0049,Avery Morgan,Coffee Maker,Appliances,Central,St. Louis,3,210.56,631.68,393.53,238.15,Credit Card
+ORD-000240,2024-07-17,CUST-0183,Reese Cook,Desk Lamp,Furniture,East,New York,3,71.16,213.48,110.25,103.23,Debit Card
+ORD-000241,2025-04-03,CUST-0094,Harper Gray,Headphones,Electronics,West,Phoenix,2,106.08,212.16,123.37,88.79,Credit Card
+ORD-000242,2024-12-01,CUST-0188,Quinn Flores,Blender,Appliances,East,Baltimore,7,160.26,1121.82,677.5,444.32,Cash
+ORD-000243,2024-04-26,CUST-0038,Emerson Diaz,Standing Desk,Furniture,Central,Detroit,3,616.8,1850.4,1402.29,448.11,Bank Transfer
+ORD-000244,2025-04-29,CUST-0084,Casey Carter,Coffee Maker,Appliances,Central,Chicago,2,172.29,344.58,212.89,131.69,Digital Wallet
+ORD-000245,2024-01-09,CUST-0146,Jordan Bailey,Laptop,Electronics,West,Phoenix,7,1007.09,7049.63,5318.08,1731.55,Bank Transfer
+ORD-000246,2024-10-11,CUST-0084,Casey Carter,Headphones,Electronics,West,Los Angeles,2,85.96,171.92,101.33,70.59,Bank Transfer
+ORD-000247,2024-07-29,CUST-0031,Harper Price,Laptop,Electronics,South,Dallas,3,732.02,2196.06,1642.34,553.72,Bank Transfer
+ORD-000248,2025-12-03,CUST-0175,Skyler Bell,Headphones,Electronics,Central,Detroit,2,256.41,512.82,313.98,198.84,Credit Card
+ORD-000249,2025-02-09,CUST-0166,Rowan Diaz,Standing Desk,Furniture,West,San Francisco,2,734.1,1468.2,1039.18,429.02,Cash
+ORD-000250,2024-01-22,CUST-0094,Harper Gray,Pen Set,Office Supplies,East,Boston,2,13.15,26.3,9.04,17.26,Digital Wallet
+ORD-000251,2024-08-12,CUST-0210,Sage Price,Headphones,Electronics,East,New York,7,135.55,948.85,519.77,429.08,Debit Card
+ORD-000252,2024-03-29,CUST-0115,Quinn Price,Standing Desk,Furniture,West,Los Angeles,1,888.57,888.57,631.23,257.34,Cash
+ORD-000253,2025-09-01,CUST-0097,Morgan Gray,Notebook,Office Supplies,West,Phoenix,2,5.05,10.1,3.81,6.29,Digital Wallet
+ORD-000254,2024-09-03,CUST-0128,Morgan Brooks,Desk Lamp,Furniture,East,New York,2,52.98,105.96,54.65,51.31,Debit Card
+ORD-000255,2024-10-23,CUST-0226,Jamie Bell,Headphones,Electronics,Central,St. Louis,2,256.49,512.98,300.28,212.7,Credit Card
+ORD-000256,2024-07-03,CUST-0112,Harper Brooks,Stapler,Office Supplies,Central,Minneapolis,6,13.35,80.1,34.63,45.47,Credit Card
+ORD-000257,2024-12-03,CUST-0073,Emerson Morgan,Notebook,Office Supplies,West,Seattle,3,4.57,13.71,5.01,8.7,Debit Card
+ORD-000258,2025-03-08,CUST-0245,Harper Parker,Stapler,Office Supplies,West,Seattle,3,10.16,30.48,13.51,16.97,Bank Transfer
+ORD-000259,2025-02-07,CUST-0025,Parker Reed,Pen Set,Office Supplies,East,Boston,1,13.11,13.11,4.77,8.34,Credit Card
+ORD-000260,2025-05-02,CUST-0138,Cameron Turner,Headphones,Electronics,East,Philadelphia,2,36.7,73.4,43.82,29.58,Digital Wallet
+ORD-000261,2024-04-24,CUST-0096,Rowan Cooper,Keyboard,Electronics,Central,St. Louis,1,128.4,128.4,70.46,57.94,Digital Wallet
+ORD-000262,2025-12-25,CUST-0194,Riley Flores,Office Chair,Furniture,South,Dallas,3,355.03,1065.09,743.96,321.13,Cash
+ORD-000263,2024-08-24,CUST-0108,Jordan Turner,Blender,Appliances,West,Phoenix,2,159.51,319.02,200.28,118.74,Debit Card
+ORD-000264,2025-01-17,CUST-0090,Morgan Kelly,Stapler,Office Supplies,South,Miami,4,20.95,83.8,34.46,49.34,Bank Transfer
+ORD-000265,2025-05-25,CUST-0033,Elliot James,Coffee Maker,Appliances,West,Los Angeles,5,54.06,270.3,159.24,111.06,Debit Card
+ORD-000266,2025-02-02,CUST-0100,Riley Bell,Headphones,Electronics,West,Phoenix,3,81.85,245.55,141.51,104.04,Cash
+ORD-000267,2025-03-13,CUST-0157,Alex Parker,Notebook,Office Supplies,East,Boston,6,8.14,48.84,18.52,30.32,Credit Card
+ORD-000268,2025-03-15,CUST-0070,Sage Reed,Pen Set,Office Supplies,East,New York,3,16.12,48.36,17.93,30.43,Digital Wallet
+ORD-000269,2025-09-03,CUST-0054,Elliot Ward,Blender,Appliances,West,Seattle,3,181.65,544.95,339.75,205.2,Digital Wallet
+ORD-000270,2025-01-19,CUST-0227,Drew Bell,Headphones,Electronics,Central,Chicago,2,200.24,400.48,235.74,164.74,Bank Transfer
+ORD-000271,2025-04-01,CUST-0030,Elliot Kelly,Blender,Appliances,South,Miami,3,150.79,452.37,272.99,179.38,Digital Wallet
+ORD-000272,2024-06-13,CUST-0106,Quinn Morgan,Blender,Appliances,South,Miami,6,185.4,1112.4,651.72,460.68,Bank Transfer
+ORD-000273,2024-10-31,CUST-0004,Emerson Cook,Headphones,Electronics,South,Miami,1,163.05,163.05,89.43,73.62,Debit Card
+ORD-000274,2025-07-01,CUST-0233,Quinn Cooper,Desk Lamp,Furniture,South,Dallas,1,26.53,26.53,13.95,12.58,Bank Transfer
+ORD-000275,2025-04-27,CUST-0013,Elliot Cooper,Pen Set,Office Supplies,West,Phoenix,7,18.8,131.6,47.3,84.3,Bank Transfer
+ORD-000276,2024-02-15,CUST-0065,Morgan Brooks,Blender,Appliances,West,San Francisco,3,127.82,383.46,227.23,156.23,Cash
+ORD-000277,2025-12-18,CUST-0047,Parker Brooks,Office Chair,Furniture,Central,St. Louis,1,275.29,275.29,184.86,90.43,Digital Wallet
+ORD-000278,2025-06-01,CUST-0187,Parker Kelly,Notebook,Office Supplies,South,Houston,2,5.0,10.0,3.88,6.12,Digital Wallet
+ORD-000279,2025-11-07,CUST-0191,Sage Parker,Stapler,Office Supplies,South,Atlanta,3,8.81,26.43,10.65,15.78,Credit Card
+ORD-000280,2025-10-05,CUST-0066,Parker Carter,Keyboard,Electronics,South,Dallas,1,162.18,162.18,88.54,73.64,Bank Transfer
+ORD-000281,2024-07-20,CUST-0074,Sage Price,Keyboard,Electronics,East,Boston,4,49.19,196.76,102.81,93.95,Digital Wallet
+ORD-000282,2025-09-30,CUST-0202,Harper Price,Standing Desk,Furniture,West,Phoenix,2,829.34,1658.68,1230.28,428.4,Debit Card
+ORD-000283,2024-03-20,CUST-0234,Sage Price,Laptop,Electronics,South,Houston,2,694.77,1389.54,1137.89,251.65,Bank Transfer
+ORD-000284,2025-05-04,CUST-0132,Sage Hayes,Notebook,Office Supplies,South,Miami,1,2.81,2.81,1.01,1.8,Cash
+ORD-000285,2025-01-15,CUST-0116,Parker Turner,Office Chair,Furniture,West,Los Angeles,3,123.39,370.17,231.82,138.35,Credit Card
+ORD-000286,2024-05-17,CUST-0250,Avery Bailey,Keyboard,Electronics,Central,St. Louis,1,170.95,170.95,90.7,80.25,Bank Transfer
+ORD-000287,2024-10-01,CUST-0238,Drew Turner,Notebook,Office Supplies,West,Phoenix,1,10.97,10.97,4.17,6.8,Debit Card
+ORD-000288,2025-06-30,CUST-0182,Riley James,Notebook,Office Supplies,Central,Detroit,1,5.04,5.04,2.0,3.04,Debit Card
+ORD-000289,2024-03-10,CUST-0103,Skyler Ward,Monitor,Electronics,East,Boston,1,432.35,432.35,316.16,116.19,Cash
+ORD-000290,2025-02-11,CUST-0207,Alex James,Laptop,Electronics,East,New York,7,1371.23,9598.61,7111.89,2486.72,Cash
+ORD-000291,2025-01-27,CUST-0229,Quinn Turner,Desk Lamp,Furniture,East,Philadelphia,1,18.79,18.79,9.57,9.22,Digital Wallet
+ORD-000292,2025-10-10,CUST-0198,Cameron Cooper,Keyboard,Electronics,Central,St. Louis,3,76.27,228.81,130.78,98.03,Credit Card
+ORD-000293,2024-04-01,CUST-0065,Morgan Brooks,Desk Lamp,Furniture,South,Miami,2,22.93,45.86,25.16,20.7,Bank Transfer
+ORD-000294,2025-12-17,CUST-0035,Logan Flores,Office Chair,Furniture,East,Philadelphia,1,351.12,351.12,220.61,130.51,Cash
+ORD-000295,2025-11-05,CUST-0230,Harper Hayes,Blender,Appliances,Central,Detroit,1,63.59,63.59,40.07,23.52,Debit Card
+ORD-000296,2025-05-01,CUST-0026,Quinn Bell,Desk Lamp,Furniture,Central,Chicago,1,62.59,62.59,32.69,29.9,Credit Card
+ORD-000297,2024-02-18,CUST-0044,Quinn Ross,Printer Paper,Office Supplies,South,Houston,4,7.41,29.64,13.28,16.36,Credit Card
+ORD-000298,2024-10-11,CUST-0064,Elliot Bailey,Monitor,Electronics,Central,Chicago,2,324.84,649.68,453.25,196.43,Credit Card
+ORD-000299,2025-07-16,CUST-0244,Sage Hayes,Keyboard,Electronics,South,Miami,2,141.84,283.68,160.84,122.84,Credit Card
+ORD-000300,2025-09-18,CUST-0218,Elliot Parker,Coffee Maker,Appliances,South,Houston,1,149.73,149.73,91.05,58.68,Credit Card
+ORD-000301,2025-11-01,CUST-0027,Sage Gray,Blender,Appliances,East,Boston,4,100.43,401.72,240.64,161.08,Digital Wallet
+ORD-000302,2025-10-10,CUST-0084,Casey Carter,Office Chair,Furniture,East,Boston,1,228.63,228.63,149.26,79.37,Credit Card
+ORD-000303,2025-03-09,CUST-0220,Parker Morgan,Monitor,Electronics,East,New York,5,400.93,2004.65,1480.08,524.57,Cash
+ORD-000304,2025-07-17,CUST-0068,Taylor Parker,Office Chair,Furniture,South,Atlanta,2,341.49,682.98,461.35,221.63,Credit Card
+ORD-000305,2025-09-30,CUST-0085,Logan Ross,Notebook,Office Supplies,East,Boston,2,4.3,8.6,3.39,5.21,Digital Wallet
+ORD-000306,2024-11-05,CUST-0057,Jordan Ross,Stapler,Office Supplies,South,Dallas,6,7.41,44.46,18.97,25.49,Digital Wallet
+ORD-000307,2024-01-04,CUST-0126,Morgan James,Laptop,Electronics,East,Boston,4,1033.03,4132.12,3131.0,1001.12,Credit Card
+ORD-000308,2024-10-26,CUST-0218,Elliot Parker,Laptop,Electronics,South,Dallas,4,1122.59,4490.36,3702.73,787.63,Bank Transfer
+ORD-000309,2025-11-22,CUST-0226,Jamie Bell,Keyboard,Electronics,South,Miami,5,29.97,149.85,83.07,66.78,Bank Transfer
+ORD-000310,2024-05-27,CUST-0016,Reese Kelly,Laptop,Electronics,Central,Chicago,3,969.79,2909.37,2207.76,701.61,Debit Card
+ORD-000311,2024-11-14,CUST-0009,Avery Cook,Blender,Appliances,West,Phoenix,2,53.1,106.2,60.87,45.33,Cash
+ORD-000312,2024-01-24,CUST-0086,Harper Diaz,Keyboard,Electronics,Central,Chicago,2,83.6,167.2,97.07,70.13,Credit Card
+ORD-000313,2024-04-24,CUST-0025,Parker Reed,Laptop,Electronics,West,Los Angeles,2,830.43,1660.86,1295.26,365.6,Credit Card
+ORD-000314,2025-10-22,CUST-0030,Elliot Kelly,Standing Desk,Furniture,Central,Chicago,2,813.51,1627.02,1225.73,401.29,Credit Card
+ORD-000315,2025-04-08,CUST-0035,Logan Flores,Notebook,Office Supplies,East,Philadelphia,4,4.1,16.4,6.08,10.32,Digital Wallet
+ORD-000316,2025-08-12,CUST-0073,Emerson Morgan,Printer Paper,Office Supplies,East,New York,1,6.84,6.84,3.23,3.61,Debit Card
+ORD-000317,2024-04-03,CUST-0051,Rowan James,Printer Paper,Office Supplies,East,Philadelphia,1,13.38,13.38,5.9,7.48,Bank Transfer
+ORD-000318,2024-02-08,CUST-0162,Emerson Cook,Pen Set,Office Supplies,East,Baltimore,2,14.83,29.66,10.55,19.11,Credit Card
+ORD-000319,2025-01-24,CUST-0220,Parker Morgan,Desk Lamp,Furniture,East,Baltimore,1,81.88,81.88,43.1,38.78,Bank Transfer
+ORD-000320,2025-12-13,CUST-0210,Sage Price,Desk Lamp,Furniture,West,Seattle,3,45.68,137.04,67.83,69.21,Cash
+ORD-000321,2024-10-28,CUST-0063,Taylor Price,Headphones,Electronics,East,Boston,4,147.24,588.96,340.28,248.68,Bank Transfer
+ORD-000322,2025-05-11,CUST-0083,Taylor Diaz,Blender,Appliances,South,Houston,7,44.99,314.93,178.94,135.99,Credit Card
+ORD-000323,2024-08-07,CUST-0075,Reese Carter,Standing Desk,Furniture,South,Miami,3,471.06,1413.18,1031.89,381.29,Bank Transfer
+ORD-000324,2024-02-13,CUST-0126,Morgan James,Notebook,Office Supplies,West,Los Angeles,1,8.13,8.13,3.01,5.12,Bank Transfer
+ORD-000325,2024-05-05,CUST-0077,Logan Bell,Coffee Maker,Appliances,Central,Chicago,2,104.47,208.94,128.05,80.89,Credit Card
+ORD-000326,2024-07-11,CUST-0187,Parker Kelly,Office Chair,Furniture,East,New York,2,147.08,294.16,186.05,108.11,Digital Wallet
+ORD-000327,2024-12-14,CUST-0244,Sage Hayes,Desk Lamp,Furniture,East,Philadelphia,1,47.18,47.18,23.76,23.42,Bank Transfer
+ORD-000328,2025-03-17,CUST-0212,Reese Bailey,Headphones,Electronics,West,Phoenix,2,253.82,507.64,302.55,205.09,Debit Card
+ORD-000329,2024-04-22,CUST-0054,Elliot Ward,Laptop,Electronics,South,Dallas,1,1283.27,1283.27,1018.63,264.64,Cash
+ORD-000330,2025-04-16,CUST-0097,Morgan Gray,Standing Desk,Furniture,East,New York,2,352.54,705.08,497.3,207.78,Cash
+ORD-000331,2024-02-25,CUST-0058,Skyler Ward,Keyboard,Electronics,West,San Francisco,3,118.04,354.12,192.25,161.87,Digital Wallet
+ORD-000332,2025-02-10,CUST-0080,Elliot Bell,Pen Set,Office Supplies,Central,Detroit,1,21.05,21.05,7.39,13.66,Bank Transfer
+ORD-000333,2024-05-16,CUST-0210,Sage Price,Notebook,Office Supplies,South,Houston,4,5.95,23.8,8.55,15.25,Bank Transfer
+ORD-000334,2025-08-24,CUST-0107,Jamie Hayes,Coffee Maker,Appliances,East,Boston,6,72.86,437.16,270.77,166.39,Digital Wallet
+ORD-000335,2025-01-28,CUST-0220,Parker Morgan,Stapler,Office Supplies,East,Baltimore,1,16.63,16.63,6.83,9.8,Credit Card
+ORD-000336,2024-02-17,CUST-0227,Drew Bell,Office Chair,Furniture,Central,St. Louis,1,153.73,153.73,101.63,52.1,Digital Wallet
+ORD-000337,2025-01-15,CUST-0087,Quinn Carter,Stapler,Office Supplies,Central,Detroit,4,26.72,106.88,46.23,60.65,Digital Wallet
+ORD-000338,2024-12-06,CUST-0237,Casey Ross,Keyboard,Electronics,South,Houston,3,104.53,313.59,174.91,138.68,Debit Card
+ORD-000339,2025-01-21,CUST-0160,Logan Bailey,Blender,Appliances,Central,Chicago,1,131.45,131.45,75.09,56.36,Cash
+ORD-000340,2025-08-19,CUST-0003,Morgan Flores,Coffee Maker,Appliances,Central,Detroit,2,194.96,389.92,253.92,136.0,Credit Card
+ORD-000341,2025-02-25,CUST-0042,Elliot Turner,Monitor,Electronics,South,Atlanta,5,417.95,2089.75,1392.2,697.55,Debit Card
+ORD-000342,2025-12-14,CUST-0206,Elliot Morgan,Coffee Maker,Appliances,South,Miami,3,111.86,335.58,219.97,115.61,Debit Card
+ORD-000343,2024-02-02,CUST-0093,Avery Parker,Standing Desk,Furniture,South,Miami,3,466.95,1400.85,1039.72,361.13,Bank Transfer
+ORD-000344,2025-10-15,CUST-0037,Harper Bennett,Headphones,Electronics,Central,Detroit,3,160.38,481.14,265.66,215.48,Bank Transfer
+ORD-000345,2025-06-20,CUST-0147,Casey Bennett,Desk Lamp,Furniture,West,Los Angeles,6,74.1,444.6,237.23,207.37,Cash
+ORD-000346,2024-03-19,CUST-0053,Jamie Price,Standing Desk,Furniture,Central,St. Louis,4,457.58,1830.32,1362.79,467.53,Digital Wallet
+ORD-000347,2025-02-18,CUST-0060,Harper Price,Desk Lamp,Furniture,West,Phoenix,3,59.89,179.67,88.37,91.3,Bank Transfer
+ORD-000348,2024-04-30,CUST-0119,Casey Bailey,Keyboard,Electronics,South,Miami,3,73.22,219.66,118.77,100.89,Digital Wallet
+ORD-000349,2024-05-04,CUST-0174,Drew Diaz,Pen Set,Office Supplies,East,New York,1,20.83,20.83,7.43,13.4,Digital Wallet
+ORD-000350,2025-05-04,CUST-0023,Avery Bailey,Blender,Appliances,East,Philadelphia,1,87.85,87.85,50.48,37.37,Digital Wallet
+ORD-000351,2024-01-28,CUST-0012,Rowan Parker,Notebook,Office Supplies,South,Houston,4,4.98,19.92,7.93,11.99,Credit Card
+ORD-000352,2025-10-31,CUST-0145,Casey Bennett,Headphones,Electronics,South,Atlanta,1,161.49,161.49,91.53,69.96,Cash
+ORD-000353,2024-10-16,CUST-0076,Avery Cooper,Office Chair,Furniture,West,Phoenix,1,459.7,459.7,288.07,171.63,Bank Transfer
+ORD-000354,2025-02-11,CUST-0117,Parker Reed,Blender,Appliances,Central,Chicago,1,171.6,171.6,101.23,70.37,Bank Transfer
+ORD-000355,2024-11-25,CUST-0059,Morgan Ward,Laptop,Electronics,Central,Chicago,2,889.58,1779.16,1409.13,370.03,Credit Card
+ORD-000356,2025-04-25,CUST-0163,Jordan Kelly,Blender,Appliances,South,Houston,1,86.45,86.45,50.85,35.6,Credit Card
+ORD-000357,2024-10-15,CUST-0043,Cameron Turner,Stapler,Office Supplies,East,New York,1,17.73,17.73,7.86,9.87,Credit Card
+ORD-000358,2024-05-04,CUST-0035,Logan Flores,Standing Desk,Furniture,East,Baltimore,3,477.2,1431.6,1088.76,342.84,Digital Wallet
+ORD-000359,2025-11-24,CUST-0067,Rowan Parker,Pen Set,Office Supplies,West,Phoenix,4,4.9,19.6,7.11,12.49,Credit Card
+ORD-000360,2025-07-23,CUST-0193,Quinn Price,Coffee Maker,Appliances,West,Phoenix,8,90.35,722.8,426.01,296.79,Digital Wallet
+ORD-000361,2025-01-17,CUST-0156,Jordan Bennett,Desk Lamp,Furniture,East,New York,1,91.48,91.48,46.32,45.16,Digital Wallet
+ORD-000362,2025-05-15,CUST-0150,Taylor Ross,Standing Desk,Furniture,East,Philadelphia,1,726.68,726.68,509.43,217.25,Digital Wallet
+ORD-000363,2025-07-21,CUST-0207,Alex James,Desk Lamp,Furniture,South,Miami,7,41.6,291.2,154.58,136.62,Credit Card
+ORD-000364,2025-07-31,CUST-0089,Quinn Parker,Notebook,Office Supplies,Central,St. Louis,4,7.46,29.84,10.93,18.91,Digital Wallet
+ORD-000365,2024-11-30,CUST-0052,Elliot Bailey,Pen Set,Office Supplies,East,Philadelphia,5,15.06,75.3,27.63,47.67,Cash
+ORD-000366,2025-02-19,CUST-0167,Morgan Bailey,Printer Paper,Office Supplies,West,Los Angeles,1,5.78,5.78,2.71,3.07,Bank Transfer
+ORD-000367,2025-06-08,CUST-0106,Quinn Morgan,Coffee Maker,Appliances,East,New York,7,76.77,537.39,343.66,193.73,Bank Transfer
+ORD-000368,2025-04-21,CUST-0070,Sage Reed,Keyboard,Electronics,East,Baltimore,1,153.7,153.7,84.48,69.22,Digital Wallet
+ORD-000369,2025-05-27,CUST-0059,Morgan Ward,Office Chair,Furniture,East,Boston,3,197.23,591.69,408.3,183.39,Cash
+ORD-000370,2024-03-26,CUST-0150,Taylor Ross,Headphones,Electronics,West,San Francisco,1,225.22,225.22,135.06,90.16,Digital Wallet
+ORD-000371,2025-06-15,CUST-0177,Skyler Brooks,Printer Paper,Office Supplies,West,Phoenix,4,13.31,53.24,24.58,28.66,Credit Card
+ORD-000372,2024-08-28,CUST-0168,Harper Price,Blender,Appliances,West,Phoenix,1,148.01,148.01,83.87,64.14,Bank Transfer
+ORD-000373,2024-11-28,CUST-0071,Emerson Brooks,Laptop,Electronics,East,New York,7,1139.19,7974.33,6572.99,1401.34,Cash
+ORD-000374,2024-08-22,CUST-0159,Morgan Turner,Blender,Appliances,Central,Chicago,3,181.58,544.74,316.28,228.46,Credit Card
+ORD-000375,2024-07-27,CUST-0231,Harper Bennett,Monitor,Electronics,West,Seattle,5,430.69,2153.45,1526.39,627.06,Cash
+ORD-000376,2024-09-26,CUST-0215,Logan Ross,Stapler,Office Supplies,West,San Francisco,5,18.66,93.3,39.95,53.35,Credit Card
+ORD-000377,2024-09-30,CUST-0152,Cameron Price,Stapler,Office Supplies,South,Houston,1,26.22,26.22,10.63,15.59,Debit Card
+ORD-000378,2024-01-27,CUST-0073,Emerson Morgan,Laptop,Electronics,South,Houston,2,1074.02,2148.04,1710.27,437.77,Bank Transfer
+ORD-000379,2025-10-01,CUST-0044,Quinn Ross,Pen Set,Office Supplies,South,Houston,2,5.45,10.9,3.62,7.28,Cash
+ORD-000380,2025-11-19,CUST-0197,Elliot Diaz,Notebook,Office Supplies,Central,St. Louis,2,7.08,14.16,5.12,9.04,Cash
+ORD-000381,2025-12-12,CUST-0172,Drew Cooper,Blender,Appliances,South,Houston,1,155.66,155.66,88.93,66.73,Digital Wallet
+ORD-000382,2024-06-10,CUST-0096,Rowan Cooper,Coffee Maker,Appliances,West,Phoenix,3,137.02,411.06,253.71,157.35,Debit Card
+ORD-000383,2024-04-05,CUST-0129,Alex Parker,Office Chair,Furniture,East,Philadelphia,5,464.06,2320.3,1603.53,716.77,Bank Transfer
+ORD-000384,2025-06-11,CUST-0178,Sage Morgan,Coffee Maker,Appliances,West,San Francisco,1,138.72,138.72,87.54,51.18,Debit Card
+ORD-000385,2025-10-23,CUST-0042,Elliot Turner,Keyboard,Electronics,Central,Minneapolis,6,66.91,401.46,230.9,170.56,Credit Card
+ORD-000386,2024-11-18,CUST-0067,Rowan Parker,Keyboard,Electronics,South,Houston,2,75.19,150.38,78.68,71.7,Credit Card
+ORD-000387,2024-04-27,CUST-0249,Morgan James,Coffee Maker,Appliances,South,Houston,3,64.09,192.27,120.43,71.84,Debit Card
+ORD-000388,2025-12-05,CUST-0024,Reese Ward,Blender,Appliances,South,Houston,1,157.1,157.1,92.47,64.63,Digital Wallet
+ORD-000389,2024-05-26,CUST-0053,Jamie Price,Stapler,Office Supplies,Central,St. Louis,2,25.85,51.7,20.98,30.72,Bank Transfer
+ORD-000390,2025-05-28,CUST-0096,Rowan Cooper,Laptop,Electronics,East,Philadelphia,1,1051.75,1051.75,784.92,266.83,Digital Wallet
+ORD-000391,2025-07-20,CUST-0014,Jamie Kelly,Notebook,Office Supplies,Central,Minneapolis,1,10.83,10.83,4.25,6.58,Debit Card
+ORD-000392,2024-08-20,CUST-0149,Cameron Bell,Laptop,Electronics,Central,Minneapolis,2,660.09,1320.18,1035.1,285.08,Bank Transfer
+ORD-000393,2025-03-28,CUST-0151,Skyler Hayes,Laptop,Electronics,South,Houston,2,846.05,1692.1,1325.91,366.19,Digital Wallet
+ORD-000394,2025-08-19,CUST-0201,Sage Morgan,Laptop,Electronics,South,Atlanta,1,997.17,997.17,814.61,182.56,Credit Card
+ORD-000395,2024-08-06,CUST-0240,Riley Kelly,Headphones,Electronics,East,Philadelphia,2,119.14,238.28,134.02,104.26,Cash
+ORD-000396,2024-02-20,CUST-0076,Avery Cooper,Pen Set,Office Supplies,West,Seattle,5,5.62,28.1,10.24,17.86,Credit Card
+ORD-000397,2024-09-29,CUST-0230,Harper Hayes,Monitor,Electronics,South,Houston,2,491.16,982.32,676.85,305.47,Cash
+ORD-000398,2025-05-28,CUST-0022,Logan Ross,Coffee Maker,Appliances,West,Los Angeles,1,87.09,87.09,55.87,31.22,Cash
+ORD-000399,2024-11-27,CUST-0148,Harper Cooper,Monitor,Electronics,East,Baltimore,6,445.6,2673.6,1771.05,902.55,Credit Card
+ORD-000400,2024-06-21,CUST-0022,Logan Ross,Keyboard,Electronics,Central,Minneapolis,1,41.74,41.74,22.3,19.44,Digital Wallet
+ORD-000401,2024-11-07,CUST-0193,Quinn Price,Standing Desk,Furniture,West,San Francisco,1,303.96,303.96,213.39,90.57,Debit Card
+ORD-000402,2024-01-11,CUST-0206,Elliot Morgan,Pen Set,Office Supplies,West,Seattle,3,8.56,25.68,8.63,17.05,Bank Transfer
+ORD-000403,2024-09-16,CUST-0098,Rowan Bell,Standing Desk,Furniture,Central,St. Louis,2,472.26,944.52,639.93,304.59,Debit Card
+ORD-000404,2024-01-01,CUST-0025,Parker Reed,Keyboard,Electronics,East,Philadelphia,2,45.39,90.78,48.38,42.4,Credit Card
+ORD-000405,2024-03-13,CUST-0190,Riley Hayes,Notebook,Office Supplies,Central,Detroit,3,11.15,33.45,12.53,20.92,Debit Card
+ORD-000406,2025-12-25,CUST-0242,Emerson Gray,Blender,Appliances,West,Seattle,3,106.91,320.73,195.55,125.18,Digital Wallet
+ORD-000407,2024-02-29,CUST-0121,Rowan Gray,Blender,Appliances,West,Seattle,4,147.39,589.56,342.99,246.57,Debit Card
+ORD-000408,2024-01-24,CUST-0128,Morgan Brooks,Notebook,Office Supplies,South,Houston,1,6.08,6.08,2.26,3.82,Digital Wallet
+ORD-000409,2024-12-22,CUST-0072,Alex Bennett,Notebook,Office Supplies,West,Phoenix,5,6.65,33.25,12.63,20.62,Debit Card
+ORD-000410,2024-10-12,CUST-0242,Emerson Gray,Office Chair,Furniture,East,Boston,1,386.06,386.06,256.95,129.11,Bank Transfer
+ORD-000411,2025-11-18,CUST-0185,Parker Bell,Monitor,Electronics,West,Phoenix,1,288.66,288.66,197.3,91.36,Bank Transfer
+ORD-000412,2024-10-14,CUST-0218,Elliot Parker,Keyboard,Electronics,Central,Chicago,7,114.67,802.69,453.14,349.55,Debit Card
+ORD-000413,2024-02-22,CUST-0067,Rowan Parker,Printer Paper,Office Supplies,South,Atlanta,5,15.85,79.25,36.43,42.82,Cash
+ORD-000414,2025-10-26,CUST-0169,Quinn Ross,Headphones,Electronics,East,Boston,6,62.77,376.62,207.0,169.62,Cash
+ORD-000415,2024-06-23,CUST-0126,Morgan James,Laptop,Electronics,Central,Chicago,4,1210.27,4841.08,3689.63,1151.45,Digital Wallet
+ORD-000416,2025-03-11,CUST-0107,Jamie Hayes,Printer Paper,Office Supplies,South,Houston,1,9.54,9.54,4.56,4.98,Cash
+ORD-000417,2024-07-23,CUST-0087,Quinn Carter,Office Chair,Furniture,Central,St. Louis,2,123.35,246.7,163.45,83.25,Debit Card
+ORD-000418,2024-04-18,CUST-0170,Reese Morgan,Standing Desk,Furniture,South,Houston,2,564.0,1128.0,773.02,354.98,Cash
+ORD-000419,2025-11-21,CUST-0189,Parker Flores,Office Chair,Furniture,West,Los Angeles,7,166.35,1164.45,809.77,354.68,Debit Card
+ORD-000420,2024-05-11,CUST-0197,Elliot Diaz,Printer Paper,Office Supplies,South,Atlanta,7,15.32,107.24,52.06,55.18,Credit Card
+ORD-000421,2024-01-25,CUST-0133,Avery Bailey,Pen Set,Office Supplies,Central,Minneapolis,3,6.69,20.07,6.87,13.2,Digital Wallet
+ORD-000422,2025-09-30,CUST-0062,Parker Gray,Stapler,Office Supplies,South,Atlanta,2,8.53,17.06,7.09,9.97,Debit Card
+ORD-000423,2024-12-05,CUST-0246,Casey Cooper,Pen Set,Office Supplies,Central,Detroit,1,18.05,18.05,6.57,11.48,Credit Card
+ORD-000424,2025-07-23,CUST-0179,Morgan Hayes,Blender,Appliances,South,Atlanta,4,109.86,439.44,259.94,179.5,Debit Card
+ORD-000425,2024-10-13,CUST-0152,Cameron Price,Monitor,Electronics,South,Dallas,4,454.94,1819.76,1277.15,542.61,Digital Wallet
+ORD-000426,2024-03-07,CUST-0247,Sage Carter,Printer Paper,Office Supplies,East,Baltimore,7,10.17,71.19,33.45,37.74,Credit Card
+ORD-000427,2024-04-03,CUST-0119,Casey Bailey,Headphones,Electronics,South,Houston,1,122.18,122.18,68.77,53.41,Debit Card
+ORD-000428,2025-01-10,CUST-0067,Rowan Parker,Standing Desk,Furniture,South,Miami,3,526.09,1578.27,1068.97,509.3,Debit Card
+ORD-000429,2024-07-19,CUST-0114,Casey Hayes,Office Chair,Furniture,South,Houston,4,160.35,641.4,419.51,221.89,Digital Wallet
+ORD-000430,2024-08-17,CUST-0213,Rowan Ward,Headphones,Electronics,South,Atlanta,3,157.73,473.19,268.93,204.26,Debit Card
+ORD-000431,2024-09-14,CUST-0227,Drew Bell,Pen Set,Office Supplies,Central,Detroit,2,8.8,17.6,6.07,11.53,Digital Wallet
+ORD-000432,2025-08-06,CUST-0239,Drew Bailey,Office Chair,Furniture,Central,St. Louis,3,456.19,1368.57,947.12,421.45,Debit Card
+ORD-000433,2024-09-10,CUST-0143,Morgan Price,Keyboard,Electronics,West,Los Angeles,2,155.15,310.3,180.1,130.2,Debit Card
+ORD-000434,2024-05-26,CUST-0157,Alex Parker,Headphones,Electronics,East,New York,1,69.66,69.66,40.97,28.69,Bank Transfer
+ORD-000435,2024-11-02,CUST-0123,Rowan Hayes,Pen Set,Office Supplies,South,Dallas,1,9.28,9.28,3.09,6.19,Debit Card
+ORD-000436,2025-04-24,CUST-0119,Casey Bailey,Pen Set,Office Supplies,South,Houston,3,12.52,37.56,13.29,24.27,Cash
+ORD-000437,2024-03-07,CUST-0248,Casey Parker,Laptop,Electronics,East,Philadelphia,3,1176.04,3528.12,2627.65,900.47,Digital Wallet
+ORD-000438,2024-10-25,CUST-0173,Drew Bennett,Desk Lamp,Furniture,Central,Minneapolis,5,68.89,344.45,187.12,157.33,Credit Card
+ORD-000439,2025-11-21,CUST-0105,Taylor Turner,Monitor,Electronics,West,Phoenix,1,197.98,197.98,130.77,67.21,Debit Card
+ORD-000440,2024-01-09,CUST-0060,Harper Price,Notebook,Office Supplies,South,Dallas,4,4.98,19.92,7.31,12.61,Credit Card
+ORD-000441,2025-01-08,CUST-0148,Harper Cooper,Pen Set,Office Supplies,East,New York,1,5.4,5.4,1.79,3.61,Debit Card
+ORD-000442,2025-03-04,CUST-0220,Parker Morgan,Blender,Appliances,Central,St. Louis,2,166.72,333.44,193.5,139.94,Digital Wallet
+ORD-000443,2025-02-01,CUST-0197,Elliot Diaz,Laptop,Electronics,Central,Minneapolis,1,1198.27,1198.27,962.06,236.21,Cash
+ORD-000444,2025-02-06,CUST-0209,Reese Flores,Blender,Appliances,Central,St. Louis,1,109.22,109.22,69.3,39.92,Digital Wallet
+ORD-000445,2025-08-15,CUST-0122,Parker Ross,Laptop,Electronics,Central,Chicago,3,1174.5,3523.5,2632.6,890.9,Debit Card
+ORD-000446,2024-06-02,CUST-0195,Avery Parker,Office Chair,Furniture,Central,Chicago,4,414.02,1656.08,1066.83,589.25,Cash
+ORD-000447,2025-06-16,CUST-0232,Taylor Carter,Keyboard,Electronics,South,Atlanta,6,45.37,272.22,142.44,129.78,Cash
+ORD-000448,2025-06-09,CUST-0226,Jamie Bell,Headphones,Electronics,West,Los Angeles,2,75.25,150.5,85.81,64.69,Bank Transfer
+ORD-000449,2024-08-25,CUST-0114,Casey Hayes,Keyboard,Electronics,West,Los Angeles,5,170.29,851.45,454.95,396.5,Debit Card
+ORD-000450,2024-11-05,CUST-0009,Avery Cook,Printer Paper,Office Supplies,South,Miami,3,16.56,49.68,23.41,26.27,Bank Transfer
+ORD-000451,2024-04-09,CUST-0024,Reese Ward,Keyboard,Electronics,West,Seattle,6,35.87,215.22,122.37,92.85,Credit Card
+ORD-000452,2024-05-04,CUST-0128,Morgan Brooks,Stapler,Office Supplies,East,New York,2,21.93,43.86,18.22,25.64,Credit Card
+ORD-000453,2024-09-24,CUST-0067,Rowan Parker,Printer Paper,Office Supplies,South,Miami,1,9.64,9.64,4.52,5.12,Digital Wallet
+ORD-000454,2024-09-22,CUST-0031,Harper Price,Desk Lamp,Furniture,Central,Detroit,4,22.4,89.6,47.95,41.65,Digital Wallet
+ORD-000455,2025-03-20,CUST-0077,Logan Bell,Pen Set,Office Supplies,Central,St. Louis,3,19.84,59.52,21.9,37.62,Debit Card
+ORD-000456,2025-10-04,CUST-0157,Alex Parker,Printer Paper,Office Supplies,South,Miami,5,8.83,44.15,21.27,22.88,Credit Card
+ORD-000457,2024-06-09,CUST-0242,Emerson Gray,Blender,Appliances,West,Seattle,2,75.46,150.92,86.56,64.36,Credit Card
+ORD-000458,2025-01-14,CUST-0094,Harper Gray,Notebook,Office Supplies,West,Seattle,1,11.24,11.24,4.32,6.92,Debit Card
+ORD-000459,2025-11-28,CUST-0239,Drew Bailey,Notebook,Office Supplies,West,Los Angeles,5,9.18,45.9,16.65,29.25,Digital Wallet
+ORD-000460,2025-10-03,CUST-0175,Skyler Bell,Notebook,Office Supplies,South,Atlanta,2,4.18,8.36,3.16,5.2,Digital Wallet
+ORD-000461,2024-08-17,CUST-0038,Emerson Diaz,Headphones,Electronics,West,San Francisco,3,113.58,340.74,201.49,139.25,Bank Transfer
+ORD-000462,2024-01-27,CUST-0135,Sage Bell,Office Chair,Furniture,West,Phoenix,4,172.55,690.2,440.16,250.04,Debit Card
+ORD-000463,2025-11-10,CUST-0183,Reese Cook,Keyboard,Electronics,South,Houston,2,60.19,120.38,63.97,56.41,Bank Transfer
+ORD-000464,2024-12-05,CUST-0176,Avery Turner,Printer Paper,Office Supplies,East,Baltimore,1,6.71,6.71,3.11,3.6,Cash
+ORD-000465,2025-11-15,CUST-0232,Taylor Carter,Notebook,Office Supplies,West,Seattle,2,6.35,12.7,5.06,7.64,Bank Transfer
+ORD-000466,2025-04-13,CUST-0180,Emerson Bennett,Headphones,Electronics,Central,Detroit,3,114.65,343.95,204.62,139.33,Credit Card
+ORD-000467,2025-06-16,CUST-0114,Casey Hayes,Pen Set,Office Supplies,West,Seattle,5,5.21,26.05,8.71,17.34,Credit Card
+ORD-000468,2024-06-07,CUST-0217,Parker Carter,Printer Paper,Office Supplies,Central,Minneapolis,4,14.38,57.52,28.05,29.47,Credit Card
+ORD-000469,2025-03-28,CUST-0124,Skyler James,Desk Lamp,Furniture,West,Los Angeles,2,71.67,143.34,73.5,69.84,Credit Card
+ORD-000470,2024-03-26,CUST-0136,Sage Brooks,Standing Desk,Furniture,Central,Chicago,3,500.21,1500.63,1111.26,389.37,Credit Card
+ORD-000471,2025-08-04,CUST-0022,Logan Ross,Stapler,Office Supplies,East,New York,3,16.25,48.75,20.69,28.06,Bank Transfer
+ORD-000472,2024-08-29,CUST-0025,Parker Reed,Blender,Appliances,East,Baltimore,1,94.94,94.94,56.74,38.2,Digital Wallet
+ORD-000473,2025-02-28,CUST-0095,Skyler Ross,Stapler,Office Supplies,West,San Francisco,1,7.14,7.14,2.96,4.18,Debit Card
+ORD-000474,2024-09-11,CUST-0215,Logan Ross,Office Chair,Furniture,South,Houston,2,413.98,827.96,558.57,269.39,Credit Card
+ORD-000475,2024-07-15,CUST-0007,Elliot Bell,Headphones,Electronics,Central,St. Louis,1,209.83,209.83,115.09,94.74,Bank Transfer
+ORD-000476,2024-01-17,CUST-0121,Rowan Gray,Office Chair,Furniture,East,Boston,2,373.56,747.12,491.62,255.5,Digital Wallet
+ORD-000477,2024-11-22,CUST-0217,Parker Carter,Notebook,Office Supplies,Central,Detroit,1,7.16,7.16,2.63,4.53,Credit Card
+ORD-000478,2025-09-01,CUST-0102,Parker Cook,Laptop,Electronics,East,Philadelphia,1,659.81,659.81,539.18,120.63,Cash
+ORD-000479,2025-02-19,CUST-0094,Harper Gray,Desk Lamp,Furniture,South,Miami,1,56.29,56.29,29.75,26.54,Cash
+ORD-000480,2025-06-10,CUST-0008,Rowan Flores,Standing Desk,Furniture,West,Los Angeles,2,774.21,1548.42,1062.93,485.49,Credit Card
+ORD-000481,2024-07-21,CUST-0080,Elliot Bell,Printer Paper,Office Supplies,West,Seattle,6,14.81,88.86,39.06,49.8,Cash
+ORD-000482,2025-10-20,CUST-0153,Taylor Parker,Monitor,Electronics,South,Miami,1,494.51,494.51,326.5,168.01,Bank Transfer
+ORD-000483,2025-03-29,CUST-0045,Sage James,Monitor,Electronics,West,Phoenix,4,481.37,1925.48,1299.79,625.69,Cash
+ORD-000484,2025-04-24,CUST-0065,Morgan Brooks,Standing Desk,Furniture,Central,Detroit,2,686.17,1372.34,979.7,392.64,Digital Wallet
+ORD-000485,2024-05-14,CUST-0011,Drew Bennett,Office Chair,Furniture,West,Los Angeles,1,133.59,133.59,88.12,45.47,Debit Card
+ORD-000486,2025-08-14,CUST-0224,Riley Bennett,Blender,Appliances,West,Phoenix,1,134.74,134.74,79.69,55.05,Cash
+ORD-000487,2025-04-30,CUST-0061,Rowan Hayes,Notebook,Office Supplies,South,Miami,1,4.96,4.96,1.81,3.15,Debit Card
+ORD-000488,2024-02-14,CUST-0150,Taylor Ross,Stapler,Office Supplies,Central,Chicago,1,15.36,15.36,6.28,9.08,Debit Card
+ORD-000489,2025-11-24,CUST-0085,Logan Ross,Monitor,Electronics,West,Phoenix,3,263.66,790.98,543.86,247.12,Digital Wallet
+ORD-000490,2024-08-29,CUST-0132,Sage Hayes,Blender,Appliances,Central,Chicago,1,40.0,40.0,24.38,15.62,Debit Card
+ORD-000491,2025-01-13,CUST-0245,Harper Parker,Laptop,Electronics,East,Boston,2,935.77,1871.54,1491.32,380.22,Digital Wallet
+ORD-000492,2024-01-08,CUST-0132,Sage Hayes,Pen Set,Office Supplies,West,San Francisco,2,6.24,12.48,4.61,7.87,Cash
+ORD-000493,2024-08-31,CUST-0207,Alex James,Coffee Maker,Appliances,South,Dallas,4,174.0,696.0,418.1,277.9,Cash
+ORD-000494,2025-08-22,CUST-0239,Drew Bailey,Pen Set,Office Supplies,South,Houston,6,12.53,75.18,26.3,48.88,Credit Card
+ORD-000495,2025-02-10,CUST-0025,Parker Reed,Notebook,Office Supplies,West,Seattle,2,8.95,17.9,6.54,11.36,Digital Wallet
+ORD-000496,2024-02-07,CUST-0109,Jordan Ward,Monitor,Electronics,West,Seattle,3,249.86,749.58,497.72,251.86,Cash
+ORD-000497,2025-05-14,CUST-0213,Rowan Ward,Desk Lamp,Furniture,Central,Minneapolis,3,25.49,76.47,37.92,38.55,Bank Transfer
+ORD-000498,2025-11-11,CUST-0026,Quinn Bell,Headphones,Electronics,West,Seattle,1,198.21,198.21,111.67,86.54,Debit Card
+ORD-000499,2024-08-18,CUST-0139,Logan Brooks,Stapler,Office Supplies,West,San Francisco,7,27.19,190.33,83.83,106.5,Debit Card
+ORD-000500,2025-08-09,CUST-0211,Skyler Brooks,Laptop,Electronics,West,Seattle,2,1238.45,2476.9,2028.37,448.53,Debit Card
+ORD-000501,2024-02-28,CUST-0102,Parker Cook,Headphones,Electronics,East,Baltimore,2,91.66,183.32,110.88,72.44,Credit Card
+ORD-000502,2025-11-29,CUST-0020,Drew Ross,Monitor,Electronics,East,Baltimore,1,421.39,421.39,285.74,135.65,Credit Card
+ORD-000503,2025-03-31,CUST-0177,Skyler Brooks,Keyboard,Electronics,South,Dallas,8,154.73,1237.84,647.25,590.59,Digital Wallet
+ORD-000504,2024-02-16,CUST-0181,Morgan Morgan,Pen Set,Office Supplies,Central,Chicago,1,8.24,8.24,2.76,5.48,Digital Wallet
+ORD-000505,2025-01-22,CUST-0196,Cameron Turner,Notebook,Office Supplies,East,New York,2,5.14,10.28,4.07,6.21,Credit Card
+ORD-000506,2025-07-07,CUST-0123,Rowan Hayes,Pen Set,Office Supplies,South,Atlanta,3,4.4,13.2,4.43,8.77,Credit Card
+ORD-000507,2024-01-23,CUST-0167,Morgan Bailey,Printer Paper,Office Supplies,South,Houston,6,14.82,88.92,39.33,49.59,Digital Wallet
+ORD-000508,2025-09-30,CUST-0156,Jordan Bennett,Pen Set,Office Supplies,West,Seattle,6,11.81,70.86,24.59,46.27,Credit Card
+ORD-000509,2025-03-18,CUST-0008,Rowan Flores,Blender,Appliances,East,Boston,2,121.14,242.28,144.74,97.54,Digital Wallet
+ORD-000510,2025-04-26,CUST-0159,Morgan Turner,Laptop,Electronics,East,Philadelphia,2,764.08,1528.16,1166.73,361.43,Cash
+ORD-000511,2024-01-17,CUST-0129,Alex Parker,Standing Desk,Furniture,Central,Chicago,3,780.45,2341.35,1645.89,695.46,Bank Transfer
+ORD-000512,2024-08-03,CUST-0238,Drew Turner,Stapler,Office Supplies,West,San Francisco,1,25.52,25.52,11.29,14.23,Cash
+ORD-000513,2024-03-23,CUST-0246,Casey Cooper,Laptop,Electronics,Central,St. Louis,1,1138.07,1138.07,853.95,284.12,Credit Card
+ORD-000514,2024-04-15,CUST-0111,Avery Carter,Desk Lamp,Furniture,South,Dallas,3,53.51,160.53,82.76,77.77,Debit Card
+ORD-000515,2025-09-06,CUST-0073,Emerson Morgan,Coffee Maker,Appliances,East,New York,2,138.79,277.58,162.04,115.54,Digital Wallet
+ORD-000516,2024-08-21,CUST-0034,Harper Parker,Standing Desk,Furniture,Central,Minneapolis,2,466.48,932.96,673.16,259.8,Cash
+ORD-000517,2025-06-12,CUST-0060,Harper Price,Coffee Maker,Appliances,South,Miami,1,106.12,106.12,67.01,39.11,Cash
+ORD-000518,2025-01-26,CUST-0147,Casey Bennett,Standing Desk,Furniture,Central,Detroit,4,690.37,2761.48,1950.71,810.77,Bank Transfer
+ORD-000519,2025-12-25,CUST-0017,Harper Reed,Desk Lamp,Furniture,East,Philadelphia,4,73.75,295.0,155.82,139.18,Digital Wallet
+ORD-000520,2025-05-22,CUST-0136,Sage Brooks,Blender,Appliances,East,New York,1,118.36,118.36,72.85,45.51,Bank Transfer
+ORD-000521,2024-06-28,CUST-0234,Sage Price,Headphones,Electronics,South,Dallas,1,177.48,177.48,99.95,77.53,Debit Card
+ORD-000522,2025-02-21,CUST-0175,Skyler Bell,Coffee Maker,Appliances,South,Dallas,1,208.91,208.91,126.47,82.44,Bank Transfer
+ORD-000523,2025-12-17,CUST-0149,Cameron Bell,Standing Desk,Furniture,East,Boston,7,423.23,2962.61,2156.1,806.51,Credit Card
+ORD-000524,2024-09-10,CUST-0050,Riley Cook,Laptop,Electronics,Central,Detroit,3,1424.91,4274.73,3196.87,1077.86,Debit Card
+ORD-000525,2025-03-22,CUST-0185,Parker Bell,Stapler,Office Supplies,West,Phoenix,3,15.86,47.58,19.67,27.91,Debit Card
+ORD-000526,2025-04-09,CUST-0154,Parker Price,Coffee Maker,Appliances,East,New York,1,82.34,82.34,50.18,32.16,Cash
+ORD-000527,2024-02-09,CUST-0213,Rowan Ward,Desk Lamp,Furniture,South,Atlanta,7,66.91,468.37,237.86,230.51,Digital Wallet
+ORD-000528,2024-04-17,CUST-0085,Logan Ross,Stapler,Office Supplies,West,San Francisco,3,12.99,38.97,16.48,22.49,Cash
+ORD-000529,2024-12-12,CUST-0112,Harper Brooks,Notebook,Office Supplies,Central,St. Louis,4,3.69,14.76,5.45,9.31,Bank Transfer
+ORD-000530,2024-02-01,CUST-0121,Rowan Gray,Monitor,Electronics,East,Boston,5,192.28,961.4,637.27,324.13,Credit Card
+ORD-000531,2024-04-23,CUST-0073,Emerson Morgan,Stapler,Office Supplies,East,Baltimore,2,23.76,47.52,19.35,28.17,Credit Card
+ORD-000532,2025-10-25,CUST-0234,Sage Price,Desk Lamp,Furniture,South,Dallas,2,79.54,159.08,86.24,72.84,Bank Transfer
+ORD-000533,2024-07-30,CUST-0048,Drew Price,Keyboard,Electronics,Central,Minneapolis,2,68.85,137.7,73.62,64.08,Cash
+ORD-000534,2025-05-29,CUST-0229,Quinn Turner,Desk Lamp,Furniture,East,Boston,3,37.6,112.8,61.35,51.45,Digital Wallet
+ORD-000535,2025-04-21,CUST-0041,Morgan Ward,Monitor,Electronics,South,Miami,1,382.19,382.19,267.8,114.39,Credit Card
+ORD-000536,2025-01-12,CUST-0012,Rowan Parker,Blender,Appliances,West,Phoenix,1,58.66,58.66,34.28,24.38,Bank Transfer
+ORD-000537,2024-10-19,CUST-0014,Jamie Kelly,Blender,Appliances,West,Los Angeles,3,127.03,381.09,217.7,163.39,Debit Card
+ORD-000538,2025-01-01,CUST-0150,Taylor Ross,Monitor,Electronics,Central,Chicago,4,378.72,1514.88,1118.28,396.6,Credit Card
+ORD-000539,2024-06-11,CUST-0087,Quinn Carter,Pen Set,Office Supplies,Central,Chicago,2,13.32,26.64,8.84,17.8,Digital Wallet
+ORD-000540,2024-12-13,CUST-0216,Jamie Hayes,Desk Lamp,Furniture,Central,Chicago,3,45.19,135.57,70.45,65.12,Debit Card
+ORD-000541,2024-04-29,CUST-0018,Skyler Reed,Printer Paper,Office Supplies,West,Phoenix,3,14.51,43.53,20.32,23.21,Debit Card
+ORD-000542,2024-11-20,CUST-0091,Taylor Morgan,Standing Desk,Furniture,West,Los Angeles,2,443.62,887.24,629.91,257.33,Debit Card
+ORD-000543,2024-12-02,CUST-0082,Harper Ross,Office Chair,Furniture,West,Seattle,3,369.82,1109.46,701.14,408.32,Cash
+ORD-000544,2024-08-25,CUST-0043,Cameron Turner,Monitor,Electronics,South,Atlanta,5,483.89,2419.45,1740.47,678.98,Debit Card
+ORD-000545,2024-04-12,CUST-0058,Skyler Ward,Laptop,Electronics,West,Los Angeles,1,721.51,721.51,588.28,133.23,Cash
+ORD-000546,2024-05-04,CUST-0094,Harper Gray,Printer Paper,Office Supplies,West,Los Angeles,3,12.37,37.11,17.99,19.12,Debit Card
+ORD-000547,2025-07-05,CUST-0106,Quinn Morgan,Printer Paper,Office Supplies,South,Dallas,4,7.51,30.04,13.47,16.57,Cash
+ORD-000548,2025-10-13,CUST-0249,Morgan James,Office Chair,Furniture,East,Baltimore,2,141.38,282.76,197.08,85.68,Bank Transfer
+ORD-000549,2025-08-04,CUST-0210,Sage Price,Pen Set,Office Supplies,Central,Minneapolis,2,4.02,8.04,2.85,5.19,Credit Card
+ORD-000550,2024-05-31,CUST-0083,Taylor Diaz,Printer Paper,Office Supplies,Central,Minneapolis,2,15.6,31.2,14.62,16.58,Bank Transfer
+ORD-000551,2024-02-12,CUST-0176,Avery Turner,Standing Desk,Furniture,South,Houston,1,702.53,702.53,522.38,180.15,Debit Card
+ORD-000552,2024-12-31,CUST-0091,Taylor Morgan,Pen Set,Office Supplies,Central,Minneapolis,2,6.11,12.22,4.43,7.79,Bank Transfer
+ORD-000553,2024-11-29,CUST-0121,Rowan Gray,Office Chair,Furniture,Central,Minneapolis,4,193.23,772.92,492.46,280.46,Cash
+ORD-000554,2025-05-02,CUST-0025,Parker Reed,Laptop,Electronics,South,Houston,3,718.05,2154.15,1584.46,569.69,Cash
+ORD-000555,2024-04-25,CUST-0119,Casey Bailey,Stapler,Office Supplies,South,Dallas,6,17.45,104.7,44.12,60.58,Bank Transfer
+ORD-000556,2024-12-18,CUST-0124,Skyler James,Notebook,Office Supplies,West,Los Angeles,5,2.88,14.4,5.46,8.94,Debit Card
+ORD-000557,2025-10-04,CUST-0031,Harper Price,Desk Lamp,Furniture,South,Houston,1,58.09,58.09,28.42,29.67,Digital Wallet
+ORD-000558,2024-02-24,CUST-0016,Reese Kelly,Headphones,Electronics,South,Atlanta,3,142.78,428.34,263.11,165.23,Credit Card
+ORD-000559,2025-10-11,CUST-0056,Parker Turner,Office Chair,Furniture,South,Houston,1,283.37,283.37,193.32,90.05,Debit Card
+ORD-000560,2025-08-01,CUST-0055,Harper Gray,Office Chair,Furniture,Central,Chicago,2,312.17,624.34,433.96,190.38,Debit Card
+ORD-000561,2024-05-15,CUST-0041,Morgan Ward,Stapler,Office Supplies,East,Baltimore,1,23.72,23.72,10.13,13.59,Digital Wallet
+ORD-000562,2025-08-19,CUST-0188,Quinn Flores,Pen Set,Office Supplies,East,Philadelphia,2,8.45,16.9,6.2,10.7,Cash
+ORD-000563,2024-01-25,CUST-0249,Morgan James,Laptop,Electronics,Central,Chicago,4,1211.45,4845.8,3884.4,961.4,Credit Card
+ORD-000564,2025-05-02,CUST-0034,Harper Parker,Standing Desk,Furniture,East,New York,1,747.23,747.23,557.33,189.9,Credit Card
+ORD-000565,2025-03-02,CUST-0061,Rowan Hayes,Monitor,Electronics,West,Seattle,1,188.92,188.92,136.23,52.69,Bank Transfer
+ORD-000566,2024-06-20,CUST-0164,Skyler Cook,Keyboard,Electronics,West,Los Angeles,7,66.67,466.69,242.03,224.66,Cash
+ORD-000567,2024-03-15,CUST-0143,Morgan Price,Desk Lamp,Furniture,East,New York,4,72.29,289.16,141.74,147.42,Bank Transfer
+ORD-000568,2025-09-01,CUST-0161,Skyler Ward,Blender,Appliances,West,Seattle,2,90.4,180.8,113.01,67.79,Credit Card
+ORD-000569,2025-01-28,CUST-0235,Drew Morgan,Monitor,Electronics,East,New York,3,346.47,1039.41,755.06,284.35,Digital Wallet
+ORD-000570,2025-10-23,CUST-0126,Morgan James,Headphones,Electronics,Central,Minneapolis,1,114.66,114.66,64.08,50.58,Credit Card
+ORD-000571,2024-08-29,CUST-0176,Avery Turner,Printer Paper,Office Supplies,Central,Minneapolis,6,9.64,57.84,26.36,31.48,Debit Card
+ORD-000572,2025-01-22,CUST-0093,Avery Parker,Pen Set,Office Supplies,East,Boston,1,9.15,9.15,3.38,5.77,Credit Card
+ORD-000573,2025-09-10,CUST-0244,Sage Hayes,Desk Lamp,Furniture,Central,Chicago,2,54.73,109.46,60.07,49.39,Credit Card
+ORD-000574,2025-12-27,CUST-0146,Jordan Bailey,Monitor,Electronics,West,Los Angeles,1,295.59,295.59,206.83,88.76,Cash
+ORD-000575,2025-01-03,CUST-0237,Casey Ross,Printer Paper,Office Supplies,South,Miami,4,11.86,47.44,21.6,25.84,Credit Card
+ORD-000576,2024-10-03,CUST-0076,Avery Cooper,Pen Set,Office Supplies,East,New York,4,9.54,38.16,13.63,24.53,Digital Wallet
+ORD-000577,2024-09-09,CUST-0087,Quinn Carter,Headphones,Electronics,Central,St. Louis,6,116.3,697.8,414.73,283.07,Bank Transfer
+ORD-000578,2024-08-09,CUST-0109,Jordan Ward,Printer Paper,Office Supplies,South,Miami,3,5.66,16.98,8.12,8.86,Credit Card
+ORD-000579,2024-01-07,CUST-0145,Casey Bennett,Stapler,Office Supplies,South,Dallas,3,18.84,56.52,24.04,32.48,Bank Transfer
+ORD-000580,2025-10-30,CUST-0038,Emerson Diaz,Blender,Appliances,South,Atlanta,4,162.63,650.52,369.72,280.8,Digital Wallet
+ORD-000581,2025-04-09,CUST-0151,Skyler Hayes,Pen Set,Office Supplies,East,Boston,4,18.64,74.56,25.38,49.18,Digital Wallet
+ORD-000582,2025-04-21,CUST-0115,Quinn Price,Office Chair,Furniture,Central,Detroit,1,299.75,299.75,204.14,95.61,Bank Transfer
+ORD-000583,2025-05-04,CUST-0194,Riley Flores,Headphones,Electronics,Central,St. Louis,7,179.6,1257.2,720.43,536.77,Bank Transfer
+ORD-000584,2025-11-29,CUST-0199,Riley Bell,Stapler,Office Supplies,East,Baltimore,4,15.64,62.56,25.39,37.17,Cash
+ORD-000585,2024-08-30,CUST-0215,Logan Ross,Office Chair,Furniture,West,Phoenix,1,120.38,120.38,79.63,40.75,Cash
+ORD-000586,2024-04-01,CUST-0146,Jordan Bailey,Laptop,Electronics,East,Boston,4,977.79,3911.16,3155.75,755.41,Credit Card
+ORD-000587,2025-07-03,CUST-0199,Riley Bell,Standing Desk,Furniture,Central,St. Louis,1,335.12,335.12,237.97,97.15,Bank Transfer
+ORD-000588,2024-04-29,CUST-0031,Harper Price,Pen Set,Office Supplies,South,Atlanta,7,4.62,32.34,11.69,20.65,Bank Transfer
+ORD-000589,2024-01-07,CUST-0066,Parker Carter,Pen Set,Office Supplies,South,Atlanta,1,5.19,5.19,1.77,3.42,Digital Wallet
+ORD-000590,2024-01-21,CUST-0208,Riley Kelly,Headphones,Electronics,East,New York,3,213.2,639.6,367.8,271.8,Debit Card
+ORD-000591,2024-09-03,CUST-0073,Emerson Morgan,Blender,Appliances,Central,Detroit,4,60.29,241.16,143.24,97.92,Credit Card
+ORD-000592,2025-12-08,CUST-0021,Rowan Carter,Laptop,Electronics,Central,Minneapolis,5,1008.53,5042.65,3973.17,1069.48,Debit Card
+ORD-000593,2025-06-07,CUST-0241,Jamie Parker,Notebook,Office Supplies,West,Los Angeles,1,11.67,11.67,4.66,7.01,Credit Card
+ORD-000594,2024-01-05,CUST-0247,Sage Carter,Standing Desk,Furniture,Central,Detroit,5,260.12,1300.6,990.07,310.53,Credit Card
+ORD-000595,2024-04-03,CUST-0152,Cameron Price,Stapler,Office Supplies,Central,Detroit,4,6.92,27.68,10.97,16.71,Debit Card
+ORD-000596,2025-03-19,CUST-0213,Rowan Ward,Laptop,Electronics,East,Boston,4,822.3,3289.2,2603.92,685.28,Bank Transfer
+ORD-000597,2024-08-15,CUST-0191,Sage Parker,Stapler,Office Supplies,South,Houston,5,19.34,96.7,40.49,56.21,Debit Card
+ORD-000598,2025-11-11,CUST-0232,Taylor Carter,Pen Set,Office Supplies,West,Phoenix,2,12.49,24.98,9.07,15.91,Cash
+ORD-000599,2025-01-13,CUST-0226,Jamie Bell,Stapler,Office Supplies,East,Boston,1,14.47,14.47,5.81,8.66,Cash
+ORD-000600,2024-11-21,CUST-0011,Drew Bennett,Coffee Maker,Appliances,East,Philadelphia,2,214.87,429.74,273.58,156.16,Bank Transfer
+ORD-000601,2024-07-16,CUST-0127,Harper Price,Standing Desk,Furniture,East,Philadelphia,7,812.53,5687.71,4129.28,1558.43,Digital Wallet
+ORD-000602,2024-05-22,CUST-0032,Parker Bell,Headphones,Electronics,West,San Francisco,3,150.22,450.66,257.86,192.8,Bank Transfer
+ORD-000603,2024-03-20,CUST-0139,Logan Brooks,Printer Paper,Office Supplies,West,San Francisco,1,8.19,8.19,3.83,4.36,Debit Card
+ORD-000604,2024-06-12,CUST-0036,Riley Morgan,Standing Desk,Furniture,East,Baltimore,1,347.21,347.21,235.98,111.23,Debit Card
+ORD-000605,2025-03-16,CUST-0022,Logan Ross,Keyboard,Electronics,South,Dallas,3,49.35,148.05,83.55,64.5,Cash
+ORD-000606,2024-08-06,CUST-0065,Morgan Brooks,Desk Lamp,Furniture,Central,Chicago,2,21.35,42.7,22.55,20.15,Debit Card
+ORD-000607,2025-04-28,CUST-0014,Jamie Kelly,Monitor,Electronics,South,Dallas,5,164.51,822.55,557.5,265.05,Credit Card
+ORD-000608,2025-06-26,CUST-0059,Morgan Ward,Headphones,Electronics,South,Miami,3,134.36,403.08,229.92,173.16,Bank Transfer
+ORD-000609,2025-09-29,CUST-0215,Logan Ross,Pen Set,Office Supplies,West,Seattle,5,4.04,20.2,6.99,13.21,Credit Card
+ORD-000610,2024-02-21,CUST-0135,Sage Bell,Notebook,Office Supplies,Central,Chicago,1,10.69,10.69,3.93,6.76,Cash
+ORD-000611,2024-10-05,CUST-0140,Logan Ross,Notebook,Office Supplies,South,Dallas,4,10.51,42.04,15.12,26.92,Digital Wallet
+ORD-000612,2024-11-03,CUST-0231,Harper Bennett,Keyboard,Electronics,South,Dallas,1,158.2,158.2,92.11,66.09,Digital Wallet
+ORD-000613,2024-07-24,CUST-0192,Sage Turner,Pen Set,Office Supplies,Central,St. Louis,2,6.24,12.48,4.22,8.26,Credit Card
+ORD-000614,2024-05-30,CUST-0033,Elliot James,Pen Set,Office Supplies,East,Boston,2,4.49,8.98,3.06,5.92,Credit Card
+ORD-000615,2025-08-16,CUST-0107,Jamie Hayes,Pen Set,Office Supplies,Central,Chicago,5,11.76,58.8,20.03,38.77,Bank Transfer
+ORD-000616,2025-03-12,CUST-0062,Parker Gray,Coffee Maker,Appliances,South,Dallas,3,79.31,237.93,154.6,83.33,Debit Card
+ORD-000617,2024-05-03,CUST-0184,Drew Parker,Desk Lamp,Furniture,West,Seattle,1,80.6,80.6,43.2,37.4,Cash
+ORD-000618,2024-12-25,CUST-0115,Quinn Price,Office Chair,Furniture,East,Baltimore,6,403.66,2421.96,1656.12,765.84,Digital Wallet
+ORD-000619,2025-12-13,CUST-0233,Quinn Cooper,Standing Desk,Furniture,South,Dallas,1,291.29,291.29,218.82,72.47,Credit Card
+ORD-000620,2024-03-03,CUST-0072,Alex Bennett,Standing Desk,Furniture,West,Seattle,2,514.33,1028.66,739.63,289.03,Bank Transfer
+ORD-000621,2024-04-12,CUST-0130,Taylor Ward,Headphones,Electronics,East,Boston,6,67.65,405.9,248.02,157.88,Bank Transfer
+ORD-000622,2024-10-19,CUST-0208,Riley Kelly,Blender,Appliances,South,Dallas,1,98.09,98.09,60.55,37.54,Digital Wallet
+ORD-000623,2025-09-28,CUST-0017,Harper Reed,Headphones,Electronics,South,Houston,1,143.14,143.14,84.84,58.3,Bank Transfer
+ORD-000624,2024-03-26,CUST-0099,Emerson Hayes,Notebook,Office Supplies,West,San Francisco,5,8.14,40.7,15.3,25.4,Debit Card
+ORD-000625,2025-03-22,CUST-0088,Harper Brooks,Coffee Maker,Appliances,East,Boston,6,186.26,1117.56,661.32,456.24,Debit Card
+ORD-000626,2024-02-27,CUST-0114,Casey Hayes,Desk Lamp,Furniture,South,Houston,1,89.63,89.63,47.34,42.29,Credit Card
+ORD-000627,2024-12-04,CUST-0068,Taylor Parker,Blender,Appliances,West,Phoenix,7,151.23,1058.61,632.13,426.48,Cash
+ORD-000628,2025-02-17,CUST-0095,Skyler Ross,Monitor,Electronics,South,Dallas,1,431.16,431.16,301.16,130.0,Bank Transfer
+ORD-000629,2025-06-22,CUST-0139,Logan Brooks,Headphones,Electronics,West,Phoenix,4,122.32,489.28,280.46,208.82,Bank Transfer
+ORD-000630,2025-01-29,CUST-0207,Alex James,Printer Paper,Office Supplies,East,New York,2,8.92,17.84,8.18,9.66,Digital Wallet
+ORD-000631,2024-08-16,CUST-0095,Skyler Ross,Laptop,Electronics,East,New York,3,1270.73,3812.19,3142.64,669.55,Debit Card
+ORD-000632,2025-02-28,CUST-0039,Elliot Carter,Stapler,Office Supplies,West,Phoenix,3,25.32,75.96,32.9,43.06,Bank Transfer
+ORD-000633,2025-01-03,CUST-0210,Sage Price,Laptop,Electronics,South,Atlanta,8,1167.43,9339.44,7680.19,1659.25,Bank Transfer
+ORD-000634,2025-01-17,CUST-0013,Elliot Cooper,Printer Paper,Office Supplies,West,Los Angeles,7,9.6,67.2,31.34,35.86,Debit Card
+ORD-000635,2025-06-23,CUST-0243,Parker Bailey,Standing Desk,Furniture,Central,Minneapolis,5,595.89,2979.45,2219.1,760.35,Bank Transfer
+ORD-000636,2024-06-23,CUST-0056,Parker Turner,Monitor,Electronics,South,Houston,1,306.41,306.41,215.21,91.2,Debit Card
+ORD-000637,2024-01-30,CUST-0087,Quinn Carter,Coffee Maker,Appliances,East,Boston,3,107.91,323.73,193.08,130.65,Debit Card
+ORD-000638,2024-01-22,CUST-0226,Jamie Bell,Office Chair,Furniture,South,Houston,1,449.84,449.84,283.85,165.99,Credit Card
+ORD-000639,2024-10-28,CUST-0218,Elliot Parker,Monitor,Electronics,Central,Detroit,2,231.62,463.24,342.75,120.49,Bank Transfer
+ORD-000640,2025-04-01,CUST-0121,Rowan Gray,Monitor,Electronics,South,Miami,2,446.66,893.32,600.29,293.03,Debit Card
+ORD-000641,2024-08-24,CUST-0208,Riley Kelly,Stapler,Office Supplies,East,Philadelphia,1,6.01,6.01,2.52,3.49,Cash
+ORD-000642,2024-02-19,CUST-0024,Reese Ward,Printer Paper,Office Supplies,West,Phoenix,3,6.29,18.87,8.76,10.11,Credit Card
+ORD-000643,2025-05-18,CUST-0157,Alex Parker,Office Chair,Furniture,East,Philadelphia,2,227.97,455.94,288.39,167.55,Credit Card
+ORD-000644,2025-02-15,CUST-0211,Skyler Brooks,Coffee Maker,Appliances,South,Atlanta,1,219.26,219.26,129.53,89.73,Debit Card
+ORD-000645,2025-07-14,CUST-0136,Sage Brooks,Headphones,Electronics,West,Los Angeles,4,248.66,994.64,592.6,402.04,Cash
+ORD-000646,2024-09-30,CUST-0051,Rowan James,Coffee Maker,Appliances,West,San Francisco,1,211.49,211.49,138.8,72.69,Digital Wallet
+ORD-000647,2024-08-23,CUST-0081,Riley Cook,Blender,Appliances,Central,St. Louis,4,61.5,246.0,139.39,106.61,Cash
+ORD-000648,2025-12-22,CUST-0095,Skyler Ross,Notebook,Office Supplies,Central,Minneapolis,5,11.38,56.9,20.9,36.0,Cash
+ORD-000649,2024-06-02,CUST-0090,Morgan Kelly,Standing Desk,Furniture,Central,Minneapolis,1,674.29,674.29,488.27,186.02,Digital Wallet
+ORD-000650,2025-08-14,CUST-0088,Harper Brooks,Standing Desk,Furniture,West,Los Angeles,2,370.38,740.76,550.42,190.34,Credit Card
+ORD-000651,2025-08-27,CUST-0221,Casey Reed,Stapler,Office Supplies,West,Seattle,4,11.88,47.52,19.4,28.12,Bank Transfer
+ORD-000652,2025-12-20,CUST-0141,Logan Price,Standing Desk,Furniture,Central,Minneapolis,3,805.21,2415.63,1760.87,654.76,Credit Card
+ORD-000653,2025-04-02,CUST-0021,Rowan Carter,Pen Set,Office Supplies,East,Philadelphia,3,11.78,35.34,11.68,23.66,Debit Card
+ORD-000654,2024-09-20,CUST-0201,Sage Morgan,Pen Set,Office Supplies,South,Atlanta,1,18.22,18.22,6.52,11.7,Cash
+ORD-000655,2024-08-10,CUST-0223,Sage Price,Office Chair,Furniture,Central,Minneapolis,2,400.75,801.5,507.74,293.76,Credit Card
+ORD-000656,2025-10-19,CUST-0060,Harper Price,Standing Desk,Furniture,East,Philadelphia,4,687.59,2750.36,2030.77,719.59,Bank Transfer
+ORD-000657,2025-02-18,CUST-0051,Rowan James,Keyboard,Electronics,West,Los Angeles,2,114.58,229.16,133.56,95.6,Cash
+ORD-000658,2024-09-05,CUST-0236,Logan Brooks,Printer Paper,Office Supplies,East,New York,2,15.16,30.32,14.66,15.66,Credit Card
+ORD-000659,2025-05-24,CUST-0080,Elliot Bell,Blender,Appliances,West,Phoenix,2,154.04,308.08,176.6,131.48,Credit Card
+ORD-000660,2025-01-17,CUST-0086,Harper Diaz,Stapler,Office Supplies,South,Miami,4,27.32,109.28,45.14,64.14,Bank Transfer
+ORD-000661,2025-01-21,CUST-0014,Jamie Kelly,Coffee Maker,Appliances,South,Miami,1,214.69,214.69,126.16,88.53,Bank Transfer
+ORD-000662,2024-03-20,CUST-0017,Harper Reed,Pen Set,Office Supplies,East,Philadelphia,4,7.59,30.36,10.57,19.79,Digital Wallet
+ORD-000663,2025-08-11,CUST-0053,Jamie Price,Pen Set,Office Supplies,East,Baltimore,2,15.64,31.28,11.51,19.77,Credit Card
+ORD-000664,2025-10-13,CUST-0072,Alex Bennett,Blender,Appliances,Central,Minneapolis,2,101.81,203.62,128.51,75.11,Credit Card
+ORD-000665,2024-07-26,CUST-0220,Parker Morgan,Keyboard,Electronics,South,Miami,6,81.16,486.96,267.11,219.85,Bank Transfer
+ORD-000666,2024-01-22,CUST-0122,Parker Ross,Pen Set,Office Supplies,Central,Detroit,1,19.06,19.06,6.33,12.73,Digital Wallet
+ORD-000667,2024-08-25,CUST-0060,Harper Price,Printer Paper,Office Supplies,Central,Detroit,1,7.13,7.13,3.31,3.82,Digital Wallet
+ORD-000668,2024-01-31,CUST-0201,Sage Morgan,Desk Lamp,Furniture,East,Boston,2,32.77,65.54,34.66,30.88,Debit Card
+ORD-000669,2025-03-12,CUST-0061,Rowan Hayes,Pen Set,Office Supplies,West,Los Angeles,3,6.54,19.62,7.2,12.42,Digital Wallet
+ORD-000670,2024-08-07,CUST-0229,Quinn Turner,Keyboard,Electronics,Central,Detroit,1,67.31,67.31,35.66,31.65,Debit Card
+ORD-000671,2024-04-23,CUST-0092,Reese Bailey,Printer Paper,Office Supplies,East,Philadelphia,2,7.28,14.56,6.55,8.01,Digital Wallet
+ORD-000672,2024-07-16,CUST-0238,Drew Turner,Keyboard,Electronics,Central,St. Louis,7,95.65,669.55,373.12,296.43,Cash
+ORD-000673,2025-02-26,CUST-0200,Taylor Hayes,Laptop,Electronics,South,Atlanta,1,967.4,967.4,747.76,219.64,Debit Card
+ORD-000674,2025-11-16,CUST-0200,Taylor Hayes,Blender,Appliances,East,New York,7,58.06,406.42,245.3,161.12,Digital Wallet
+ORD-000675,2025-06-07,CUST-0125,Elliot Ward,Blender,Appliances,East,Baltimore,5,52.65,263.25,159.45,103.8,Bank Transfer
+ORD-000676,2025-05-03,CUST-0134,Casey Bailey,Printer Paper,Office Supplies,South,Dallas,1,6.21,6.21,2.95,3.26,Cash
+ORD-000677,2025-11-28,CUST-0059,Morgan Ward,Notebook,Office Supplies,Central,Minneapolis,2,10.19,20.38,7.85,12.53,Credit Card
+ORD-000678,2025-02-14,CUST-0220,Parker Morgan,Monitor,Electronics,East,New York,5,353.03,1765.15,1273.35,491.8,Bank Transfer
+ORD-000679,2025-11-05,CUST-0065,Morgan Brooks,Keyboard,Electronics,Central,Minneapolis,2,82.55,165.1,92.16,72.94,Bank Transfer
+ORD-000680,2025-06-22,CUST-0130,Taylor Ward,Stapler,Office Supplies,South,Houston,2,12.63,25.26,10.58,14.68,Cash
+ORD-000681,2024-09-07,CUST-0217,Parker Carter,Blender,Appliances,South,Miami,7,151.45,1060.15,655.57,404.58,Digital Wallet
+ORD-000682,2024-08-02,CUST-0078,Elliot Carter,Headphones,Electronics,West,Seattle,2,187.17,374.34,219.93,154.41,Credit Card
+ORD-000683,2025-11-29,CUST-0021,Rowan Carter,Blender,Appliances,West,Los Angeles,3,96.48,289.44,169.24,120.2,Bank Transfer
+ORD-000684,2025-03-01,CUST-0035,Logan Flores,Notebook,Office Supplies,East,Boston,4,8.91,35.64,13.94,21.7,Bank Transfer
+ORD-000685,2024-10-20,CUST-0228,Jordan Kelly,Keyboard,Electronics,South,Houston,1,145.24,145.24,75.98,69.26,Cash
+ORD-000686,2025-09-03,CUST-0091,Taylor Morgan,Monitor,Electronics,Central,Chicago,7,462.67,3238.69,2384.4,854.29,Debit Card
+ORD-000687,2025-01-23,CUST-0250,Avery Bailey,Stapler,Office Supplies,South,Atlanta,3,13.56,40.68,16.09,24.59,Cash
+ORD-000688,2025-05-13,CUST-0125,Elliot Ward,Coffee Maker,Appliances,West,Los Angeles,3,110.37,331.11,193.44,137.67,Bank Transfer
+ORD-000689,2024-11-13,CUST-0140,Logan Ross,Monitor,Electronics,East,Boston,1,283.87,283.87,192.98,90.89,Cash
+ORD-000690,2025-03-30,CUST-0121,Rowan Gray,Desk Lamp,Furniture,Central,Detroit,3,70.16,210.48,114.11,96.37,Credit Card
+ORD-000691,2024-05-01,CUST-0028,Morgan Diaz,Monitor,Electronics,Central,St. Louis,3,304.7,914.1,665.24,248.86,Digital Wallet
+ORD-000692,2024-03-11,CUST-0024,Reese Ward,Printer Paper,Office Supplies,Central,Chicago,2,10.68,21.36,10.33,11.03,Debit Card
+ORD-000693,2024-09-30,CUST-0058,Skyler Ward,Blender,Appliances,West,Seattle,1,105.36,105.36,64.53,40.83,Digital Wallet
+ORD-000694,2024-06-09,CUST-0149,Cameron Bell,Blender,Appliances,East,Boston,1,109.33,109.33,62.19,47.14,Credit Card
+ORD-000695,2024-10-15,CUST-0124,Skyler James,Coffee Maker,Appliances,Central,Detroit,7,54.1,378.7,228.88,149.82,Bank Transfer
+ORD-000696,2025-02-28,CUST-0042,Elliot Turner,Headphones,Electronics,South,Houston,1,127.76,127.76,74.33,53.43,Cash
+ORD-000697,2025-04-03,CUST-0025,Parker Reed,Blender,Appliances,West,San Francisco,4,176.3,705.2,415.97,289.23,Bank Transfer
+ORD-000698,2024-09-18,CUST-0201,Sage Morgan,Desk Lamp,Furniture,East,New York,1,80.83,80.83,40.9,39.93,Credit Card
+ORD-000699,2024-04-09,CUST-0107,Jamie Hayes,Pen Set,Office Supplies,Central,Detroit,1,17.61,17.61,6.42,11.19,Digital Wallet
+ORD-000700,2025-06-10,CUST-0124,Skyler James,Coffee Maker,Appliances,East,New York,1,62.67,62.67,38.98,23.69,Bank Transfer
+ORD-000701,2025-09-07,CUST-0107,Jamie Hayes,Headphones,Electronics,Central,Chicago,2,192.17,384.34,225.21,159.13,Bank Transfer
+ORD-000702,2024-12-20,CUST-0031,Harper Price,Coffee Maker,Appliances,Central,St. Louis,5,173.0,865.0,564.71,300.29,Digital Wallet
+ORD-000703,2024-09-12,CUST-0111,Avery Carter,Monitor,Electronics,West,Los Angeles,8,502.13,4017.04,2880.56,1136.48,Debit Card
+ORD-000704,2025-08-01,CUST-0139,Logan Brooks,Office Chair,Furniture,South,Atlanta,5,472.43,2362.15,1607.87,754.28,Bank Transfer
+ORD-000705,2025-10-16,CUST-0025,Parker Reed,Keyboard,Electronics,South,Miami,2,62.49,124.98,70.83,54.15,Cash
+ORD-000706,2025-07-01,CUST-0063,Taylor Price,Monitor,Electronics,Central,Minneapolis,6,513.65,3081.9,2047.29,1034.61,Bank Transfer
+ORD-000707,2025-01-22,CUST-0080,Elliot Bell,Monitor,Electronics,East,New York,1,491.08,491.08,337.61,153.47,Debit Card
+ORD-000708,2025-01-07,CUST-0157,Alex Parker,Notebook,Office Supplies,West,Los Angeles,3,10.83,32.49,12.2,20.29,Credit Card
+ORD-000709,2024-04-14,CUST-0163,Jordan Kelly,Desk Lamp,Furniture,West,Phoenix,6,27.29,163.74,85.49,78.25,Credit Card
+ORD-000710,2024-08-27,CUST-0241,Jamie Parker,Printer Paper,Office Supplies,Central,St. Louis,4,16.58,66.32,30.52,35.8,Credit Card
+ORD-000711,2025-01-30,CUST-0012,Rowan Parker,Standing Desk,Furniture,East,Philadelphia,1,696.5,696.5,520.0,176.5,Digital Wallet
+ORD-000712,2025-08-18,CUST-0052,Elliot Bailey,Laptop,Electronics,West,Los Angeles,4,913.15,3652.6,3006.67,645.93,Credit Card
+ORD-000713,2025-10-24,CUST-0022,Logan Ross,Stapler,Office Supplies,South,Houston,2,21.44,42.88,17.79,25.09,Cash
+ORD-000714,2024-08-17,CUST-0041,Morgan Ward,Monitor,Electronics,South,Dallas,4,510.67,2042.68,1457.18,585.5,Cash
+ORD-000715,2025-11-27,CUST-0060,Harper Price,Blender,Appliances,West,Seattle,1,181.62,181.62,106.92,74.7,Credit Card
+ORD-000716,2024-08-10,CUST-0161,Skyler Ward,Printer Paper,Office Supplies,West,Phoenix,4,7.38,29.52,14.18,15.34,Bank Transfer
+ORD-000717,2024-09-07,CUST-0049,Avery Morgan,Printer Paper,Office Supplies,South,Dallas,5,13.65,68.25,30.22,38.03,Digital Wallet
+ORD-000718,2024-12-28,CUST-0055,Harper Gray,Printer Paper,Office Supplies,South,Houston,2,6.96,13.92,6.02,7.9,Credit Card
+ORD-000719,2024-08-21,CUST-0051,Rowan James,Headphones,Electronics,West,Seattle,5,52.83,264.15,144.69,119.46,Credit Card
+ORD-000720,2025-07-27,CUST-0042,Elliot Turner,Laptop,Electronics,South,Miami,3,745.38,2236.14,1840.21,395.93,Cash
+ORD-000721,2024-09-08,CUST-0206,Elliot Morgan,Desk Lamp,Furniture,West,Los Angeles,2,83.79,167.58,85.05,82.53,Cash
+ORD-000722,2024-01-29,CUST-0226,Jamie Bell,Headphones,Electronics,South,Houston,1,151.09,151.09,84.36,66.73,Bank Transfer
+ORD-000723,2025-09-09,CUST-0065,Morgan Brooks,Keyboard,Electronics,East,Baltimore,3,59.72,179.16,94.61,84.55,Bank Transfer
+ORD-000724,2024-06-23,CUST-0024,Reese Ward,Monitor,Electronics,South,Miami,5,281.86,1409.3,992.71,416.59,Cash
+ORD-000725,2024-03-10,CUST-0201,Sage Morgan,Laptop,Electronics,South,Miami,3,952.93,2858.79,2330.98,527.81,Cash
+ORD-000726,2025-01-27,CUST-0160,Logan Bailey,Blender,Appliances,West,Seattle,3,120.08,360.24,212.69,147.55,Bank Transfer
+ORD-000727,2024-10-30,CUST-0182,Riley James,Standing Desk,Furniture,South,Miami,1,509.68,509.68,356.37,153.31,Digital Wallet
+ORD-000728,2025-12-04,CUST-0183,Reese Cook,Headphones,Electronics,East,New York,3,243.38,730.14,405.54,324.6,Debit Card
+ORD-000729,2024-04-19,CUST-0217,Parker Carter,Blender,Appliances,South,Houston,1,111.68,111.68,63.62,48.06,Bank Transfer
+ORD-000730,2024-04-12,CUST-0078,Elliot Carter,Desk Lamp,Furniture,East,Philadelphia,6,71.97,431.82,219.34,212.48,Debit Card
+ORD-000731,2024-04-19,CUST-0165,Jamie Cook,Blender,Appliances,South,Miami,2,188.67,377.34,235.2,142.14,Bank Transfer
+ORD-000732,2024-11-16,CUST-0061,Rowan Hayes,Standing Desk,Furniture,West,Seattle,4,371.61,1486.44,1059.21,427.23,Debit Card
+ORD-000733,2024-10-04,CUST-0009,Avery Cook,Monitor,Electronics,East,New York,4,399.8,1599.2,1057.88,541.32,Cash
+ORD-000734,2024-05-31,CUST-0106,Quinn Morgan,Headphones,Electronics,East,Boston,1,254.79,254.79,144.56,110.23,Digital Wallet
+ORD-000735,2025-04-08,CUST-0235,Drew Morgan,Blender,Appliances,South,Houston,3,109.07,327.21,189.2,138.01,Credit Card
+ORD-000736,2025-02-03,CUST-0055,Harper Gray,Standing Desk,Furniture,South,Dallas,5,401.28,2006.4,1528.19,478.21,Bank Transfer
+ORD-000737,2024-12-05,CUST-0008,Rowan Flores,Pen Set,Office Supplies,West,Los Angeles,4,11.16,44.64,15.47,29.17,Debit Card
+ORD-000738,2024-07-28,CUST-0175,Skyler Bell,Monitor,Electronics,West,San Francisco,5,184.52,922.6,637.69,284.91,Digital Wallet
+ORD-000739,2025-08-03,CUST-0078,Elliot Carter,Keyboard,Electronics,Central,Detroit,4,45.69,182.76,102.3,80.46,Bank Transfer
+ORD-000740,2025-10-16,CUST-0036,Riley Morgan,Laptop,Electronics,West,Phoenix,1,780.5,780.5,612.47,168.03,Digital Wallet
+ORD-000741,2025-11-03,CUST-0125,Elliot Ward,Notebook,Office Supplies,Central,St. Louis,4,9.27,37.08,13.95,23.13,Digital Wallet
+ORD-000742,2024-04-17,CUST-0223,Sage Price,Keyboard,Electronics,South,Dallas,7,98.72,691.04,396.09,294.95,Credit Card
+ORD-000743,2025-04-01,CUST-0002,Harper James,Standing Desk,Furniture,West,San Francisco,1,260.29,260.29,180.65,79.64,Credit Card
+ORD-000744,2025-04-18,CUST-0026,Quinn Bell,Notebook,Office Supplies,South,Dallas,5,2.83,14.15,5.64,8.51,Debit Card
+ORD-000745,2025-09-04,CUST-0198,Cameron Cooper,Laptop,Electronics,East,Philadelphia,2,651.1,1302.2,1066.47,235.73,Debit Card
+ORD-000746,2025-11-22,CUST-0146,Jordan Bailey,Stapler,Office Supplies,Central,Minneapolis,3,8.38,25.14,10.46,14.68,Digital Wallet
+ORD-000747,2025-10-21,CUST-0168,Harper Price,Coffee Maker,Appliances,Central,Detroit,4,190.37,761.48,497.15,264.33,Debit Card
+ORD-000748,2025-08-29,CUST-0076,Avery Cooper,Desk Lamp,Furniture,South,Atlanta,1,80.93,80.93,41.5,39.43,Debit Card
+ORD-000749,2024-06-04,CUST-0089,Quinn Parker,Desk Lamp,Furniture,Central,Minneapolis,1,52.59,52.59,25.71,26.88,Digital Wallet
+ORD-000750,2024-11-23,CUST-0020,Drew Ross,Standing Desk,Furniture,South,Miami,6,739.12,4434.72,3058.24,1376.48,Credit Card
+ORD-000751,2024-10-25,CUST-0142,Sage Carter,Pen Set,Office Supplies,South,Dallas,4,9.91,39.64,14.55,25.09,Digital Wallet
+ORD-000752,2024-12-15,CUST-0049,Avery Morgan,Desk Lamp,Furniture,South,Houston,4,51.74,206.96,108.97,97.99,Bank Transfer
+ORD-000753,2024-03-06,CUST-0109,Jordan Ward,Printer Paper,Office Supplies,South,Miami,7,8.42,58.94,27.35,31.59,Cash
+ORD-000754,2025-02-24,CUST-0193,Quinn Price,Office Chair,Furniture,East,Boston,1,374.17,374.17,249.41,124.76,Cash
+ORD-000755,2025-05-22,CUST-0035,Logan Flores,Standing Desk,Furniture,West,Seattle,3,537.09,1611.27,1173.88,437.39,Cash
+ORD-000756,2025-06-10,CUST-0139,Logan Brooks,Office Chair,Furniture,East,Boston,4,305.76,1223.04,815.29,407.75,Bank Transfer
+ORD-000757,2025-05-09,CUST-0043,Cameron Turner,Coffee Maker,Appliances,Central,St. Louis,5,68.53,342.65,203.54,139.11,Digital Wallet
+ORD-000758,2025-11-24,CUST-0243,Parker Bailey,Office Chair,Furniture,South,Dallas,3,241.39,724.17,453.69,270.48,Debit Card
+ORD-000759,2025-11-02,CUST-0192,Sage Turner,Laptop,Electronics,South,Dallas,3,1370.17,4110.51,3104.91,1005.6,Cash
+ORD-000760,2025-06-20,CUST-0067,Rowan Parker,Stapler,Office Supplies,South,Atlanta,2,6.75,13.5,5.7,7.8,Digital Wallet
+ORD-000761,2024-12-19,CUST-0202,Harper Price,Printer Paper,Office Supplies,South,Houston,2,13.31,26.62,12.19,14.43,Credit Card
+ORD-000762,2024-05-28,CUST-0158,Drew Bennett,Headphones,Electronics,West,Los Angeles,1,108.02,108.02,62.54,45.48,Digital Wallet
+ORD-000763,2024-10-20,CUST-0217,Parker Carter,Keyboard,Electronics,South,Dallas,1,163.29,163.29,87.62,75.67,Debit Card
+ORD-000764,2025-10-27,CUST-0029,Harper Cook,Printer Paper,Office Supplies,Central,St. Louis,5,16.28,81.4,36.52,44.88,Digital Wallet
+ORD-000765,2025-11-04,CUST-0011,Drew Bennett,Keyboard,Electronics,Central,St. Louis,2,152.28,304.56,161.41,143.15,Cash
+ORD-000766,2025-07-11,CUST-0179,Morgan Hayes,Keyboard,Electronics,Central,Minneapolis,2,38.98,77.96,41.46,36.5,Cash
+ORD-000767,2025-08-03,CUST-0129,Alex Parker,Blender,Appliances,West,San Francisco,1,178.69,178.69,103.59,75.1,Debit Card
+ORD-000768,2025-04-28,CUST-0046,Elliot Kelly,Printer Paper,Office Supplies,East,New York,4,14.09,56.36,25.31,31.05,Debit Card
+ORD-000769,2024-07-04,CUST-0039,Elliot Carter,Monitor,Electronics,South,Houston,1,476.93,476.93,346.34,130.59,Credit Card
+ORD-000770,2024-04-19,CUST-0096,Rowan Cooper,Office Chair,Furniture,West,Seattle,3,125.41,376.23,262.24,113.99,Credit Card
+ORD-000771,2024-02-11,CUST-0245,Harper Parker,Headphones,Electronics,South,Houston,6,164.36,986.16,594.43,391.73,Cash
+ORD-000772,2025-12-04,CUST-0139,Logan Brooks,Desk Lamp,Furniture,Central,Minneapolis,2,63.49,126.98,68.74,58.24,Debit Card
+ORD-000773,2025-10-24,CUST-0225,Avery Turner,Notebook,Office Supplies,East,New York,4,2.68,10.72,4.11,6.61,Credit Card
+ORD-000774,2024-09-28,CUST-0004,Emerson Cook,Standing Desk,Furniture,East,New York,3,440.15,1320.45,970.31,350.14,Credit Card
+ORD-000775,2025-03-23,CUST-0247,Sage Carter,Stapler,Office Supplies,Central,Minneapolis,4,25.36,101.44,43.92,57.52,Digital Wallet
+ORD-000776,2025-03-05,CUST-0015,Cameron Bailey,Standing Desk,Furniture,East,New York,3,767.12,2301.36,1607.66,693.7,Credit Card
+ORD-000777,2025-12-01,CUST-0030,Elliot Kelly,Desk Lamp,Furniture,South,Atlanta,2,53.18,106.36,57.27,49.09,Debit Card
+ORD-000778,2024-01-27,CUST-0163,Jordan Kelly,Standing Desk,Furniture,South,Houston,2,333.29,666.58,458.88,207.7,Credit Card
+ORD-000779,2024-10-21,CUST-0179,Morgan Hayes,Laptop,Electronics,Central,Minneapolis,5,766.74,3833.7,2923.08,910.62,Cash
+ORD-000780,2024-06-30,CUST-0012,Rowan Parker,Printer Paper,Office Supplies,West,Phoenix,2,9.6,19.2,8.58,10.62,Credit Card
+ORD-000781,2024-03-06,CUST-0077,Logan Bell,Monitor,Electronics,East,Philadelphia,1,236.93,236.93,159.69,77.24,Debit Card
+ORD-000782,2024-03-13,CUST-0241,Jamie Parker,Office Chair,Furniture,South,Dallas,2,363.64,727.28,502.45,224.83,Cash
+ORD-000783,2025-11-03,CUST-0114,Casey Hayes,Headphones,Electronics,East,Boston,2,89.04,178.08,102.46,75.62,Cash
+ORD-000784,2024-10-24,CUST-0095,Skyler Ross,Keyboard,Electronics,South,Miami,1,179.94,179.94,98.02,81.92,Cash
+ORD-000785,2025-07-25,CUST-0171,Parker Parker,Keyboard,Electronics,Central,Chicago,1,48.03,48.03,27.12,20.91,Cash
+ORD-000786,2024-10-16,CUST-0203,Skyler James,Keyboard,Electronics,West,Seattle,2,160.89,321.78,180.1,141.68,Bank Transfer
+ORD-000787,2025-04-22,CUST-0042,Elliot Turner,Stapler,Office Supplies,Central,St. Louis,1,26.38,26.38,10.69,15.69,Digital Wallet
+ORD-000788,2025-07-24,CUST-0179,Morgan Hayes,Stapler,Office Supplies,East,Baltimore,4,11.17,44.68,18.36,26.32,Credit Card
+ORD-000789,2024-04-04,CUST-0043,Cameron Turner,Office Chair,Furniture,Central,Chicago,3,346.73,1040.19,701.66,338.53,Cash
+ORD-000790,2025-01-13,CUST-0196,Cameron Turner,Standing Desk,Furniture,West,Seattle,3,447.18,1341.54,941.4,400.14,Bank Transfer
+ORD-000791,2025-09-09,CUST-0033,Elliot James,Printer Paper,Office Supplies,South,Dallas,2,15.61,31.22,14.28,16.94,Digital Wallet
+ORD-000792,2025-10-30,CUST-0231,Harper Bennett,Laptop,Electronics,Central,St. Louis,2,1257.53,2515.06,2049.4,465.66,Digital Wallet
+ORD-000793,2024-06-14,CUST-0247,Sage Carter,Blender,Appliances,East,Boston,2,146.47,292.94,183.26,109.68,Debit Card
+ORD-000794,2024-09-24,CUST-0244,Sage Hayes,Pen Set,Office Supplies,East,Boston,3,10.86,32.58,11.58,21.0,Bank Transfer
+ORD-000795,2024-11-02,CUST-0108,Jordan Turner,Coffee Maker,Appliances,East,Boston,1,136.68,136.68,81.3,55.38,Cash
+ORD-000796,2025-11-12,CUST-0109,Jordan Ward,Coffee Maker,Appliances,West,Seattle,1,63.24,63.24,39.44,23.8,Bank Transfer
+ORD-000797,2025-06-29,CUST-0012,Rowan Parker,Notebook,Office Supplies,East,Boston,2,8.07,16.14,6.38,9.76,Digital Wallet
+ORD-000798,2024-12-29,CUST-0062,Parker Gray,Coffee Maker,Appliances,West,Los Angeles,1,123.07,123.07,77.71,45.36,Credit Card
+ORD-000799,2024-10-11,CUST-0218,Elliot Parker,Office Chair,Furniture,Central,Minneapolis,2,353.09,706.18,471.79,234.39,Debit Card
+ORD-000800,2025-06-22,CUST-0215,Logan Ross,Desk Lamp,Furniture,Central,Detroit,2,42.12,84.24,45.71,38.53,Cash
+ORD-000801,2025-11-19,CUST-0213,Rowan Ward,Notebook,Office Supplies,East,New York,1,4.81,4.81,1.73,3.08,Debit Card
+ORD-000802,2024-12-19,CUST-0241,Jamie Parker,Printer Paper,Office Supplies,West,Los Angeles,4,12.25,49.0,23.8,25.2,Credit Card
+ORD-000803,2025-12-11,CUST-0226,Jamie Bell,Pen Set,Office Supplies,West,Phoenix,3,7.57,22.71,8.41,14.3,Digital Wallet
+ORD-000804,2025-06-14,CUST-0141,Logan Price,Headphones,Electronics,East,New York,6,252.95,1517.7,888.53,629.17,Bank Transfer
+ORD-000805,2025-12-20,CUST-0144,Morgan Diaz,Monitor,Electronics,East,Baltimore,2,415.66,831.32,548.62,282.7,Cash
+ORD-000806,2025-12-31,CUST-0006,Logan Turner,Blender,Appliances,West,San Francisco,1,159.93,159.93,96.52,63.41,Credit Card
+ORD-000807,2025-11-24,CUST-0029,Harper Cook,Pen Set,Office Supplies,Central,Chicago,1,4.61,4.61,1.63,2.98,Cash
+ORD-000808,2024-07-09,CUST-0005,Sage Diaz,Standing Desk,Furniture,West,San Francisco,7,570.21,3991.47,2874.84,1116.63,Bank Transfer
+ORD-000809,2024-01-03,CUST-0091,Taylor Morgan,Stapler,Office Supplies,West,Phoenix,5,22.72,113.6,45.69,67.91,Cash
+ORD-000810,2025-03-18,CUST-0012,Rowan Parker,Stapler,Office Supplies,South,Atlanta,2,27.25,54.5,23.15,31.35,Cash
+ORD-000811,2025-11-05,CUST-0175,Skyler Bell,Stapler,Office Supplies,West,Los Angeles,2,11.35,22.7,9.33,13.37,Debit Card
+ORD-000812,2024-07-22,CUST-0082,Harper Ross,Printer Paper,Office Supplies,Central,Chicago,3,15.11,45.33,20.84,24.49,Debit Card
+ORD-000813,2025-07-13,CUST-0177,Skyler Brooks,Monitor,Electronics,South,Dallas,1,348.44,348.44,246.77,101.67,Debit Card
+ORD-000814,2025-08-16,CUST-0140,Logan Ross,Notebook,Office Supplies,Central,Chicago,4,11.65,46.6,16.8,29.8,Credit Card
+ORD-000815,2025-08-30,CUST-0057,Jordan Ross,Keyboard,Electronics,West,Los Angeles,5,78.83,394.15,220.93,173.22,Digital Wallet
+ORD-000816,2024-12-31,CUST-0148,Harper Cooper,Printer Paper,Office Supplies,East,Baltimore,4,9.72,38.88,17.95,20.93,Credit Card
+ORD-000817,2024-04-10,CUST-0203,Skyler James,Pen Set,Office Supplies,East,Baltimore,2,18.44,36.88,13.63,23.25,Digital Wallet
+ORD-000818,2024-02-03,CUST-0246,Casey Cooper,Printer Paper,Office Supplies,South,Dallas,2,5.05,10.1,4.82,5.28,Bank Transfer
+ORD-000819,2025-05-26,CUST-0157,Alex Parker,Stapler,Office Supplies,West,Los Angeles,4,10.97,43.88,18.63,25.25,Bank Transfer
+ORD-000820,2025-10-18,CUST-0037,Harper Bennett,Desk Lamp,Furniture,East,Philadelphia,4,47.35,189.4,103.79,85.61,Debit Card
+ORD-000821,2025-05-24,CUST-0018,Skyler Reed,Office Chair,Furniture,Central,Chicago,7,333.86,2337.02,1624.29,712.73,Credit Card
+ORD-000822,2025-09-17,CUST-0094,Harper Gray,Office Chair,Furniture,East,New York,8,472.18,3777.44,2395.15,1382.29,Debit Card
+ORD-000823,2025-12-05,CUST-0125,Elliot Ward,Notebook,Office Supplies,West,Phoenix,7,6.58,46.06,16.89,29.17,Credit Card
+ORD-000824,2024-08-04,CUST-0169,Quinn Ross,Pen Set,Office Supplies,West,Phoenix,1,18.96,18.96,7.0,11.96,Credit Card
+ORD-000825,2025-08-08,CUST-0134,Casey Bailey,Printer Paper,Office Supplies,East,New York,6,16.32,97.92,44.21,53.71,Digital Wallet
+ORD-000826,2024-03-09,CUST-0118,Quinn Ross,Desk Lamp,Furniture,Central,Chicago,2,44.15,88.3,43.57,44.73,Digital Wallet
+ORD-000827,2024-05-21,CUST-0077,Logan Bell,Office Chair,Furniture,West,Los Angeles,4,395.28,1581.12,1029.53,551.59,Bank Transfer
+ORD-000828,2025-01-17,CUST-0132,Sage Hayes,Blender,Appliances,Central,Chicago,5,94.43,472.15,290.29,181.86,Debit Card
+ORD-000829,2025-11-01,CUST-0063,Taylor Price,Coffee Maker,Appliances,Central,Minneapolis,2,172.93,345.86,209.18,136.68,Digital Wallet
+ORD-000830,2024-09-16,CUST-0209,Reese Flores,Monitor,Electronics,South,Houston,3,461.25,1383.75,969.77,413.98,Cash
+ORD-000831,2025-04-16,CUST-0097,Morgan Gray,Pen Set,Office Supplies,East,Baltimore,1,6.69,6.69,2.25,4.44,Digital Wallet
+ORD-000832,2024-10-09,CUST-0092,Reese Bailey,Desk Lamp,Furniture,West,Phoenix,4,75.85,303.4,152.52,150.88,Credit Card
+ORD-000833,2024-06-17,CUST-0090,Morgan Kelly,Notebook,Office Supplies,Central,Detroit,5,9.92,49.6,19.75,29.85,Cash
+ORD-000834,2024-05-07,CUST-0098,Rowan Bell,Printer Paper,Office Supplies,South,Atlanta,5,9.06,45.3,21.25,24.05,Cash
+ORD-000835,2025-11-11,CUST-0065,Morgan Brooks,Stapler,Office Supplies,South,Dallas,4,7.58,30.32,12.72,17.6,Debit Card
+ORD-000836,2025-05-07,CUST-0093,Avery Parker,Coffee Maker,Appliances,South,Atlanta,4,153.18,612.72,358.59,254.13,Digital Wallet
+ORD-000837,2025-11-01,CUST-0248,Casey Parker,Stapler,Office Supplies,East,New York,5,25.82,129.1,52.05,77.05,Credit Card
+ORD-000838,2024-04-06,CUST-0022,Logan Ross,Coffee Maker,Appliances,South,Dallas,1,153.13,153.13,91.6,61.53,Digital Wallet
+ORD-000839,2024-12-14,CUST-0129,Alex Parker,Stapler,Office Supplies,South,Atlanta,1,6.91,6.91,2.94,3.97,Cash
+ORD-000840,2025-04-10,CUST-0066,Parker Carter,Notebook,Office Supplies,South,Miami,3,8.25,24.75,9.17,15.58,Debit Card
+ORD-000841,2025-03-27,CUST-0188,Quinn Flores,Coffee Maker,Appliances,Central,St. Louis,2,109.54,219.08,143.87,75.21,Bank Transfer
+ORD-000842,2024-03-20,CUST-0174,Drew Diaz,Desk Lamp,Furniture,Central,St. Louis,2,91.12,182.24,92.77,89.47,Credit Card
+ORD-000843,2024-04-20,CUST-0211,Skyler Brooks,Monitor,Electronics,East,Boston,5,403.51,2017.55,1491.16,526.39,Bank Transfer
+ORD-000844,2024-07-13,CUST-0072,Alex Bennett,Blender,Appliances,Central,St. Louis,3,62.66,187.98,116.99,70.99,Debit Card
+ORD-000845,2025-08-23,CUST-0053,Jamie Price,Headphones,Electronics,East,Philadelphia,2,81.11,162.22,98.48,63.74,Credit Card
+ORD-000846,2024-12-04,CUST-0027,Sage Gray,Stapler,Office Supplies,West,Los Angeles,1,19.24,19.24,8.28,10.96,Bank Transfer
+ORD-000847,2024-03-29,CUST-0197,Elliot Diaz,Desk Lamp,Furniture,East,Boston,2,87.39,174.78,86.98,87.8,Bank Transfer
+ORD-000848,2024-08-19,CUST-0011,Drew Bennett,Headphones,Electronics,West,Phoenix,2,51.01,102.02,57.91,44.11,Credit Card
+ORD-000849,2025-09-23,CUST-0061,Rowan Hayes,Headphones,Electronics,South,Dallas,1,192.26,192.26,106.2,86.06,Bank Transfer
+ORD-000850,2024-08-16,CUST-0006,Logan Turner,Printer Paper,Office Supplies,West,San Francisco,3,6.45,19.35,9.32,10.03,Digital Wallet
+ORD-000851,2025-07-09,CUST-0126,Morgan James,Printer Paper,Office Supplies,West,Los Angeles,7,11.04,77.28,35.27,42.01,Debit Card
+ORD-000852,2025-02-15,CUST-0214,Sage Gray,Coffee Maker,Appliances,West,Seattle,4,81.75,327.0,212.37,114.63,Credit Card
+ORD-000853,2024-06-23,CUST-0189,Parker Flores,Coffee Maker,Appliances,Central,Detroit,1,56.12,56.12,34.75,21.37,Cash
+ORD-000854,2024-02-29,CUST-0069,Rowan Bell,Laptop,Electronics,West,San Francisco,7,926.96,6488.72,4881.21,1607.51,Credit Card
+ORD-000855,2025-04-30,CUST-0107,Jamie Hayes,Office Chair,Furniture,East,Philadelphia,5,163.43,817.15,529.95,287.2,Credit Card
+ORD-000856,2025-11-12,CUST-0241,Jamie Parker,Office Chair,Furniture,Central,St. Louis,1,165.12,165.12,107.79,57.33,Bank Transfer
+ORD-000857,2025-03-31,CUST-0066,Parker Carter,Keyboard,Electronics,East,Boston,2,172.14,344.28,186.22,158.06,Digital Wallet
+ORD-000858,2024-02-28,CUST-0025,Parker Reed,Coffee Maker,Appliances,South,Miami,4,67.77,271.08,167.62,103.46,Digital Wallet
+ORD-000859,2025-02-13,CUST-0158,Drew Bennett,Desk Lamp,Furniture,West,Phoenix,1,80.25,80.25,41.43,38.82,Bank Transfer
+ORD-000860,2024-10-13,CUST-0090,Morgan Kelly,Desk Lamp,Furniture,East,New York,1,61.82,61.82,31.79,30.03,Digital Wallet
+ORD-000861,2024-09-01,CUST-0140,Logan Ross,Headphones,Electronics,West,Los Angeles,2,46.44,92.88,52.45,40.43,Bank Transfer
+ORD-000862,2025-05-18,CUST-0028,Morgan Diaz,Keyboard,Electronics,West,San Francisco,1,82.49,82.49,44.06,38.43,Credit Card
+ORD-000863,2025-07-22,CUST-0050,Riley Cook,Blender,Appliances,West,San Francisco,5,98.0,490.0,294.23,195.77,Credit Card
+ORD-000864,2024-11-22,CUST-0010,Taylor Bennett,Notebook,Office Supplies,West,Phoenix,1,8.22,8.22,3.11,5.11,Cash
+ORD-000865,2024-05-27,CUST-0123,Rowan Hayes,Notebook,Office Supplies,West,Seattle,2,6.8,13.6,4.88,8.72,Cash
+ORD-000866,2025-04-05,CUST-0126,Morgan James,Printer Paper,Office Supplies,West,Phoenix,2,17.4,34.8,15.32,19.48,Cash
+ORD-000867,2025-04-18,CUST-0047,Parker Brooks,Laptop,Electronics,Central,Minneapolis,1,938.83,938.83,734.78,204.05,Cash
+ORD-000868,2025-11-25,CUST-0226,Jamie Bell,Blender,Appliances,South,Atlanta,3,59.34,178.02,107.87,70.15,Cash
+ORD-000869,2025-02-21,CUST-0116,Parker Turner,Printer Paper,Office Supplies,South,Houston,5,8.04,40.2,18.55,21.65,Credit Card
+ORD-000870,2024-08-12,CUST-0021,Rowan Carter,Office Chair,Furniture,South,Dallas,2,307.78,615.56,389.94,225.62,Bank Transfer
+ORD-000871,2024-02-21,CUST-0215,Logan Ross,Coffee Maker,Appliances,Central,Chicago,1,61.66,61.66,37.02,24.64,Credit Card
+ORD-000872,2024-07-03,CUST-0141,Logan Price,Notebook,Office Supplies,West,Seattle,4,11.72,46.88,17.22,29.66,Debit Card
+ORD-000873,2025-01-20,CUST-0101,Harper Brooks,Headphones,Electronics,Central,Minneapolis,3,225.84,677.52,375.5,302.02,Credit Card
+ORD-000874,2024-05-30,CUST-0014,Jamie Kelly,Coffee Maker,Appliances,West,Seattle,1,82.11,82.11,51.22,30.89,Cash
+ORD-000875,2024-09-28,CUST-0082,Harper Ross,Coffee Maker,Appliances,East,Baltimore,1,97.97,97.97,61.78,36.19,Credit Card
+ORD-000876,2024-03-23,CUST-0048,Drew Price,Keyboard,Electronics,Central,Chicago,4,51.63,206.52,115.24,91.28,Credit Card
+ORD-000877,2025-12-03,CUST-0117,Parker Reed,Blender,Appliances,Central,Chicago,3,165.0,495.0,294.16,200.84,Debit Card
+ORD-000878,2025-07-30,CUST-0093,Avery Parker,Desk Lamp,Furniture,South,Houston,4,78.82,315.28,164.71,150.57,Debit Card
+ORD-000879,2024-09-02,CUST-0068,Taylor Parker,Coffee Maker,Appliances,Central,Chicago,3,207.7,623.1,376.37,246.73,Cash
+ORD-000880,2024-01-23,CUST-0035,Logan Flores,Desk Lamp,Furniture,South,Houston,2,82.78,165.56,90.18,75.38,Cash
+ORD-000881,2024-08-31,CUST-0057,Jordan Ross,Keyboard,Electronics,West,Seattle,5,27.05,135.25,77.36,57.89,Cash
+ORD-000882,2024-03-30,CUST-0132,Sage Hayes,Desk Lamp,Furniture,East,Baltimore,1,59.51,59.51,29.72,29.79,Cash
+ORD-000883,2025-02-15,CUST-0071,Emerson Brooks,Pen Set,Office Supplies,South,Houston,2,8.37,16.74,5.7,11.04,Debit Card
+ORD-000884,2024-04-18,CUST-0236,Logan Brooks,Notebook,Office Supplies,South,Houston,5,5.11,25.55,9.84,15.71,Digital Wallet
+ORD-000885,2025-11-30,CUST-0092,Reese Bailey,Standing Desk,Furniture,West,San Francisco,1,515.01,515.01,385.96,129.05,Cash
+ORD-000886,2025-09-18,CUST-0204,Skyler Morgan,Office Chair,Furniture,Central,St. Louis,1,467.6,467.6,311.83,155.77,Cash
+ORD-000887,2024-11-02,CUST-0104,Emerson Flores,Standing Desk,Furniture,South,Dallas,2,765.94,1531.88,1160.19,371.69,Debit Card
+ORD-000888,2024-02-10,CUST-0119,Casey Bailey,Office Chair,Furniture,West,Seattle,5,253.78,1268.9,792.03,476.87,Debit Card
+ORD-000889,2025-07-18,CUST-0228,Jordan Kelly,Blender,Appliances,South,Miami,4,67.75,271.0,168.21,102.79,Cash
+ORD-000890,2025-11-10,CUST-0249,Morgan James,Keyboard,Electronics,South,Miami,3,131.39,394.17,226.11,168.06,Debit Card
+ORD-000891,2025-02-05,CUST-0013,Elliot Cooper,Office Chair,Furniture,South,Miami,2,328.84,657.68,421.51,236.17,Bank Transfer
+ORD-000892,2025-12-08,CUST-0222,Drew Bailey,Notebook,Office Supplies,Central,Detroit,3,6.74,20.22,7.32,12.9,Credit Card
+ORD-000893,2025-07-03,CUST-0161,Skyler Ward,Coffee Maker,Appliances,West,Seattle,1,59.43,59.43,36.06,23.37,Debit Card
+ORD-000894,2025-09-25,CUST-0144,Morgan Diaz,Headphones,Electronics,East,Boston,4,229.39,917.56,515.28,402.28,Cash
+ORD-000895,2025-12-05,CUST-0071,Emerson Brooks,Standing Desk,Furniture,East,Boston,2,708.71,1417.42,961.49,455.93,Cash
+ORD-000896,2024-03-16,CUST-0152,Cameron Price,Standing Desk,Furniture,East,Philadelphia,3,659.57,1978.71,1411.68,567.03,Bank Transfer
+ORD-000897,2024-01-30,CUST-0213,Rowan Ward,Blender,Appliances,Central,Detroit,1,108.58,108.58,66.73,41.85,Credit Card
+ORD-000898,2024-10-08,CUST-0069,Rowan Bell,Headphones,Electronics,Central,Detroit,2,130.71,261.42,157.74,103.68,Credit Card
+ORD-000899,2025-02-03,CUST-0127,Harper Price,Pen Set,Office Supplies,South,Miami,2,11.87,23.74,8.17,15.57,Bank Transfer
+ORD-000900,2025-08-05,CUST-0046,Elliot Kelly,Office Chair,Furniture,South,Miami,3,387.65,1162.95,754.09,408.86,Credit Card
+ORD-000901,2025-10-09,CUST-0098,Rowan Bell,Office Chair,Furniture,East,New York,1,308.05,308.05,194.86,113.19,Cash
+ORD-000902,2024-03-07,CUST-0154,Parker Price,Laptop,Electronics,West,Los Angeles,7,1416.37,9914.59,8095.3,1819.29,Digital Wallet
+ORD-000903,2025-09-29,CUST-0157,Alex Parker,Keyboard,Electronics,Central,St. Louis,1,129.36,129.36,70.91,58.45,Credit Card
+ORD-000904,2025-07-12,CUST-0173,Drew Bennett,Desk Lamp,Furniture,West,Los Angeles,2,83.2,166.4,85.7,80.7,Credit Card
+ORD-000905,2024-03-15,CUST-0173,Drew Bennett,Monitor,Electronics,South,Houston,4,359.23,1436.92,951.43,485.49,Digital Wallet
+ORD-000906,2025-04-29,CUST-0227,Drew Bell,Laptop,Electronics,East,Philadelphia,3,925.06,2775.18,2259.18,516.0,Digital Wallet
+ORD-000907,2024-04-12,CUST-0066,Parker Carter,Blender,Appliances,West,Los Angeles,2,142.8,285.6,177.56,108.04,Bank Transfer
+ORD-000908,2024-07-10,CUST-0035,Logan Flores,Keyboard,Electronics,West,Phoenix,1,62.83,62.83,34.21,28.62,Credit Card
+ORD-000909,2025-02-04,CUST-0200,Taylor Hayes,Stapler,Office Supplies,South,Atlanta,6,27.26,163.56,67.78,95.78,Debit Card
+ORD-000910,2025-04-18,CUST-0207,Alex James,Monitor,Electronics,South,Miami,5,285.27,1426.35,1055.32,371.03,Credit Card
+ORD-000911,2024-07-03,CUST-0041,Morgan Ward,Coffee Maker,Appliances,West,Seattle,5,117.13,585.65,376.27,209.38,Cash
+ORD-000912,2025-12-28,CUST-0095,Skyler Ross,Stapler,Office Supplies,Central,Detroit,1,20.91,20.91,8.62,12.29,Bank Transfer
+ORD-000913,2025-04-15,CUST-0062,Parker Gray,Desk Lamp,Furniture,West,San Francisco,2,25.83,51.66,26.16,25.5,Cash
+ORD-000914,2024-03-07,CUST-0016,Reese Kelly,Coffee Maker,Appliances,East,New York,1,97.01,97.01,57.37,39.64,Bank Transfer
+ORD-000915,2025-10-14,CUST-0154,Parker Price,Notebook,Office Supplies,East,Boston,2,9.45,18.9,7.31,11.59,Bank Transfer
+ORD-000916,2025-03-10,CUST-0126,Morgan James,Notebook,Office Supplies,South,Atlanta,1,4.04,4.04,1.48,2.56,Bank Transfer
+ORD-000917,2024-01-27,CUST-0117,Parker Reed,Printer Paper,Office Supplies,West,Seattle,4,13.99,55.96,26.17,29.79,Credit Card
+ORD-000918,2025-11-13,CUST-0057,Jordan Ross,Office Chair,Furniture,Central,Detroit,3,401.99,1205.97,813.21,392.76,Credit Card
+ORD-000919,2024-01-18,CUST-0070,Sage Reed,Notebook,Office Supplies,Central,Chicago,3,4.95,14.85,5.88,8.97,Cash
+ORD-000920,2025-05-15,CUST-0178,Sage Morgan,Printer Paper,Office Supplies,South,Houston,2,15.27,30.54,13.84,16.7,Cash
+ORD-000921,2025-02-17,CUST-0172,Drew Cooper,Office Chair,Furniture,Central,Minneapolis,1,259.97,259.97,162.05,97.92,Digital Wallet
+ORD-000922,2024-12-05,CUST-0209,Reese Flores,Office Chair,Furniture,South,Houston,1,378.84,378.84,253.3,125.54,Digital Wallet
+ORD-000923,2024-08-22,CUST-0113,Harper Carter,Headphones,Electronics,East,Baltimore,6,125.27,751.62,460.9,290.72,Debit Card
+ORD-000924,2025-02-28,CUST-0105,Taylor Turner,Printer Paper,Office Supplies,East,Philadelphia,1,13.26,13.26,6.45,6.81,Bank Transfer
+ORD-000925,2025-11-17,CUST-0175,Skyler Bell,Coffee Maker,Appliances,South,Houston,3,166.56,499.68,314.32,185.36,Credit Card
+ORD-000926,2024-09-06,CUST-0203,Skyler James,Standing Desk,Furniture,Central,Minneapolis,2,441.93,883.86,623.2,260.66,Debit Card
+ORD-000927,2024-06-20,CUST-0225,Avery Turner,Pen Set,Office Supplies,West,Seattle,2,13.26,26.52,9.07,17.45,Credit Card
+ORD-000928,2024-09-02,CUST-0136,Sage Brooks,Monitor,Electronics,East,Boston,1,516.11,516.11,365.63,150.48,Debit Card
+ORD-000929,2024-12-26,CUST-0159,Morgan Turner,Printer Paper,Office Supplies,Central,Chicago,4,12.24,48.96,21.62,27.34,Digital Wallet
+ORD-000930,2024-07-24,CUST-0115,Quinn Price,Notebook,Office Supplies,South,Atlanta,2,7.33,14.66,5.34,9.32,Credit Card
+ORD-000931,2024-11-05,CUST-0125,Elliot Ward,Keyboard,Electronics,Central,St. Louis,3,97.19,291.57,153.73,137.84,Bank Transfer
+ORD-000932,2024-11-21,CUST-0191,Sage Parker,Laptop,Electronics,Central,St. Louis,2,740.9,1481.8,1146.26,335.54,Digital Wallet
+ORD-000933,2025-10-16,CUST-0219,Reese James,Blender,Appliances,East,Baltimore,3,156.28,468.84,279.84,189.0,Debit Card
+ORD-000934,2025-06-08,CUST-0115,Quinn Price,Headphones,Electronics,East,Philadelphia,3,131.54,394.62,231.67,162.95,Cash
+ORD-000935,2025-04-02,CUST-0073,Emerson Morgan,Blender,Appliances,Central,Chicago,2,188.35,376.7,236.4,140.3,Bank Transfer
+ORD-000936,2025-06-28,CUST-0206,Elliot Morgan,Office Chair,Furniture,Central,Minneapolis,5,173.34,866.7,547.91,318.79,Digital Wallet
+ORD-000937,2024-06-15,CUST-0022,Logan Ross,Notebook,Office Supplies,South,Houston,3,11.98,35.94,14.06,21.88,Credit Card
+ORD-000938,2024-04-23,CUST-0055,Harper Gray,Office Chair,Furniture,West,San Francisco,2,181.97,363.94,226.75,137.19,Digital Wallet
+ORD-000939,2024-11-08,CUST-0099,Emerson Hayes,Pen Set,Office Supplies,West,Phoenix,3,10.0,30.0,9.91,20.09,Credit Card
+ORD-000940,2024-07-02,CUST-0124,Skyler James,Laptop,Electronics,East,Baltimore,3,821.51,2464.53,1919.22,545.31,Digital Wallet
+ORD-000941,2024-06-03,CUST-0171,Parker Parker,Stapler,Office Supplies,South,Houston,2,6.53,13.06,5.47,7.59,Credit Card
+ORD-000942,2024-03-09,CUST-0245,Harper Parker,Printer Paper,Office Supplies,East,Philadelphia,4,13.86,55.44,25.75,29.69,Debit Card
+ORD-000943,2024-08-16,CUST-0081,Riley Cook,Office Chair,Furniture,Central,Detroit,4,437.53,1750.12,1189.7,560.42,Digital Wallet
+ORD-000944,2025-12-16,CUST-0118,Quinn Ross,Blender,Appliances,South,Atlanta,1,89.28,89.28,56.77,32.51,Bank Transfer
+ORD-000945,2024-11-29,CUST-0041,Morgan Ward,Notebook,Office Supplies,West,Seattle,3,2.69,8.07,2.9,5.17,Credit Card
+ORD-000946,2025-06-01,CUST-0173,Drew Bennett,Stapler,Office Supplies,Central,St. Louis,3,27.33,81.99,32.79,49.2,Digital Wallet
+ORD-000947,2024-08-18,CUST-0088,Harper Brooks,Keyboard,Electronics,South,Houston,1,81.41,81.41,42.7,38.71,Debit Card
+ORD-000948,2024-09-17,CUST-0058,Skyler Ward,Pen Set,Office Supplies,South,Dallas,4,16.23,64.92,23.79,41.13,Bank Transfer
+ORD-000949,2025-07-21,CUST-0115,Quinn Price,Headphones,Electronics,West,Phoenix,3,240.43,721.29,408.36,312.93,Bank Transfer
+ORD-000950,2024-11-01,CUST-0174,Drew Diaz,Stapler,Office Supplies,West,Phoenix,1,17.85,17.85,7.47,10.38,Digital Wallet
+ORD-000951,2025-02-10,CUST-0082,Harper Ross,Laptop,Electronics,West,Los Angeles,3,1430.0,4290.0,3317.05,972.95,Credit Card
+ORD-000952,2025-03-16,CUST-0142,Sage Carter,Desk Lamp,Furniture,Central,Detroit,6,20.59,123.54,66.84,56.7,Bank Transfer
+ORD-000953,2024-08-10,CUST-0202,Harper Price,Blender,Appliances,South,Miami,3,153.74,461.22,271.4,189.82,Debit Card
+ORD-000954,2025-02-23,CUST-0184,Drew Parker,Blender,Appliances,East,New York,5,46.73,233.65,139.05,94.6,Debit Card
+ORD-000955,2024-08-21,CUST-0204,Skyler Morgan,Pen Set,Office Supplies,Central,Minneapolis,3,6.08,18.24,6.76,11.48,Debit Card
+ORD-000956,2024-04-03,CUST-0058,Skyler Ward,Blender,Appliances,Central,Minneapolis,3,120.87,362.61,217.4,145.21,Digital Wallet
+ORD-000957,2024-07-11,CUST-0157,Alex Parker,Printer Paper,Office Supplies,West,Phoenix,1,7.65,7.65,3.51,4.14,Bank Transfer
+ORD-000958,2024-04-25,CUST-0150,Taylor Ross,Printer Paper,Office Supplies,South,Miami,3,6.04,18.12,8.81,9.31,Bank Transfer
+ORD-000959,2024-11-05,CUST-0046,Elliot Kelly,Standing Desk,Furniture,East,Philadelphia,4,341.97,1367.88,1040.24,327.64,Digital Wallet
+ORD-000960,2024-06-11,CUST-0236,Logan Brooks,Monitor,Electronics,Central,St. Louis,1,495.48,495.48,336.57,158.91,Cash
+ORD-000961,2025-07-07,CUST-0208,Riley Kelly,Notebook,Office Supplies,East,New York,1,4.68,4.68,1.77,2.91,Credit Card
+ORD-000962,2024-05-06,CUST-0122,Parker Ross,Stapler,Office Supplies,East,Boston,1,23.06,23.06,9.85,13.21,Debit Card
+ORD-000963,2024-07-17,CUST-0019,Sage Turner,Standing Desk,Furniture,West,Seattle,6,383.67,2302.02,1747.18,554.84,Credit Card
+ORD-000964,2024-02-10,CUST-0017,Harper Reed,Laptop,Electronics,East,Boston,2,1416.4,2832.8,2101.54,731.26,Bank Transfer
+ORD-000965,2025-06-28,CUST-0199,Riley Bell,Laptop,Electronics,South,Houston,2,872.44,1744.88,1294.87,450.01,Credit Card
+ORD-000966,2024-09-23,CUST-0013,Elliot Cooper,Monitor,Electronics,West,Phoenix,1,518.9,518.9,367.56,151.34,Bank Transfer
+ORD-000967,2024-03-19,CUST-0063,Taylor Price,Notebook,Office Supplies,West,Seattle,2,9.88,19.76,7.52,12.24,Credit Card
+ORD-000968,2024-06-17,CUST-0238,Drew Turner,Coffee Maker,Appliances,West,Los Angeles,3,150.47,451.41,295.29,156.12,Debit Card
+ORD-000969,2025-08-04,CUST-0112,Harper Brooks,Blender,Appliances,Central,Chicago,2,48.11,96.22,60.36,35.86,Bank Transfer
+ORD-000970,2024-07-31,CUST-0247,Sage Carter,Standing Desk,Furniture,East,Baltimore,3,566.99,1700.97,1254.12,446.85,Debit Card
+ORD-000971,2024-07-01,CUST-0028,Morgan Diaz,Blender,Appliances,East,Philadelphia,1,149.54,149.54,93.74,55.8,Credit Card
+ORD-000972,2025-06-18,CUST-0058,Skyler Ward,Blender,Appliances,East,New York,2,159.17,318.34,185.39,132.95,Credit Card
+ORD-000973,2024-12-17,CUST-0120,Casey Price,Office Chair,Furniture,South,Miami,7,338.45,2369.15,1604.04,765.11,Cash
+ORD-000974,2025-11-20,CUST-0065,Morgan Brooks,Desk Lamp,Furniture,West,San Francisco,4,26.43,105.72,53.9,51.82,Bank Transfer
+ORD-000975,2024-03-23,CUST-0144,Morgan Diaz,Notebook,Office Supplies,South,Atlanta,2,8.34,16.68,6.42,10.26,Digital Wallet
+ORD-000976,2024-01-19,CUST-0245,Harper Parker,Blender,Appliances,South,Atlanta,4,137.87,551.48,330.22,221.26,Cash
+ORD-000977,2025-12-31,CUST-0222,Drew Bailey,Notebook,Office Supplies,Central,Detroit,1,9.38,9.38,3.72,5.66,Digital Wallet
+ORD-000978,2025-05-24,CUST-0130,Taylor Ward,Headphones,Electronics,South,Houston,1,143.13,143.13,79.46,63.67,Credit Card
+ORD-000979,2025-07-15,CUST-0245,Harper Parker,Laptop,Electronics,West,Los Angeles,2,1347.79,2695.58,2194.88,500.7,Credit Card
+ORD-000980,2024-04-26,CUST-0171,Parker Parker,Office Chair,Furniture,South,Houston,8,313.28,2506.24,1690.79,815.45,Digital Wallet
+ORD-000981,2024-03-30,CUST-0057,Jordan Ross,Desk Lamp,Furniture,East,Baltimore,2,68.83,137.66,69.49,68.17,Credit Card
+ORD-000982,2024-12-10,CUST-0123,Rowan Hayes,Headphones,Electronics,Central,Detroit,1,103.25,103.25,61.67,41.58,Debit Card
+ORD-000983,2024-05-20,CUST-0236,Logan Brooks,Blender,Appliances,South,Houston,3,64.15,192.45,115.96,76.49,Digital Wallet
+ORD-000984,2025-06-17,CUST-0076,Avery Cooper,Desk Lamp,Furniture,East,New York,5,63.29,316.45,159.67,156.78,Cash
+ORD-000985,2025-09-08,CUST-0128,Morgan Brooks,Standing Desk,Furniture,Central,St. Louis,5,574.73,2873.65,1960.67,912.98,Credit Card
+ORD-000986,2025-07-18,CUST-0075,Reese Carter,Headphones,Electronics,Central,Minneapolis,1,68.42,68.42,40.33,28.09,Bank Transfer
+ORD-000987,2024-03-12,CUST-0019,Sage Turner,Desk Lamp,Furniture,Central,Chicago,2,33.26,66.52,33.39,33.13,Cash
+ORD-000988,2025-06-03,CUST-0221,Casey Reed,Coffee Maker,Appliances,Central,Chicago,1,198.21,198.21,127.12,71.09,Credit Card
+ORD-000989,2025-05-13,CUST-0038,Emerson Diaz,Keyboard,Electronics,South,Miami,2,166.81,333.62,178.2,155.42,Cash
+ORD-000990,2025-06-11,CUST-0057,Jordan Ross,Coffee Maker,Appliances,Central,St. Louis,2,85.69,171.38,105.61,65.77,Credit Card
+ORD-000991,2025-07-16,CUST-0244,Sage Hayes,Coffee Maker,Appliances,Central,St. Louis,8,107.6,860.8,504.5,356.3,Cash
+ORD-000992,2025-03-30,CUST-0201,Sage Morgan,Desk Lamp,Furniture,Central,Minneapolis,3,62.08,186.24,95.59,90.65,Cash
+ORD-000993,2025-12-15,CUST-0008,Rowan Flores,Stapler,Office Supplies,South,Dallas,3,16.82,50.46,21.34,29.12,Debit Card
+ORD-000994,2024-08-13,CUST-0136,Sage Brooks,Standing Desk,Furniture,South,Atlanta,1,662.55,662.55,505.63,156.92,Digital Wallet
+ORD-000995,2024-01-28,CUST-0185,Parker Bell,Standing Desk,Furniture,Central,Minneapolis,3,560.61,1681.83,1164.58,517.25,Cash
+ORD-000996,2024-03-15,CUST-0118,Quinn Ross,Blender,Appliances,Central,Minneapolis,2,118.91,237.82,134.75,103.07,Credit Card
+ORD-000997,2025-01-14,CUST-0080,Elliot Bell,Office Chair,Furniture,South,Miami,7,174.23,1219.61,764.53,455.08,Digital Wallet
+ORD-000998,2024-04-05,CUST-0020,Drew Ross,Pen Set,Office Supplies,South,Houston,1,18.92,18.92,6.74,12.18,Bank Transfer
+ORD-000999,2025-10-01,CUST-0183,Reese Cook,Coffee Maker,Appliances,Central,Chicago,1,128.43,128.43,83.93,44.5,Debit Card
+ORD-001000,2024-07-25,CUST-0106,Quinn Morgan,Monitor,Electronics,East,Boston,1,286.92,286.92,206.66,80.26,Debit Card
+ORD-001001,2024-03-06,CUST-0144,Morgan Diaz,Notebook,Office Supplies,East,Boston,6,9.32,55.92,21.07,34.85,Debit Card
+ORD-001002,2024-09-03,CUST-0163,Jordan Kelly,Blender,Appliances,West,Los Angeles,1,86.07,86.07,54.72,31.35,Debit Card
+ORD-001003,2025-09-29,CUST-0027,Sage Gray,Keyboard,Electronics,West,Seattle,6,33.59,201.54,114.15,87.39,Credit Card
+ORD-001004,2024-06-21,CUST-0173,Drew Bennett,Keyboard,Electronics,South,Dallas,1,171.58,171.58,98.3,73.28,Cash
+ORD-001005,2025-02-19,CUST-0198,Cameron Cooper,Laptop,Electronics,South,Miami,1,914.5,914.5,733.7,180.8,Debit Card
+ORD-001006,2025-03-20,CUST-0207,Alex James,Headphones,Electronics,Central,Detroit,7,254.17,1779.19,1077.17,702.02,Credit Card
+ORD-001007,2025-12-13,CUST-0180,Emerson Bennett,Notebook,Office Supplies,West,Los Angeles,1,6.53,6.53,2.38,4.15,Digital Wallet
+ORD-001008,2024-04-20,CUST-0065,Morgan Brooks,Headphones,Electronics,West,San Francisco,4,112.73,450.92,258.95,191.97,Digital Wallet
+ORD-001009,2025-02-01,CUST-0149,Cameron Bell,Notebook,Office Supplies,Central,Detroit,5,9.61,48.05,18.97,29.08,Credit Card
+ORD-001010,2024-09-29,CUST-0218,Elliot Parker,Keyboard,Electronics,Central,St. Louis,1,26.1,26.1,15.1,11.0,Bank Transfer
+ORD-001011,2024-06-14,CUST-0216,Jamie Hayes,Office Chair,Furniture,West,Los Angeles,1,387.8,387.8,249.42,138.38,Credit Card
+ORD-001012,2025-01-05,CUST-0243,Parker Bailey,Coffee Maker,Appliances,Central,Chicago,5,75.45,377.25,247.32,129.93,Cash
+ORD-001013,2025-03-02,CUST-0022,Logan Ross,Headphones,Electronics,East,Baltimore,4,215.99,863.96,513.51,350.45,Cash
+ORD-001014,2025-07-19,CUST-0161,Skyler Ward,Laptop,Electronics,East,Boston,2,918.4,1836.8,1383.01,453.79,Credit Card
+ORD-001015,2025-11-11,CUST-0051,Rowan James,Coffee Maker,Appliances,South,Houston,1,181.05,181.05,116.15,64.9,Credit Card
+ORD-001016,2025-08-29,CUST-0228,Jordan Kelly,Desk Lamp,Furniture,South,Houston,2,39.95,79.9,41.44,38.46,Digital Wallet
+ORD-001017,2025-01-24,CUST-0023,Avery Bailey,Office Chair,Furniture,Central,Minneapolis,4,291.59,1166.36,773.65,392.71,Credit Card
+ORD-001018,2025-01-12,CUST-0087,Quinn Carter,Coffee Maker,Appliances,East,Philadelphia,1,194.83,194.83,124.94,69.89,Bank Transfer
+ORD-001019,2024-06-03,CUST-0155,Parker Parker,Blender,Appliances,East,Philadelphia,2,136.24,272.48,158.2,114.28,Credit Card
+ORD-001020,2024-09-24,CUST-0012,Rowan Parker,Coffee Maker,Appliances,West,Phoenix,3,186.78,560.34,341.77,218.57,Credit Card
+ORD-001021,2025-04-04,CUST-0080,Elliot Bell,Keyboard,Electronics,East,Boston,3,155.34,466.02,261.16,204.86,Bank Transfer
+ORD-001022,2025-02-23,CUST-0240,Riley Kelly,Laptop,Electronics,East,New York,1,1120.61,1120.61,863.16,257.45,Bank Transfer
+ORD-001023,2024-01-20,CUST-0025,Parker Reed,Printer Paper,Office Supplies,East,Philadelphia,1,7.22,7.22,3.44,3.78,Credit Card
+ORD-001024,2024-11-30,CUST-0157,Alex Parker,Stapler,Office Supplies,South,Houston,4,27.75,111.0,44.88,66.12,Debit Card
+ORD-001025,2024-03-24,CUST-0110,Jamie Gray,Monitor,Electronics,West,Phoenix,3,243.06,729.18,496.32,232.86,Credit Card
+ORD-001026,2024-04-26,CUST-0205,Avery Flores,Keyboard,Electronics,East,Boston,2,72.15,144.3,80.71,63.59,Digital Wallet
+ORD-001027,2024-03-26,CUST-0072,Alex Bennett,Office Chair,Furniture,Central,Chicago,1,446.44,446.44,277.79,168.65,Debit Card
+ORD-001028,2024-04-17,CUST-0225,Avery Turner,Monitor,Electronics,South,Houston,5,307.2,1536.0,1043.49,492.51,Debit Card
+ORD-001029,2025-08-24,CUST-0178,Sage Morgan,Stapler,Office Supplies,Central,Detroit,1,10.84,10.84,4.36,6.48,Digital Wallet
+ORD-001030,2024-12-10,CUST-0139,Logan Brooks,Coffee Maker,Appliances,West,Phoenix,6,101.45,608.7,398.12,210.58,Credit Card
+ORD-001031,2024-09-21,CUST-0123,Rowan Hayes,Coffee Maker,Appliances,East,New York,1,111.58,111.58,73.26,38.32,Digital Wallet
+ORD-001032,2024-09-07,CUST-0168,Harper Price,Printer Paper,Office Supplies,West,Seattle,2,10.42,20.84,9.52,11.32,Cash
+ORD-001033,2024-03-24,CUST-0104,Emerson Flores,Monitor,Electronics,Central,St. Louis,1,380.28,380.28,251.63,128.65,Cash
+ORD-001034,2025-09-27,CUST-0071,Emerson Brooks,Keyboard,Electronics,East,Philadelphia,7,79.21,554.47,320.66,233.81,Bank Transfer
+ORD-001035,2024-06-11,CUST-0019,Sage Turner,Keyboard,Electronics,Central,Chicago,2,169.88,339.76,190.67,149.09,Cash
+ORD-001036,2024-12-24,CUST-0069,Rowan Bell,Pen Set,Office Supplies,East,Philadelphia,1,8.25,8.25,2.87,5.38,Digital Wallet
+ORD-001037,2025-11-12,CUST-0056,Parker Turner,Headphones,Electronics,South,Atlanta,2,188.4,376.8,222.85,153.95,Digital Wallet
+ORD-001038,2024-11-20,CUST-0086,Harper Diaz,Office Chair,Furniture,Central,St. Louis,2,426.41,852.82,564.56,288.26,Credit Card
+ORD-001039,2025-08-04,CUST-0087,Quinn Carter,Monitor,Electronics,South,Miami,3,356.06,1068.18,718.61,349.57,Debit Card
+ORD-001040,2024-02-08,CUST-0080,Elliot Bell,Notebook,Office Supplies,South,Houston,8,11.06,88.48,34.18,54.3,Credit Card
+ORD-001041,2024-12-08,CUST-0173,Drew Bennett,Headphones,Electronics,Central,Minneapolis,3,56.32,168.96,92.27,76.69,Cash
+ORD-001042,2024-06-12,CUST-0138,Cameron Turner,Stapler,Office Supplies,East,Boston,3,17.3,51.9,20.49,31.41,Credit Card
+ORD-001043,2025-04-03,CUST-0164,Skyler Cook,Notebook,Office Supplies,West,Los Angeles,4,4.82,19.28,6.96,12.32,Debit Card
+ORD-001044,2024-01-17,CUST-0240,Riley Kelly,Notebook,Office Supplies,West,Phoenix,1,11.19,11.19,4.14,7.05,Bank Transfer
+ORD-001045,2025-05-31,CUST-0118,Quinn Ross,Coffee Maker,Appliances,East,Baltimore,1,178.31,178.31,110.73,67.58,Debit Card
+ORD-001046,2024-10-08,CUST-0200,Taylor Hayes,Laptop,Electronics,Central,Chicago,1,1013.74,1013.74,815.64,198.1,Bank Transfer
+ORD-001047,2024-11-14,CUST-0192,Sage Turner,Printer Paper,Office Supplies,East,Philadelphia,1,7.71,7.71,3.7,4.01,Cash
+ORD-001048,2024-08-15,CUST-0139,Logan Brooks,Coffee Maker,Appliances,West,Los Angeles,2,159.5,319.0,198.88,120.12,Bank Transfer
+ORD-001049,2024-08-03,CUST-0022,Logan Ross,Blender,Appliances,Central,Detroit,2,81.38,162.76,97.33,65.43,Digital Wallet
+ORD-001050,2025-06-02,CUST-0116,Parker Turner,Notebook,Office Supplies,South,Atlanta,4,6.21,24.84,9.34,15.5,Debit Card
+ORD-001051,2025-01-23,CUST-0244,Sage Hayes,Desk Lamp,Furniture,West,Los Angeles,1,24.58,24.58,12.23,12.35,Debit Card
+ORD-001052,2024-05-21,CUST-0013,Elliot Cooper,Pen Set,Office Supplies,East,Philadelphia,5,15.2,76.0,27.26,48.74,Bank Transfer
+ORD-001053,2025-11-13,CUST-0136,Sage Brooks,Notebook,Office Supplies,East,Baltimore,2,3.64,7.28,2.78,4.5,Digital Wallet
+ORD-001054,2025-12-09,CUST-0072,Alex Bennett,Pen Set,Office Supplies,West,Los Angeles,3,21.48,64.44,21.56,42.88,Debit Card
+ORD-001055,2024-07-08,CUST-0141,Logan Price,Office Chair,Furniture,South,Atlanta,1,166.74,166.74,112.31,54.43,Digital Wallet
+ORD-001056,2024-02-25,CUST-0147,Casey Bennett,Laptop,Electronics,Central,Minneapolis,7,1058.12,7406.84,5527.88,1878.96,Credit Card
+ORD-001057,2024-05-29,CUST-0193,Quinn Price,Standing Desk,Furniture,West,Seattle,2,467.92,935.84,684.8,251.04,Credit Card
+ORD-001058,2024-09-15,CUST-0190,Riley Hayes,Standing Desk,Furniture,East,Boston,2,737.8,1475.6,1101.49,374.11,Bank Transfer
+ORD-001059,2025-06-20,CUST-0143,Morgan Price,Keyboard,Electronics,Central,Minneapolis,1,110.45,110.45,58.93,51.52,Credit Card
+ORD-001060,2024-12-26,CUST-0211,Skyler Brooks,Laptop,Electronics,West,Seattle,1,1038.17,1038.17,815.25,222.92,Credit Card
+ORD-001061,2024-06-24,CUST-0002,Harper James,Keyboard,Electronics,East,Philadelphia,7,161.61,1131.27,600.9,530.37,Digital Wallet
+ORD-001062,2024-02-17,CUST-0157,Alex Parker,Monitor,Electronics,West,San Francisco,1,499.23,499.23,363.38,135.85,Credit Card
+ORD-001063,2025-03-07,CUST-0061,Rowan Hayes,Desk Lamp,Furniture,Central,Chicago,3,65.35,196.05,101.68,94.37,Cash
+ORD-001064,2025-06-22,CUST-0186,Riley Bailey,Desk Lamp,Furniture,West,San Francisco,3,63.78,191.34,100.09,91.25,Cash
+ORD-001065,2025-04-20,CUST-0099,Emerson Hayes,Desk Lamp,Furniture,Central,Chicago,6,92.26,553.56,277.78,275.78,Digital Wallet
+ORD-001066,2025-09-22,CUST-0065,Morgan Brooks,Keyboard,Electronics,Central,Detroit,3,64.05,192.15,111.58,80.57,Cash
+ORD-001067,2024-09-19,CUST-0166,Rowan Diaz,Desk Lamp,Furniture,South,Houston,3,42.62,127.86,69.32,58.54,Credit Card
+ORD-001068,2025-08-06,CUST-0231,Harper Bennett,Office Chair,Furniture,South,Atlanta,2,119.07,238.14,151.44,86.7,Credit Card
+ORD-001069,2025-11-06,CUST-0132,Sage Hayes,Standing Desk,Furniture,South,Miami,1,291.39,291.39,219.74,71.65,Credit Card
+ORD-001070,2025-02-04,CUST-0052,Elliot Bailey,Office Chair,Furniture,East,Baltimore,7,321.95,2253.65,1501.33,752.32,Credit Card
+ORD-001071,2024-06-27,CUST-0229,Quinn Turner,Printer Paper,Office Supplies,Central,Detroit,1,12.51,12.51,6.02,6.49,Credit Card
+ORD-001072,2025-02-10,CUST-0166,Rowan Diaz,Printer Paper,Office Supplies,East,Philadelphia,2,11.35,22.7,10.88,11.82,Cash
+ORD-001073,2024-07-06,CUST-0072,Alex Bennett,Desk Lamp,Furniture,South,Houston,2,36.7,73.4,39.72,33.68,Bank Transfer
+ORD-001074,2024-06-30,CUST-0215,Logan Ross,Standing Desk,Furniture,West,San Francisco,4,271.62,1086.48,745.39,341.09,Cash
+ORD-001075,2024-04-22,CUST-0130,Taylor Ward,Notebook,Office Supplies,East,Baltimore,3,2.7,8.1,3.21,4.89,Digital Wallet
+ORD-001076,2025-11-08,CUST-0178,Sage Morgan,Pen Set,Office Supplies,West,San Francisco,2,11.32,22.64,7.87,14.77,Bank Transfer
+ORD-001077,2025-09-19,CUST-0026,Quinn Bell,Headphones,Electronics,Central,Chicago,3,181.21,543.63,318.45,225.18,Credit Card
+ORD-001078,2025-12-01,CUST-0145,Casey Bennett,Blender,Appliances,East,Boston,4,151.92,607.68,358.84,248.84,Credit Card
+ORD-001079,2025-04-29,CUST-0249,Morgan James,Office Chair,Furniture,West,Seattle,1,339.57,339.57,231.88,107.69,Debit Card
+ORD-001080,2024-05-28,CUST-0067,Rowan Parker,Keyboard,Electronics,East,New York,3,125.0,375.0,199.04,175.96,Digital Wallet
+ORD-001081,2025-05-25,CUST-0045,Sage James,Laptop,Electronics,West,Los Angeles,4,1382.36,5529.44,4161.17,1368.27,Cash
+ORD-001082,2024-06-27,CUST-0211,Skyler Brooks,Notebook,Office Supplies,Central,Chicago,5,10.72,53.6,20.24,33.36,Digital Wallet
+ORD-001083,2024-07-12,CUST-0236,Logan Brooks,Printer Paper,Office Supplies,East,Philadelphia,3,15.35,46.05,22.44,23.61,Digital Wallet
+ORD-001084,2024-08-12,CUST-0236,Logan Brooks,Office Chair,Furniture,West,Los Angeles,4,295.16,1180.64,799.06,381.58,Bank Transfer
+ORD-001085,2024-06-05,CUST-0140,Logan Ross,Pen Set,Office Supplies,West,Seattle,2,10.87,21.74,7.37,14.37,Credit Card
+ORD-001086,2024-08-26,CUST-0057,Jordan Ross,Desk Lamp,Furniture,Central,St. Louis,1,80.69,80.69,42.02,38.67,Cash
+ORD-001087,2024-08-18,CUST-0125,Elliot Ward,Notebook,Office Supplies,South,Dallas,3,7.55,22.65,8.41,14.24,Digital Wallet
+ORD-001088,2024-11-22,CUST-0096,Rowan Cooper,Desk Lamp,Furniture,East,Philadelphia,8,39.05,312.4,155.31,157.09,Credit Card
+ORD-001089,2025-03-02,CUST-0249,Morgan James,Keyboard,Electronics,East,Philadelphia,2,146.16,292.32,153.21,139.11,Bank Transfer
+ORD-001090,2024-12-29,CUST-0091,Taylor Morgan,Notebook,Office Supplies,East,Baltimore,1,6.03,6.03,2.26,3.77,Cash
+ORD-001091,2025-10-30,CUST-0244,Sage Hayes,Notebook,Office Supplies,South,Miami,3,10.86,32.58,11.72,20.86,Debit Card
+ORD-001092,2024-05-10,CUST-0036,Riley Morgan,Monitor,Electronics,Central,Minneapolis,1,188.63,188.63,126.78,61.85,Debit Card
+ORD-001093,2025-10-26,CUST-0137,Morgan Cook,Keyboard,Electronics,Central,Detroit,1,31.9,31.9,18.37,13.53,Credit Card
+ORD-001094,2024-11-15,CUST-0045,Sage James,Laptop,Electronics,East,Philadelphia,5,1435.17,7175.85,5419.39,1756.46,Cash
+ORD-001095,2025-04-07,CUST-0222,Drew Bailey,Headphones,Electronics,East,New York,2,184.33,368.66,214.55,154.11,Credit Card
+ORD-001096,2025-02-27,CUST-0046,Elliot Kelly,Blender,Appliances,East,Boston,3,112.0,336.0,203.48,132.52,Bank Transfer
+ORD-001097,2025-01-20,CUST-0172,Drew Cooper,Office Chair,Furniture,South,Dallas,3,305.2,915.6,626.29,289.31,Debit Card
+ORD-001098,2025-08-16,CUST-0028,Morgan Diaz,Headphones,Electronics,West,Phoenix,6,42.3,253.8,138.82,114.98,Bank Transfer
+ORD-001099,2025-03-20,CUST-0055,Harper Gray,Keyboard,Electronics,Central,Chicago,1,73.2,73.2,40.56,32.64,Digital Wallet
+ORD-001100,2024-07-24,CUST-0006,Logan Turner,Laptop,Electronics,West,Los Angeles,4,919.54,3678.16,2853.58,824.58,Bank Transfer
+ORD-001101,2025-12-26,CUST-0245,Harper Parker,Pen Set,Office Supplies,South,Dallas,2,12.56,25.12,9.29,15.83,Bank Transfer
+ORD-001102,2024-05-04,CUST-0102,Parker Cook,Coffee Maker,Appliances,East,Baltimore,4,94.4,377.6,222.57,155.03,Cash
+ORD-001103,2024-12-14,CUST-0055,Harper Gray,Laptop,Electronics,West,Phoenix,1,824.74,824.74,657.4,167.34,Digital Wallet
+ORD-001104,2024-08-01,CUST-0187,Parker Kelly,Office Chair,Furniture,South,Houston,4,254.58,1018.32,684.9,333.42,Credit Card
+ORD-001105,2024-03-01,CUST-0223,Sage Price,Standing Desk,Furniture,Central,St. Louis,2,727.21,1454.42,1075.95,378.47,Debit Card
+ORD-001106,2025-06-30,CUST-0128,Morgan Brooks,Keyboard,Electronics,Central,St. Louis,1,113.27,113.27,62.11,51.16,Bank Transfer
+ORD-001107,2025-04-01,CUST-0139,Logan Brooks,Stapler,Office Supplies,West,San Francisco,2,15.49,30.98,13.55,17.43,Bank Transfer
+ORD-001108,2024-04-01,CUST-0238,Drew Turner,Office Chair,Furniture,Central,Detroit,2,211.01,422.02,267.38,154.64,Credit Card
+ORD-001109,2025-02-16,CUST-0047,Parker Brooks,Monitor,Electronics,West,Los Angeles,1,170.19,170.19,125.71,44.48,Cash
+ORD-001110,2025-11-26,CUST-0237,Casey Ross,Headphones,Electronics,West,Seattle,4,195.73,782.92,475.28,307.64,Credit Card
+ORD-001111,2024-08-24,CUST-0134,Casey Bailey,Notebook,Office Supplies,West,Seattle,6,8.92,53.52,20.93,32.59,Credit Card
+ORD-001112,2025-12-23,CUST-0018,Skyler Reed,Blender,Appliances,West,Los Angeles,1,190.0,190.0,109.55,80.45,Digital Wallet
+ORD-001113,2024-07-13,CUST-0192,Sage Turner,Office Chair,Furniture,Central,Detroit,1,453.09,453.09,281.84,171.25,Bank Transfer
+ORD-001114,2024-09-12,CUST-0179,Morgan Hayes,Notebook,Office Supplies,West,San Francisco,3,7.69,23.07,8.37,14.7,Credit Card
+ORD-001115,2025-06-07,CUST-0119,Casey Bailey,Laptop,Electronics,Central,St. Louis,6,918.48,5510.88,4199.3,1311.58,Debit Card
+ORD-001116,2024-10-16,CUST-0145,Casey Bennett,Standing Desk,Furniture,South,Houston,1,581.65,581.65,394.67,186.98,Debit Card
+ORD-001117,2024-04-15,CUST-0221,Casey Reed,Printer Paper,Office Supplies,West,Los Angeles,1,17.29,17.29,8.01,9.28,Credit Card
+ORD-001118,2024-07-30,CUST-0218,Elliot Parker,Keyboard,Electronics,Central,Detroit,1,68.16,68.16,37.92,30.24,Bank Transfer
+ORD-001119,2025-01-19,CUST-0084,Casey Carter,Keyboard,Electronics,East,Boston,2,145.78,291.56,167.16,124.4,Credit Card
+ORD-001120,2024-05-01,CUST-0100,Riley Bell,Laptop,Electronics,West,Los Angeles,7,789.52,5526.64,4500.57,1026.07,Cash
+ORD-001121,2025-03-06,CUST-0055,Harper Gray,Printer Paper,Office Supplies,Central,St. Louis,1,13.54,13.54,5.97,7.57,Credit Card
+ORD-001122,2025-10-06,CUST-0036,Riley Morgan,Laptop,Electronics,East,Philadelphia,5,813.66,4068.3,3163.62,904.68,Credit Card
+ORD-001123,2025-02-28,CUST-0160,Logan Bailey,Notebook,Office Supplies,East,Boston,4,6.11,24.44,9.05,15.39,Cash
+ORD-001124,2024-11-18,CUST-0164,Skyler Cook,Notebook,Office Supplies,East,Baltimore,2,11.97,23.94,8.64,15.3,Credit Card
+ORD-001125,2025-03-14,CUST-0151,Skyler Hayes,Headphones,Electronics,West,San Francisco,2,195.83,391.66,222.03,169.63,Bank Transfer
+ORD-001126,2024-06-05,CUST-0211,Skyler Brooks,Keyboard,Electronics,Central,St. Louis,1,30.44,30.44,16.22,14.22,Credit Card
+ORD-001127,2025-05-14,CUST-0056,Parker Turner,Keyboard,Electronics,South,Atlanta,1,30.55,30.55,16.1,14.45,Cash
+ORD-001128,2025-06-22,CUST-0219,Reese James,Blender,Appliances,South,Atlanta,1,142.55,142.55,84.48,58.07,Credit Card
+ORD-001129,2024-03-03,CUST-0167,Morgan Bailey,Monitor,Electronics,Central,Minneapolis,3,478.48,1435.44,1044.46,390.98,Debit Card
+ORD-001130,2024-12-16,CUST-0211,Skyler Brooks,Stapler,Office Supplies,East,New York,7,10.68,74.76,31.63,43.13,Cash
+ORD-001131,2025-05-23,CUST-0057,Jordan Ross,Headphones,Electronics,Central,St. Louis,4,175.93,703.72,405.06,298.66,Digital Wallet
+ORD-001132,2024-11-28,CUST-0083,Taylor Diaz,Standing Desk,Furniture,Central,St. Louis,6,672.9,4037.4,2958.9,1078.5,Debit Card
+ORD-001133,2025-01-10,CUST-0145,Casey Bennett,Office Chair,Furniture,West,Phoenix,2,269.95,539.9,357.45,182.45,Debit Card
+ORD-001134,2025-08-05,CUST-0100,Riley Bell,Notebook,Office Supplies,South,Dallas,4,6.79,27.16,9.81,17.35,Debit Card
+ORD-001135,2024-06-22,CUST-0002,Harper James,Printer Paper,Office Supplies,East,Boston,5,8.35,41.75,19.47,22.28,Digital Wallet
+ORD-001136,2024-07-16,CUST-0190,Riley Hayes,Notebook,Office Supplies,Central,Minneapolis,5,10.51,52.55,20.17,32.38,Cash
+ORD-001137,2024-02-13,CUST-0213,Rowan Ward,Pen Set,Office Supplies,West,Los Angeles,8,13.8,110.4,36.87,73.53,Digital Wallet
+ORD-001138,2025-02-06,CUST-0239,Drew Bailey,Pen Set,Office Supplies,South,Atlanta,1,6.21,6.21,2.15,4.06,Credit Card
+ORD-001139,2024-04-03,CUST-0022,Logan Ross,Keyboard,Electronics,East,Philadelphia,2,130.51,261.02,149.77,111.25,Digital Wallet
+ORD-001140,2024-03-03,CUST-0215,Logan Ross,Standing Desk,Furniture,South,Miami,2,648.02,1296.04,929.51,366.53,Digital Wallet
+ORD-001141,2024-09-06,CUST-0063,Taylor Price,Pen Set,Office Supplies,East,Philadelphia,3,5.75,17.25,5.82,11.43,Debit Card
+ORD-001142,2025-09-03,CUST-0103,Skyler Ward,Blender,Appliances,Central,Minneapolis,3,136.41,409.23,255.42,153.81,Bank Transfer
+ORD-001143,2024-07-11,CUST-0224,Riley Bennett,Headphones,Electronics,Central,Minneapolis,2,79.93,159.86,97.6,62.26,Debit Card
+ORD-001144,2025-12-23,CUST-0122,Parker Ross,Blender,Appliances,South,Houston,4,119.45,477.8,301.71,176.09,Bank Transfer
+ORD-001145,2025-09-17,CUST-0071,Emerson Brooks,Office Chair,Furniture,South,Atlanta,1,287.56,287.56,185.29,102.27,Digital Wallet
+ORD-001146,2024-04-30,CUST-0248,Casey Parker,Notebook,Office Supplies,West,San Francisco,2,7.45,14.9,5.69,9.21,Debit Card
+ORD-001147,2025-01-18,CUST-0202,Harper Price,Blender,Appliances,South,Atlanta,7,178.25,1247.75,781.13,466.62,Credit Card
+ORD-001148,2024-04-30,CUST-0017,Harper Reed,Office Chair,Furniture,Central,St. Louis,4,472.71,1890.84,1300.95,589.89,Debit Card
+ORD-001149,2025-01-22,CUST-0082,Harper Ross,Laptop,Electronics,Central,Detroit,1,1117.74,1117.74,864.22,253.52,Cash
+ORD-001150,2025-03-19,CUST-0001,Morgan Cooper,Laptop,Electronics,Central,Chicago,3,1389.18,4167.54,3350.78,816.76,Credit Card
+ORD-001151,2025-10-02,CUST-0036,Riley Morgan,Standing Desk,Furniture,West,Phoenix,1,418.69,418.69,304.13,114.56,Bank Transfer
+ORD-001152,2024-04-11,CUST-0058,Skyler Ward,Printer Paper,Office Supplies,East,New York,1,5.97,5.97,2.82,3.15,Bank Transfer
+ORD-001153,2025-02-23,CUST-0155,Parker Parker,Printer Paper,Office Supplies,Central,Detroit,1,12.82,12.82,6.09,6.73,Debit Card
+ORD-001154,2024-05-25,CUST-0191,Sage Parker,Coffee Maker,Appliances,West,Phoenix,6,151.03,906.18,590.19,315.99,Debit Card
+ORD-001155,2024-09-29,CUST-0196,Cameron Turner,Coffee Maker,Appliances,South,Atlanta,2,165.32,330.64,207.71,122.93,Debit Card
+ORD-001156,2025-11-24,CUST-0206,Elliot Morgan,Printer Paper,Office Supplies,West,San Francisco,2,8.39,16.78,8.02,8.76,Credit Card
+ORD-001157,2024-07-17,CUST-0237,Casey Ross,Office Chair,Furniture,Central,Detroit,2,460.38,920.76,618.11,302.65,Debit Card
+ORD-001158,2025-07-21,CUST-0144,Morgan Diaz,Blender,Appliances,East,New York,3,158.63,475.89,285.24,190.65,Credit Card
+ORD-001159,2024-07-28,CUST-0118,Quinn Ross,Keyboard,Electronics,West,Seattle,1,141.5,141.5,77.76,63.74,Digital Wallet
+ORD-001160,2025-10-30,CUST-0030,Elliot Kelly,Printer Paper,Office Supplies,East,Boston,3,12.66,37.98,17.24,20.74,Debit Card
+ORD-001161,2025-08-01,CUST-0150,Taylor Ross,Monitor,Electronics,Central,St. Louis,3,480.61,1441.83,976.26,465.57,Debit Card
+ORD-001162,2025-06-06,CUST-0182,Riley James,Standing Desk,Furniture,East,Baltimore,1,843.61,843.61,573.04,270.57,Debit Card
+ORD-001163,2025-03-14,CUST-0162,Emerson Cook,Office Chair,Furniture,Central,St. Louis,2,462.48,924.96,602.18,322.78,Digital Wallet
+ORD-001164,2025-02-09,CUST-0212,Reese Bailey,Printer Paper,Office Supplies,South,Houston,3,10.42,31.26,14.04,17.22,Bank Transfer
+ORD-001165,2025-01-30,CUST-0101,Harper Brooks,Standing Desk,Furniture,South,Dallas,4,723.87,2895.48,2117.28,778.2,Bank Transfer
+ORD-001166,2024-10-13,CUST-0194,Riley Flores,Standing Desk,Furniture,East,New York,4,865.93,3463.72,2478.98,984.74,Debit Card
+ORD-001167,2025-10-04,CUST-0080,Elliot Bell,Keyboard,Electronics,West,Phoenix,2,77.97,155.94,87.07,68.87,Cash
+ORD-001168,2025-12-25,CUST-0176,Avery Turner,Desk Lamp,Furniture,West,Phoenix,1,59.15,59.15,31.99,27.16,Credit Card
+ORD-001169,2024-01-01,CUST-0187,Parker Kelly,Coffee Maker,Appliances,West,San Francisco,5,130.79,653.95,394.66,259.29,Debit Card
+ORD-001170,2025-03-03,CUST-0242,Emerson Gray,Pen Set,Office Supplies,East,Boston,6,6.11,36.66,12.34,24.32,Debit Card
+ORD-001171,2024-11-24,CUST-0131,Skyler Diaz,Keyboard,Electronics,East,Philadelphia,4,52.46,209.84,108.64,101.2,Bank Transfer
+ORD-001172,2025-01-26,CUST-0061,Rowan Hayes,Laptop,Electronics,South,Dallas,4,971.56,3886.24,3051.45,834.79,Debit Card
+ORD-001173,2025-02-28,CUST-0168,Harper Price,Blender,Appliances,South,Houston,4,168.88,675.52,420.23,255.29,Digital Wallet
+ORD-001174,2025-03-05,CUST-0099,Emerson Hayes,Notebook,Office Supplies,West,Phoenix,4,10.71,42.84,15.74,27.1,Debit Card
+ORD-001175,2025-08-27,CUST-0110,Jamie Gray,Notebook,Office Supplies,West,Phoenix,2,3.31,6.62,2.61,4.01,Digital Wallet
+ORD-001176,2025-04-19,CUST-0005,Sage Diaz,Pen Set,Office Supplies,Central,St. Louis,4,10.28,41.12,14.56,26.56,Debit Card
+ORD-001177,2024-11-29,CUST-0069,Rowan Bell,Printer Paper,Office Supplies,East,Baltimore,3,9.15,27.45,13.07,14.38,Bank Transfer
+ORD-001178,2024-05-29,CUST-0162,Emerson Cook,Laptop,Electronics,East,Boston,1,756.21,756.21,615.43,140.78,Bank Transfer
+ORD-001179,2025-11-05,CUST-0151,Skyler Hayes,Desk Lamp,Furniture,East,Philadelphia,3,19.9,59.7,30.97,28.73,Credit Card
+ORD-001180,2025-03-17,CUST-0075,Reese Carter,Headphones,Electronics,South,Houston,4,146.92,587.68,349.46,238.22,Cash
+ORD-001181,2025-08-30,CUST-0038,Emerson Diaz,Standing Desk,Furniture,Central,Chicago,6,339.06,2034.36,1488.1,546.26,Bank Transfer
+ORD-001182,2024-07-11,CUST-0108,Jordan Turner,Blender,Appliances,West,Phoenix,7,122.51,857.57,510.71,346.86,Debit Card
+ORD-001183,2024-08-15,CUST-0022,Logan Ross,Coffee Maker,Appliances,West,Seattle,3,79.07,237.21,143.74,93.47,Debit Card
+ORD-001184,2024-12-29,CUST-0235,Drew Morgan,Coffee Maker,Appliances,Central,Minneapolis,3,142.53,427.59,257.17,170.42,Credit Card
+ORD-001185,2024-06-10,CUST-0118,Quinn Ross,Pen Set,Office Supplies,Central,Minneapolis,1,8.87,8.87,3.13,5.74,Bank Transfer
+ORD-001186,2025-08-19,CUST-0108,Jordan Turner,Blender,Appliances,East,Baltimore,1,151.17,151.17,88.23,62.94,Debit Card
+ORD-001187,2024-05-19,CUST-0222,Drew Bailey,Stapler,Office Supplies,East,Boston,4,24.32,97.28,39.23,58.05,Cash
+ORD-001188,2025-11-17,CUST-0117,Parker Reed,Coffee Maker,Appliances,South,Miami,1,202.08,202.08,126.08,76.0,Cash
+ORD-001189,2025-01-09,CUST-0050,Riley Cook,Keyboard,Electronics,South,Dallas,3,90.69,272.07,148.59,123.48,Credit Card
+ORD-001190,2024-09-29,CUST-0107,Jamie Hayes,Keyboard,Electronics,West,San Francisco,3,175.76,527.28,273.75,253.53,Digital Wallet
+ORD-001191,2024-12-20,CUST-0164,Skyler Cook,Pen Set,Office Supplies,East,Baltimore,2,10.49,20.98,7.14,13.84,Bank Transfer
+ORD-001192,2025-10-07,CUST-0169,Quinn Ross,Stapler,Office Supplies,South,Miami,5,19.3,96.5,42.17,54.33,Debit Card
+ORD-001193,2024-01-18,CUST-0171,Parker Parker,Stapler,Office Supplies,Central,St. Louis,1,11.11,11.11,4.65,6.46,Debit Card
+ORD-001194,2025-09-21,CUST-0184,Drew Parker,Stapler,Office Supplies,West,San Francisco,3,15.46,46.38,18.33,28.05,Digital Wallet
+ORD-001195,2025-10-18,CUST-0132,Sage Hayes,Pen Set,Office Supplies,East,Baltimore,1,6.2,6.2,2.09,4.11,Digital Wallet
+ORD-001196,2024-02-10,CUST-0007,Elliot Bell,Stapler,Office Supplies,East,Philadelphia,5,18.07,90.35,39.27,51.08,Bank Transfer
+ORD-001197,2024-12-11,CUST-0175,Skyler Bell,Standing Desk,Furniture,South,Houston,1,873.11,873.11,648.53,224.58,Debit Card
+ORD-001198,2024-11-06,CUST-0201,Sage Morgan,Keyboard,Electronics,South,Houston,3,25.58,76.74,40.13,36.61,Credit Card
+ORD-001199,2024-10-16,CUST-0014,Jamie Kelly,Pen Set,Office Supplies,East,Baltimore,2,20.96,41.92,14.86,27.06,Bank Transfer
+ORD-001200,2024-02-20,CUST-0234,Sage Price,Keyboard,Electronics,South,Atlanta,3,150.46,451.38,262.45,188.93,Credit Card
+ORD-001201,2024-07-31,CUST-0197,Elliot Diaz,Notebook,Office Supplies,West,San Francisco,3,6.99,20.97,8.12,12.85,Bank Transfer
+ORD-001202,2024-06-17,CUST-0101,Harper Brooks,Headphones,Electronics,South,Houston,3,142.27,426.81,245.41,181.4,Credit Card
+ORD-001203,2024-07-11,CUST-0039,Elliot Carter,Keyboard,Electronics,South,Atlanta,2,149.77,299.54,170.13,129.41,Digital Wallet
+ORD-001204,2025-04-16,CUST-0115,Quinn Price,Stapler,Office Supplies,South,Houston,4,12.28,49.12,20.45,28.67,Credit Card
+ORD-001205,2025-05-31,CUST-0086,Harper Diaz,Standing Desk,Furniture,South,Dallas,1,432.15,432.15,305.77,126.38,Bank Transfer
+ORD-001206,2024-06-24,CUST-0156,Jordan Bennett,Laptop,Electronics,East,Baltimore,6,1148.82,6892.92,5246.88,1646.04,Cash
+ORD-001207,2024-03-03,CUST-0217,Parker Carter,Laptop,Electronics,West,San Francisco,1,1344.42,1344.42,1093.87,250.55,Bank Transfer
+ORD-001208,2024-11-19,CUST-0213,Rowan Ward,Headphones,Electronics,West,Los Angeles,3,101.41,304.23,173.83,130.4,Cash
+ORD-001209,2024-02-13,CUST-0079,Sage Flores,Stapler,Office Supplies,East,Baltimore,5,18.74,93.7,37.25,56.45,Debit Card
+ORD-001210,2025-05-28,CUST-0094,Harper Gray,Monitor,Electronics,West,Los Angeles,1,477.65,477.65,321.03,156.62,Digital Wallet
+ORD-001211,2024-05-16,CUST-0153,Taylor Parker,Printer Paper,Office Supplies,West,Phoenix,1,13.19,13.19,5.94,7.25,Credit Card
+ORD-001212,2024-11-03,CUST-0227,Drew Bell,Pen Set,Office Supplies,East,New York,1,17.35,17.35,5.77,11.58,Bank Transfer
+ORD-001213,2025-11-29,CUST-0090,Morgan Kelly,Coffee Maker,Appliances,Central,Minneapolis,1,141.76,141.76,89.4,52.36,Debit Card
+ORD-001214,2025-12-24,CUST-0180,Emerson Bennett,Stapler,Office Supplies,Central,Detroit,1,23.82,23.82,10.1,13.72,Bank Transfer
+ORD-001215,2024-03-12,CUST-0238,Drew Turner,Standing Desk,Furniture,West,San Francisco,1,277.98,277.98,188.5,89.48,Bank Transfer
+ORD-001216,2024-10-24,CUST-0174,Drew Diaz,Monitor,Electronics,West,Phoenix,2,434.07,868.14,575.1,293.04,Credit Card
+ORD-001217,2025-07-16,CUST-0112,Harper Brooks,Keyboard,Electronics,South,Atlanta,3,160.86,482.58,271.13,211.45,Bank Transfer
+ORD-001218,2025-12-14,CUST-0002,Harper James,Desk Lamp,Furniture,Central,Minneapolis,1,37.14,37.14,18.43,18.71,Credit Card
+ORD-001219,2025-07-25,CUST-0053,Jamie Price,Headphones,Electronics,South,Dallas,2,211.53,423.06,251.71,171.35,Credit Card
+ORD-001220,2024-05-09,CUST-0084,Casey Carter,Stapler,Office Supplies,East,Baltimore,6,19.6,117.6,48.04,69.56,Credit Card
+ORD-001221,2025-07-18,CUST-0165,Jamie Cook,Headphones,Electronics,East,Boston,1,134.51,134.51,76.93,57.58,Bank Transfer
+ORD-001222,2024-02-14,CUST-0040,Elliot Flores,Notebook,Office Supplies,South,Miami,1,6.87,6.87,2.53,4.34,Bank Transfer
+ORD-001223,2024-05-20,CUST-0020,Drew Ross,Headphones,Electronics,South,Houston,1,87.19,87.19,51.48,35.71,Digital Wallet
+ORD-001224,2025-08-15,CUST-0081,Riley Cook,Laptop,Electronics,West,San Francisco,2,1410.88,2821.76,2101.83,719.93,Cash
+ORD-001225,2025-12-17,CUST-0093,Avery Parker,Headphones,Electronics,West,San Francisco,1,114.7,114.7,63.97,50.73,Digital Wallet
+ORD-001226,2025-07-10,CUST-0075,Reese Carter,Headphones,Electronics,West,San Francisco,3,244.34,733.02,441.58,291.44,Bank Transfer
+ORD-001227,2025-04-29,CUST-0012,Rowan Parker,Blender,Appliances,South,Miami,1,137.94,137.94,78.67,59.27,Digital Wallet
+ORD-001228,2024-03-11,CUST-0146,Jordan Bailey,Blender,Appliances,South,Miami,3,92.7,278.1,162.13,115.97,Cash
+ORD-001229,2024-07-23,CUST-0053,Jamie Price,Notebook,Office Supplies,West,Seattle,2,10.01,20.02,7.62,12.4,Debit Card
+ORD-001230,2024-06-29,CUST-0176,Avery Turner,Office Chair,Furniture,South,Atlanta,5,228.05,1140.25,741.77,398.48,Credit Card
+ORD-001231,2024-11-17,CUST-0089,Quinn Parker,Headphones,Electronics,South,Dallas,2,111.54,223.08,130.6,92.48,Debit Card
+ORD-001232,2024-12-13,CUST-0201,Sage Morgan,Office Chair,Furniture,West,Phoenix,2,466.19,932.38,596.7,335.68,Bank Transfer
+ORD-001233,2025-04-18,CUST-0190,Riley Hayes,Notebook,Office Supplies,West,San Francisco,1,2.93,2.93,1.17,1.76,Debit Card
+ORD-001234,2025-01-22,CUST-0191,Sage Parker,Desk Lamp,Furniture,East,Boston,2,51.44,102.88,53.91,48.97,Cash
+ORD-001235,2024-11-01,CUST-0019,Sage Turner,Coffee Maker,Appliances,South,Miami,4,172.63,690.52,413.91,276.61,Bank Transfer
+ORD-001236,2024-06-16,CUST-0164,Skyler Cook,Coffee Maker,Appliances,South,Miami,3,120.54,361.62,227.05,134.57,Digital Wallet
+ORD-001237,2025-01-11,CUST-0128,Morgan Brooks,Printer Paper,Office Supplies,West,Los Angeles,4,11.52,46.08,21.45,24.63,Debit Card
+ORD-001238,2025-07-25,CUST-0108,Jordan Turner,Monitor,Electronics,East,Philadelphia,2,500.31,1000.62,676.91,323.71,Credit Card
+ORD-001239,2024-09-13,CUST-0078,Elliot Carter,Standing Desk,Furniture,East,Philadelphia,1,802.8,802.8,563.67,239.13,Debit Card
+ORD-001240,2024-02-26,CUST-0227,Drew Bell,Monitor,Electronics,Central,Detroit,5,402.85,2014.25,1440.99,573.26,Bank Transfer
+ORD-001241,2024-04-25,CUST-0166,Rowan Diaz,Monitor,Electronics,West,Seattle,7,194.75,1363.25,946.99,416.26,Debit Card
+ORD-001242,2025-04-25,CUST-0154,Parker Price,Stapler,Office Supplies,South,Miami,3,23.83,71.49,30.62,40.87,Bank Transfer
+ORD-001243,2024-12-14,CUST-0129,Alex Parker,Stapler,Office Supplies,South,Atlanta,4,12.86,51.44,22.13,29.31,Debit Card
+ORD-001244,2025-04-08,CUST-0243,Parker Bailey,Laptop,Electronics,South,Atlanta,3,995.3,2985.9,2360.52,625.38,Debit Card
+ORD-001245,2025-08-12,CUST-0223,Sage Price,Blender,Appliances,East,Boston,3,152.79,458.37,284.82,173.55,Debit Card
+ORD-001246,2025-10-08,CUST-0179,Morgan Hayes,Laptop,Electronics,South,Houston,1,952.46,952.46,715.3,237.16,Digital Wallet
+ORD-001247,2025-05-08,CUST-0154,Parker Price,Laptop,Electronics,Central,Chicago,5,841.34,4206.7,3354.06,852.64,Debit Card
+ORD-001248,2024-08-26,CUST-0008,Rowan Flores,Standing Desk,Furniture,East,New York,1,816.05,816.05,603.95,212.1,Debit Card
+ORD-001249,2025-11-19,CUST-0028,Morgan Diaz,Desk Lamp,Furniture,South,Atlanta,1,29.68,29.68,15.71,13.97,Bank Transfer
+ORD-001250,2025-01-26,CUST-0013,Elliot Cooper,Keyboard,Electronics,West,Phoenix,1,64.35,64.35,34.08,30.27,Cash
+ORD-001251,2025-03-23,CUST-0217,Parker Carter,Office Chair,Furniture,West,San Francisco,2,429.05,858.1,549.11,308.99,Cash
+ORD-001252,2024-08-03,CUST-0234,Sage Price,Pen Set,Office Supplies,South,Dallas,5,12.9,64.5,23.04,41.46,Bank Transfer
+ORD-001253,2024-04-17,CUST-0030,Elliot Kelly,Keyboard,Electronics,West,San Francisco,2,148.86,297.72,170.34,127.38,Debit Card
+ORD-001254,2024-10-08,CUST-0108,Jordan Turner,Printer Paper,Office Supplies,South,Dallas,2,9.66,19.32,8.37,10.95,Bank Transfer
+ORD-001255,2025-04-27,CUST-0016,Reese Kelly,Office Chair,Furniture,Central,Minneapolis,1,348.93,348.93,224.64,124.29,Bank Transfer
+ORD-001256,2025-05-25,CUST-0080,Elliot Bell,Desk Lamp,Furniture,West,Seattle,2,60.03,120.06,60.64,59.42,Credit Card
+ORD-001257,2025-08-16,CUST-0161,Skyler Ward,Desk Lamp,Furniture,East,Baltimore,4,49.83,199.32,100.85,98.47,Cash
+ORD-001258,2024-10-04,CUST-0177,Skyler Brooks,Desk Lamp,Furniture,West,San Francisco,3,33.88,101.64,50.04,51.6,Cash
+ORD-001259,2025-10-28,CUST-0033,Elliot James,Blender,Appliances,Central,Detroit,1,61.93,61.93,36.08,25.85,Bank Transfer
+ORD-001260,2024-09-12,CUST-0104,Emerson Flores,Desk Lamp,Furniture,East,New York,1,18.6,18.6,9.34,9.26,Credit Card
+ORD-001261,2025-01-31,CUST-0016,Reese Kelly,Coffee Maker,Appliances,West,Seattle,3,108.66,325.98,197.6,128.38,Bank Transfer
+ORD-001262,2024-05-21,CUST-0224,Riley Bennett,Desk Lamp,Furniture,South,Atlanta,4,43.08,172.32,89.33,82.99,Bank Transfer
+ORD-001263,2024-11-11,CUST-0123,Rowan Hayes,Notebook,Office Supplies,Central,Detroit,2,7.74,15.48,6.0,9.48,Debit Card
+ORD-001264,2024-08-13,CUST-0203,Skyler James,Coffee Maker,Appliances,East,New York,3,193.01,579.03,374.78,204.25,Cash
+ORD-001265,2024-03-23,CUST-0091,Taylor Morgan,Headphones,Electronics,South,Dallas,5,234.14,1170.7,661.57,509.13,Bank Transfer
+ORD-001266,2025-07-04,CUST-0222,Drew Bailey,Printer Paper,Office Supplies,South,Miami,3,7.24,21.72,10.39,11.33,Credit Card
+ORD-001267,2024-10-17,CUST-0172,Drew Cooper,Office Chair,Furniture,South,Miami,4,346.55,1386.2,880.57,505.63,Debit Card
+ORD-001268,2025-08-22,CUST-0226,Jamie Bell,Printer Paper,Office Supplies,Central,Detroit,1,11.75,11.75,5.24,6.51,Digital Wallet
+ORD-001269,2024-03-23,CUST-0099,Emerson Hayes,Keyboard,Electronics,South,Atlanta,1,59.75,59.75,31.87,27.88,Cash
+ORD-001270,2025-05-09,CUST-0021,Rowan Carter,Headphones,Electronics,South,Dallas,3,113.52,340.56,189.99,150.57,Bank Transfer
+ORD-001271,2025-07-21,CUST-0229,Quinn Turner,Notebook,Office Supplies,West,San Francisco,3,9.13,27.39,10.71,16.68,Cash
+ORD-001272,2025-06-01,CUST-0151,Skyler Hayes,Stapler,Office Supplies,South,Dallas,3,17.7,53.1,21.87,31.23,Credit Card
+ORD-001273,2025-02-15,CUST-0001,Morgan Cooper,Stapler,Office Supplies,West,Los Angeles,3,20.27,60.81,27.04,33.77,Bank Transfer
+ORD-001274,2025-05-13,CUST-0133,Avery Bailey,Office Chair,Furniture,East,Boston,4,365.43,1461.72,1013.62,448.1,Credit Card
+ORD-001275,2024-01-15,CUST-0075,Reese Carter,Office Chair,Furniture,Central,Detroit,2,182.05,364.1,236.15,127.95,Cash
+ORD-001276,2025-08-18,CUST-0070,Sage Reed,Office Chair,Furniture,East,Boston,2,348.67,697.34,469.3,228.04,Credit Card
+ORD-001277,2025-08-30,CUST-0224,Riley Bennett,Standing Desk,Furniture,South,Atlanta,3,665.02,1995.06,1471.33,523.73,Bank Transfer
+ORD-001278,2025-05-11,CUST-0053,Jamie Price,Stapler,Office Supplies,West,San Francisco,4,21.24,84.96,35.09,49.87,Cash
+ORD-001279,2025-11-14,CUST-0212,Reese Bailey,Office Chair,Furniture,South,Dallas,2,153.87,307.74,213.17,94.57,Cash
+ORD-001280,2025-12-24,CUST-0103,Skyler Ward,Coffee Maker,Appliances,South,Miami,2,123.58,247.16,151.8,95.36,Debit Card
+ORD-001281,2024-06-29,CUST-0024,Reese Ward,Monitor,Electronics,South,Dallas,2,293.67,587.34,394.45,192.89,Digital Wallet
+ORD-001282,2024-05-15,CUST-0187,Parker Kelly,Coffee Maker,Appliances,Central,Chicago,1,62.4,62.4,37.84,24.56,Debit Card
+ORD-001283,2024-07-26,CUST-0029,Harper Cook,Monitor,Electronics,West,Phoenix,3,519.14,1557.42,1044.93,512.49,Credit Card
+ORD-001284,2024-11-19,CUST-0116,Parker Turner,Office Chair,Furniture,East,Boston,2,345.45,690.9,432.79,258.11,Bank Transfer
+ORD-001285,2025-04-04,CUST-0159,Morgan Turner,Desk Lamp,Furniture,Central,Detroit,2,84.32,168.64,87.5,81.14,Debit Card
+ORD-001286,2024-04-21,CUST-0087,Quinn Carter,Printer Paper,Office Supplies,South,Miami,1,15.15,15.15,7.21,7.94,Debit Card
+ORD-001287,2024-11-05,CUST-0014,Jamie Kelly,Laptop,Electronics,East,Baltimore,4,731.07,2924.28,2413.26,511.02,Credit Card
+ORD-001288,2025-01-22,CUST-0057,Jordan Ross,Pen Set,Office Supplies,Central,St. Louis,6,8.79,52.74,17.36,35.38,Credit Card
+ORD-001289,2025-04-30,CUST-0111,Avery Carter,Stapler,Office Supplies,East,Baltimore,4,14.97,59.88,24.32,35.56,Bank Transfer
+ORD-001290,2024-01-09,CUST-0043,Cameron Turner,Notebook,Office Supplies,Central,Minneapolis,3,6.12,18.36,6.88,11.48,Debit Card
+ORD-001291,2025-09-13,CUST-0124,Skyler James,Printer Paper,Office Supplies,South,Miami,3,6.78,20.34,8.87,11.47,Credit Card
+ORD-001292,2024-09-01,CUST-0096,Rowan Cooper,Standing Desk,Furniture,Central,Detroit,1,741.5,741.5,565.64,175.86,Bank Transfer
+ORD-001293,2024-04-25,CUST-0165,Jamie Cook,Office Chair,Furniture,Central,Minneapolis,3,321.76,965.28,615.56,349.72,Bank Transfer
+ORD-001294,2025-08-16,CUST-0073,Emerson Morgan,Notebook,Office Supplies,East,Baltimore,2,11.8,23.6,8.47,15.13,Cash
+ORD-001295,2025-07-03,CUST-0009,Avery Cook,Keyboard,Electronics,South,Atlanta,8,167.67,1341.36,724.27,617.09,Cash
+ORD-001296,2024-01-23,CUST-0040,Elliot Flores,Office Chair,Furniture,Central,St. Louis,1,412.05,412.05,271.16,140.89,Bank Transfer
+ORD-001297,2025-06-04,CUST-0125,Elliot Ward,Monitor,Electronics,South,Atlanta,2,453.56,907.12,618.88,288.24,Credit Card
+ORD-001298,2024-05-21,CUST-0086,Harper Diaz,Pen Set,Office Supplies,East,Philadelphia,2,20.51,41.02,13.69,27.33,Credit Card
+ORD-001299,2024-11-08,CUST-0060,Harper Price,Desk Lamp,Furniture,West,Seattle,1,42.39,42.39,21.41,20.98,Debit Card
+ORD-001300,2024-12-16,CUST-0216,Jamie Hayes,Headphones,Electronics,East,Boston,1,78.47,78.47,45.55,32.92,Bank Transfer
+ORD-001301,2025-12-05,CUST-0149,Cameron Bell,Desk Lamp,Furniture,East,Baltimore,2,62.99,125.98,64.84,61.14,Digital Wallet
+ORD-001302,2025-01-05,CUST-0027,Sage Gray,Notebook,Office Supplies,West,Los Angeles,1,5.7,5.7,2.2,3.5,Debit Card
+ORD-001303,2024-05-20,CUST-0194,Riley Flores,Stapler,Office Supplies,East,New York,7,26.61,186.27,81.35,104.92,Debit Card
+ORD-001304,2024-06-16,CUST-0179,Morgan Hayes,Notebook,Office Supplies,Central,Detroit,2,5.51,11.02,4.34,6.68,Bank Transfer
+ORD-001305,2024-12-23,CUST-0218,Elliot Parker,Stapler,Office Supplies,East,Baltimore,1,18.64,18.64,8.24,10.4,Cash
+ORD-001306,2024-04-30,CUST-0152,Cameron Price,Office Chair,Furniture,Central,Minneapolis,3,262.16,786.48,488.93,297.55,Debit Card
+ORD-001307,2024-09-27,CUST-0062,Parker Gray,Monitor,Electronics,South,Dallas,5,313.42,1567.1,1134.14,432.96,Cash
+ORD-001308,2025-11-14,CUST-0113,Harper Carter,Stapler,Office Supplies,East,Philadelphia,7,26.41,184.87,81.9,102.97,Cash
+ORD-001309,2025-01-30,CUST-0116,Parker Turner,Blender,Appliances,South,Atlanta,1,53.61,53.61,32.66,20.95,Bank Transfer
+ORD-001310,2025-07-16,CUST-0239,Drew Bailey,Stapler,Office Supplies,East,Baltimore,4,20.04,80.16,34.8,45.36,Bank Transfer
+ORD-001311,2025-09-17,CUST-0099,Emerson Hayes,Coffee Maker,Appliances,East,Philadelphia,3,212.38,637.14,382.47,254.67,Digital Wallet
+ORD-001312,2024-07-06,CUST-0217,Parker Carter,Monitor,Electronics,South,Atlanta,1,247.66,247.66,179.45,68.21,Debit Card
+ORD-001313,2024-02-17,CUST-0083,Taylor Diaz,Keyboard,Electronics,Central,Chicago,4,26.13,104.52,57.06,47.46,Digital Wallet
+ORD-001314,2024-09-21,CUST-0242,Emerson Gray,Blender,Appliances,Central,Detroit,3,44.92,134.76,77.87,56.89,Debit Card
+ORD-001315,2024-11-30,CUST-0067,Rowan Parker,Blender,Appliances,Central,Detroit,3,94.81,284.43,160.79,123.64,Digital Wallet
+ORD-001316,2024-08-11,CUST-0170,Reese Morgan,Office Chair,Furniture,South,Miami,1,285.85,285.85,193.89,91.96,Cash
+ORD-001317,2025-06-13,CUST-0179,Morgan Hayes,Desk Lamp,Furniture,West,Phoenix,3,78.09,234.27,116.02,118.25,Cash
+ORD-001318,2024-09-22,CUST-0113,Harper Carter,Printer Paper,Office Supplies,Central,Chicago,2,14.41,28.82,12.74,16.08,Digital Wallet
+ORD-001319,2025-09-08,CUST-0017,Harper Reed,Standing Desk,Furniture,East,Boston,1,850.79,850.79,626.89,223.9,Cash
+ORD-001320,2024-05-20,CUST-0108,Jordan Turner,Keyboard,Electronics,East,New York,4,172.83,691.32,397.03,294.29,Cash
+ORD-001321,2024-09-06,CUST-0153,Taylor Parker,Monitor,Electronics,South,Houston,2,345.47,690.94,504.52,186.42,Credit Card
+ORD-001322,2024-10-30,CUST-0060,Harper Price,Standing Desk,Furniture,East,Philadelphia,1,575.58,575.58,419.59,155.99,Bank Transfer
+ORD-001323,2024-10-28,CUST-0236,Logan Brooks,Notebook,Office Supplies,South,Atlanta,2,5.9,11.8,4.32,7.48,Cash
+ORD-001324,2025-06-09,CUST-0152,Cameron Price,Standing Desk,Furniture,South,Houston,2,740.66,1481.32,1100.23,381.09,Credit Card
+ORD-001325,2025-07-13,CUST-0230,Harper Hayes,Headphones,Electronics,West,Phoenix,2,254.24,508.48,277.74,230.74,Debit Card
+ORD-001326,2025-03-22,CUST-0052,Elliot Bailey,Coffee Maker,Appliances,West,Los Angeles,2,195.77,391.54,245.49,146.05,Digital Wallet
+ORD-001327,2025-04-30,CUST-0151,Skyler Hayes,Printer Paper,Office Supplies,South,Dallas,3,17.16,51.48,24.78,26.7,Cash
+ORD-001328,2024-05-09,CUST-0103,Skyler Ward,Blender,Appliances,South,Miami,1,62.5,62.5,35.44,27.06,Credit Card
+ORD-001329,2025-02-09,CUST-0092,Reese Bailey,Coffee Maker,Appliances,West,Los Angeles,1,107.55,107.55,63.78,43.77,Bank Transfer
+ORD-001330,2025-08-14,CUST-0029,Harper Cook,Monitor,Electronics,East,New York,5,354.23,1771.15,1186.36,584.79,Cash
+ORD-001331,2025-06-07,CUST-0155,Parker Parker,Keyboard,Electronics,Central,Chicago,1,109.64,109.64,59.99,49.65,Cash
+ORD-001332,2025-01-24,CUST-0082,Harper Ross,Coffee Maker,Appliances,East,Baltimore,8,56.79,454.32,283.5,170.82,Debit Card
+ORD-001333,2024-12-15,CUST-0116,Parker Turner,Notebook,Office Supplies,South,Atlanta,3,8.09,24.27,8.78,15.49,Cash
+ORD-001334,2024-10-04,CUST-0183,Reese Cook,Standing Desk,Furniture,Central,Minneapolis,2,360.16,720.32,526.06,194.26,Debit Card
+ORD-001335,2025-08-20,CUST-0244,Sage Hayes,Monitor,Electronics,West,Los Angeles,4,303.14,1212.56,827.85,384.71,Cash
+ORD-001336,2024-07-27,CUST-0244,Sage Hayes,Pen Set,Office Supplies,Central,Chicago,2,20.39,40.78,13.84,26.94,Debit Card
+ORD-001337,2025-01-08,CUST-0051,Rowan James,Monitor,Electronics,South,Atlanta,4,190.93,763.72,518.65,245.07,Debit Card
+ORD-001338,2025-08-20,CUST-0008,Rowan Flores,Headphones,Electronics,Central,St. Louis,2,122.92,245.84,138.0,107.84,Digital Wallet
+ORD-001339,2025-07-25,CUST-0061,Rowan Hayes,Headphones,Electronics,Central,Detroit,3,139.15,417.45,241.19,176.26,Bank Transfer
+ORD-001340,2024-07-28,CUST-0174,Drew Diaz,Pen Set,Office Supplies,East,Philadelphia,8,8.35,66.8,22.62,44.18,Digital Wallet
+ORD-001341,2024-02-22,CUST-0229,Quinn Turner,Monitor,Electronics,West,Seattle,7,262.03,1834.21,1226.64,607.57,Credit Card
+ORD-001342,2025-06-17,CUST-0135,Sage Bell,Printer Paper,Office Supplies,West,Seattle,5,7.11,35.55,16.39,19.16,Credit Card
+ORD-001343,2025-09-16,CUST-0209,Reese Flores,Laptop,Electronics,West,Phoenix,1,1051.26,1051.26,775.01,276.25,Bank Transfer
+ORD-001344,2025-09-17,CUST-0097,Morgan Gray,Headphones,Electronics,East,Boston,3,179.55,538.65,301.74,236.91,Bank Transfer
+ORD-001345,2025-07-06,CUST-0079,Sage Flores,Blender,Appliances,West,Los Angeles,1,179.21,179.21,104.06,75.15,Bank Transfer
+ORD-001346,2025-11-18,CUST-0164,Skyler Cook,Standing Desk,Furniture,West,San Francisco,3,543.41,1630.23,1158.17,472.06,Debit Card
+ORD-001347,2024-05-23,CUST-0046,Elliot Kelly,Desk Lamp,Furniture,Central,Chicago,1,87.95,87.95,47.63,40.32,Cash
+ORD-001348,2024-12-05,CUST-0218,Elliot Parker,Office Chair,Furniture,Central,Detroit,2,371.89,743.78,481.0,262.78,Debit Card
+ORD-001349,2024-07-26,CUST-0108,Jordan Turner,Stapler,Office Supplies,West,Phoenix,4,6.32,25.28,10.63,14.65,Cash
+ORD-001350,2024-07-26,CUST-0124,Skyler James,Pen Set,Office Supplies,Central,Chicago,3,21.18,63.54,23.37,40.17,Digital Wallet
+ORD-001351,2024-09-25,CUST-0168,Harper Price,Coffee Maker,Appliances,South,Houston,2,81.54,163.08,101.0,62.08,Digital Wallet
+ORD-001352,2024-12-27,CUST-0117,Parker Reed,Coffee Maker,Appliances,South,Miami,6,165.79,994.74,631.32,363.42,Digital Wallet
+ORD-001353,2024-03-25,CUST-0028,Morgan Diaz,Office Chair,Furniture,West,Seattle,5,140.84,704.2,492.08,212.12,Bank Transfer
+ORD-001354,2024-12-25,CUST-0002,Harper James,Pen Set,Office Supplies,Central,St. Louis,2,10.78,21.56,7.26,14.3,Digital Wallet
+ORD-001355,2024-03-04,CUST-0072,Alex Bennett,Notebook,Office Supplies,South,Dallas,5,9.08,45.4,17.23,28.17,Digital Wallet
+ORD-001356,2024-06-07,CUST-0016,Reese Kelly,Keyboard,Electronics,Central,St. Louis,2,103.28,206.56,120.28,86.28,Bank Transfer
+ORD-001357,2024-02-01,CUST-0097,Morgan Gray,Desk Lamp,Furniture,Central,Detroit,2,91.46,182.92,91.47,91.45,Debit Card
+ORD-001358,2024-07-09,CUST-0146,Jordan Bailey,Keyboard,Electronics,South,Dallas,4,137.55,550.2,285.28,264.92,Cash
+ORD-001359,2024-10-28,CUST-0043,Cameron Turner,Pen Set,Office Supplies,South,Dallas,1,10.34,10.34,3.75,6.59,Digital Wallet
+ORD-001360,2025-08-18,CUST-0166,Rowan Diaz,Notebook,Office Supplies,East,Philadelphia,3,7.05,21.15,7.95,13.2,Digital Wallet
+ORD-001361,2024-05-03,CUST-0112,Harper Brooks,Monitor,Electronics,South,Dallas,3,209.19,627.57,433.15,194.42,Digital Wallet
+ORD-001362,2024-03-21,CUST-0170,Reese Morgan,Keyboard,Electronics,South,Dallas,2,66.67,133.34,73.23,60.11,Bank Transfer
+ORD-001363,2024-02-09,CUST-0019,Sage Turner,Blender,Appliances,South,Miami,3,97.87,293.61,166.43,127.18,Cash
+ORD-001364,2025-11-19,CUST-0108,Jordan Turner,Monitor,Electronics,Central,St. Louis,4,513.49,2053.96,1503.6,550.36,Digital Wallet
+ORD-001365,2024-04-08,CUST-0026,Quinn Bell,Pen Set,Office Supplies,Central,Chicago,1,11.72,11.72,4.1,7.62,Cash
+ORD-001366,2024-01-29,CUST-0145,Casey Bennett,Laptop,Electronics,East,New York,3,1170.5,3511.5,2702.57,808.93,Bank Transfer
+ORD-001367,2024-10-12,CUST-0070,Sage Reed,Pen Set,Office Supplies,East,New York,2,11.5,23.0,7.9,15.1,Bank Transfer
+ORD-001368,2024-05-06,CUST-0070,Sage Reed,Coffee Maker,Appliances,Central,St. Louis,1,204.73,204.73,134.14,70.59,Digital Wallet
+ORD-001369,2024-04-27,CUST-0208,Riley Kelly,Stapler,Office Supplies,West,Los Angeles,1,22.12,22.12,9.32,12.8,Credit Card
+ORD-001370,2025-10-13,CUST-0083,Taylor Diaz,Blender,Appliances,Central,Detroit,3,106.18,318.54,189.52,129.02,Debit Card
+ORD-001371,2025-11-12,CUST-0104,Emerson Flores,Stapler,Office Supplies,South,Miami,1,23.47,23.47,9.6,13.87,Bank Transfer
+ORD-001372,2025-06-17,CUST-0123,Rowan Hayes,Pen Set,Office Supplies,East,Baltimore,3,9.87,29.61,10.39,19.22,Credit Card
+ORD-001373,2024-06-14,CUST-0063,Taylor Price,Monitor,Electronics,South,Miami,4,321.16,1284.64,858.97,425.67,Digital Wallet
+ORD-001374,2024-06-07,CUST-0081,Riley Cook,Office Chair,Furniture,East,Philadelphia,3,145.25,435.75,278.17,157.58,Credit Card
+ORD-001375,2025-05-14,CUST-0178,Sage Morgan,Pen Set,Office Supplies,East,New York,2,8.5,17.0,6.2,10.8,Digital Wallet
+ORD-001376,2024-09-09,CUST-0164,Skyler Cook,Standing Desk,Furniture,Central,Chicago,2,547.21,1094.42,825.72,268.7,Digital Wallet
+ORD-001377,2024-01-28,CUST-0136,Sage Brooks,Stapler,Office Supplies,East,Philadelphia,2,10.68,21.36,9.22,12.14,Cash
+ORD-001378,2024-03-26,CUST-0180,Emerson Bennett,Keyboard,Electronics,South,Miami,3,58.62,175.86,99.31,76.55,Bank Transfer
+ORD-001379,2024-09-11,CUST-0004,Emerson Cook,Keyboard,Electronics,East,Baltimore,1,105.51,105.51,55.35,50.16,Digital Wallet
+ORD-001380,2025-10-23,CUST-0244,Sage Hayes,Monitor,Electronics,East,Philadelphia,1,281.76,281.76,203.42,78.34,Cash
+ORD-001381,2025-05-09,CUST-0094,Harper Gray,Headphones,Electronics,Central,Minneapolis,1,45.39,45.39,27.41,17.98,Credit Card
+ORD-001382,2025-07-21,CUST-0126,Morgan James,Printer Paper,Office Supplies,West,Seattle,2,5.53,11.06,5.24,5.82,Debit Card
+ORD-001383,2024-11-21,CUST-0171,Parker Parker,Printer Paper,Office Supplies,East,Baltimore,6,10.27,61.62,28.09,33.53,Digital Wallet
+ORD-001384,2025-11-15,CUST-0023,Avery Bailey,Pen Set,Office Supplies,West,Seattle,2,15.19,30.38,10.45,19.93,Digital Wallet
+ORD-001385,2024-02-11,CUST-0240,Riley Kelly,Standing Desk,Furniture,West,San Francisco,1,303.12,303.12,219.09,84.03,Cash
+ORD-001386,2024-09-13,CUST-0038,Emerson Diaz,Printer Paper,Office Supplies,East,Boston,4,14.76,59.04,26.32,32.72,Digital Wallet
+ORD-001387,2024-07-11,CUST-0114,Casey Hayes,Coffee Maker,Appliances,Central,Chicago,3,92.55,277.65,179.56,98.09,Credit Card
+ORD-001388,2025-04-27,CUST-0018,Skyler Reed,Standing Desk,Furniture,Central,Detroit,1,498.18,498.18,350.32,147.86,Digital Wallet
+ORD-001389,2024-03-24,CUST-0115,Quinn Price,Standing Desk,Furniture,West,Seattle,2,409.51,819.02,594.23,224.79,Cash
+ORD-001390,2025-09-12,CUST-0243,Parker Bailey,Keyboard,Electronics,West,Phoenix,1,114.07,114.07,61.64,52.43,Cash
+ORD-001391,2024-08-29,CUST-0101,Harper Brooks,Headphones,Electronics,Central,Minneapolis,1,54.97,54.97,31.5,23.47,Credit Card
+ORD-001392,2024-09-05,CUST-0010,Taylor Bennett,Coffee Maker,Appliances,East,Boston,1,130.13,130.13,84.87,45.26,Credit Card
+ORD-001393,2024-05-03,CUST-0096,Rowan Cooper,Pen Set,Office Supplies,Central,Detroit,5,19.34,96.7,34.77,61.93,Digital Wallet
+ORD-001394,2024-02-09,CUST-0043,Cameron Turner,Blender,Appliances,East,Boston,1,82.01,82.01,50.97,31.04,Digital Wallet
+ORD-001395,2025-09-07,CUST-0102,Parker Cook,Notebook,Office Supplies,Central,Minneapolis,2,10.01,20.02,7.8,12.22,Cash
+ORD-001396,2024-09-21,CUST-0042,Elliot Turner,Headphones,Electronics,West,Los Angeles,3,111.97,335.91,194.56,141.35,Cash
+ORD-001397,2025-03-17,CUST-0034,Harper Parker,Desk Lamp,Furniture,West,San Francisco,2,49.38,98.76,50.59,48.17,Bank Transfer
+ORD-001398,2024-02-17,CUST-0140,Logan Ross,Notebook,Office Supplies,East,Boston,6,4.92,29.52,11.19,18.33,Digital Wallet
+ORD-001399,2024-03-23,CUST-0184,Drew Parker,Standing Desk,Furniture,South,Houston,2,508.01,1016.02,727.6,288.42,Debit Card
+ORD-001400,2024-01-08,CUST-0197,Elliot Diaz,Standing Desk,Furniture,West,San Francisco,3,314.37,943.11,707.74,235.37,Cash
+ORD-001401,2024-07-11,CUST-0209,Reese Flores,Headphones,Electronics,East,Boston,1,56.71,56.71,34.79,21.92,Bank Transfer
+ORD-001402,2025-03-20,CUST-0246,Casey Cooper,Blender,Appliances,West,Seattle,7,128.75,901.25,518.43,382.82,Bank Transfer
+ORD-001403,2024-02-21,CUST-0164,Skyler Cook,Headphones,Electronics,West,San Francisco,4,78.27,313.08,180.55,132.53,Cash
+ORD-001404,2025-01-15,CUST-0130,Taylor Ward,Notebook,Office Supplies,West,San Francisco,2,3.81,7.62,3.01,4.61,Digital Wallet
+ORD-001405,2025-11-02,CUST-0082,Harper Ross,Standing Desk,Furniture,East,New York,2,461.15,922.3,653.64,268.66,Debit Card
+ORD-001406,2024-04-30,CUST-0007,Elliot Bell,Laptop,Electronics,South,Dallas,6,1019.63,6117.78,4514.52,1603.26,Cash
+ORD-001407,2024-05-17,CUST-0062,Parker Gray,Monitor,Electronics,South,Atlanta,1,264.75,264.75,174.93,89.82,Debit Card
+ORD-001408,2024-06-20,CUST-0182,Riley James,Laptop,Electronics,Central,Minneapolis,1,1007.53,1007.53,829.76,177.77,Debit Card
+ORD-001409,2024-09-06,CUST-0149,Cameron Bell,Blender,Appliances,Central,St. Louis,1,175.76,175.76,110.14,65.62,Credit Card
+ORD-001410,2024-09-27,CUST-0128,Morgan Brooks,Notebook,Office Supplies,Central,Chicago,1,7.68,7.68,2.95,4.73,Credit Card
+ORD-001411,2024-08-06,CUST-0107,Jamie Hayes,Desk Lamp,Furniture,East,New York,3,18.37,55.11,27.42,27.69,Digital Wallet
+ORD-001412,2024-12-15,CUST-0023,Avery Bailey,Printer Paper,Office Supplies,South,Dallas,1,11.52,11.52,5.13,6.39,Debit Card
+ORD-001413,2024-08-06,CUST-0211,Skyler Brooks,Headphones,Electronics,South,Miami,1,73.95,73.95,42.74,31.21,Cash
+ORD-001414,2025-08-08,CUST-0173,Drew Bennett,Standing Desk,Furniture,South,Dallas,1,470.96,470.96,322.69,148.27,Bank Transfer
+ORD-001415,2024-02-25,CUST-0046,Elliot Kelly,Stapler,Office Supplies,Central,Chicago,5,7.32,36.6,15.71,20.89,Debit Card
+ORD-001416,2025-08-03,CUST-0050,Riley Cook,Standing Desk,Furniture,East,New York,4,728.01,2912.04,2115.64,796.4,Cash
+ORD-001417,2024-05-15,CUST-0176,Avery Turner,Monitor,Electronics,Central,Detroit,2,444.66,889.32,593.74,295.58,Digital Wallet
+ORD-001418,2024-04-05,CUST-0101,Harper Brooks,Keyboard,Electronics,South,Houston,2,134.55,269.1,150.47,118.63,Credit Card
+ORD-001419,2024-07-14,CUST-0231,Harper Bennett,Printer Paper,Office Supplies,Central,Chicago,1,7.77,7.77,3.71,4.06,Bank Transfer
+ORD-001420,2024-12-28,CUST-0150,Taylor Ross,Keyboard,Electronics,East,New York,4,148.23,592.92,329.38,263.54,Digital Wallet
+ORD-001421,2025-06-08,CUST-0217,Parker Carter,Headphones,Electronics,West,Seattle,2,76.11,152.22,84.69,67.53,Cash
+ORD-001422,2025-08-02,CUST-0023,Avery Bailey,Monitor,Electronics,East,Philadelphia,3,407.36,1222.08,876.44,345.64,Bank Transfer
+ORD-001423,2024-10-27,CUST-0238,Drew Turner,Keyboard,Electronics,East,Baltimore,4,93.82,375.28,202.16,173.12,Cash
+ORD-001424,2025-12-20,CUST-0115,Quinn Price,Keyboard,Electronics,South,Houston,2,115.84,231.68,134.71,96.97,Bank Transfer
+ORD-001425,2025-12-31,CUST-0120,Casey Price,Monitor,Electronics,East,Boston,7,171.73,1202.11,834.66,367.45,Debit Card
+ORD-001426,2025-08-22,CUST-0029,Harper Cook,Pen Set,Office Supplies,South,Atlanta,3,15.43,46.29,16.13,30.16,Cash
+ORD-001427,2025-06-12,CUST-0173,Drew Bennett,Coffee Maker,Appliances,South,Dallas,3,67.46,202.38,122.11,80.27,Cash
+ORD-001428,2024-04-24,CUST-0041,Morgan Ward,Keyboard,Electronics,East,Boston,2,142.49,284.98,158.8,126.18,Bank Transfer
+ORD-001429,2024-09-03,CUST-0035,Logan Flores,Headphones,Electronics,Central,Detroit,2,109.0,218.0,132.29,85.71,Credit Card
+ORD-001430,2025-03-19,CUST-0098,Rowan Bell,Notebook,Office Supplies,East,Baltimore,1,5.21,5.21,1.92,3.29,Credit Card
+ORD-001431,2025-06-17,CUST-0138,Cameron Turner,Office Chair,Furniture,West,Seattle,4,123.23,492.92,314.66,178.26,Cash
+ORD-001432,2024-07-10,CUST-0025,Parker Reed,Coffee Maker,Appliances,Central,Chicago,2,55.43,110.86,68.22,42.64,Debit Card
+ORD-001433,2024-08-26,CUST-0029,Harper Cook,Desk Lamp,Furniture,East,New York,1,69.95,69.95,34.72,35.23,Credit Card
+ORD-001434,2024-04-24,CUST-0085,Logan Ross,Keyboard,Electronics,South,Dallas,1,101.47,101.47,54.3,47.17,Cash
+ORD-001435,2025-11-12,CUST-0187,Parker Kelly,Laptop,Electronics,West,Los Angeles,6,1167.06,7002.36,5471.38,1530.98,Digital Wallet
+ORD-001436,2024-04-15,CUST-0093,Avery Parker,Headphones,Electronics,East,Boston,4,139.82,559.28,305.8,253.48,Cash
+ORD-001437,2025-02-20,CUST-0235,Drew Morgan,Blender,Appliances,East,Baltimore,2,97.39,194.78,118.86,75.92,Credit Card
+ORD-001438,2025-10-25,CUST-0012,Rowan Parker,Office Chair,Furniture,South,Houston,5,110.19,550.95,384.67,166.28,Debit Card
+ORD-001439,2025-08-18,CUST-0126,Morgan James,Office Chair,Furniture,South,Dallas,5,171.2,856.0,577.1,278.9,Cash
+ORD-001440,2024-11-21,CUST-0117,Parker Reed,Headphones,Electronics,West,Seattle,1,73.84,73.84,43.24,30.6,Digital Wallet
+ORD-001441,2024-04-30,CUST-0032,Parker Bell,Standing Desk,Furniture,Central,Chicago,1,291.84,291.84,204.45,87.39,Bank Transfer
+ORD-001442,2025-07-18,CUST-0128,Morgan Brooks,Desk Lamp,Furniture,West,Seattle,1,69.1,69.1,37.78,31.32,Bank Transfer
+ORD-001443,2024-07-26,CUST-0157,Alex Parker,Notebook,Office Supplies,East,Philadelphia,7,4.92,34.44,12.93,21.51,Debit Card
+ORD-001444,2024-06-08,CUST-0159,Morgan Turner,Laptop,Electronics,South,Atlanta,4,1319.32,5277.28,4356.37,920.91,Credit Card
+ORD-001445,2025-06-30,CUST-0021,Rowan Carter,Headphones,Electronics,East,Philadelphia,5,151.7,758.5,447.09,311.41,Credit Card
+ORD-001446,2024-03-02,CUST-0050,Riley Cook,Stapler,Office Supplies,East,Baltimore,7,20.51,143.57,62.99,80.58,Digital Wallet
+ORD-001447,2024-01-11,CUST-0231,Harper Bennett,Coffee Maker,Appliances,South,Dallas,1,189.82,189.82,119.68,70.14,Digital Wallet
+ORD-001448,2025-07-14,CUST-0200,Taylor Hayes,Standing Desk,Furniture,East,Boston,4,886.74,3546.96,2454.84,1092.12,Digital Wallet
+ORD-001449,2024-05-23,CUST-0249,Morgan James,Office Chair,Furniture,West,San Francisco,1,308.21,308.21,193.27,114.94,Cash
+ORD-001450,2024-03-13,CUST-0093,Avery Parker,Notebook,Office Supplies,Central,St. Louis,3,4.35,13.05,4.84,8.21,Credit Card
+ORD-001451,2024-06-27,CUST-0177,Skyler Brooks,Headphones,Electronics,Central,Chicago,6,88.52,531.12,314.7,216.42,Bank Transfer
+ORD-001452,2024-05-25,CUST-0146,Jordan Bailey,Coffee Maker,Appliances,West,Los Angeles,4,93.53,374.12,234.54,139.58,Debit Card
+ORD-001453,2025-07-27,CUST-0037,Harper Bennett,Printer Paper,Office Supplies,West,Phoenix,5,15.57,77.85,36.87,40.98,Digital Wallet
+ORD-001454,2024-06-26,CUST-0201,Sage Morgan,Office Chair,Furniture,East,New York,1,209.37,209.37,141.27,68.1,Bank Transfer
+ORD-001455,2025-01-20,CUST-0066,Parker Carter,Printer Paper,Office Supplies,South,Atlanta,2,10.21,20.42,9.56,10.86,Credit Card
+ORD-001456,2025-08-05,CUST-0047,Parker Brooks,Stapler,Office Supplies,Central,Minneapolis,2,16.66,33.32,14.37,18.95,Credit Card
+ORD-001457,2025-01-30,CUST-0107,Jamie Hayes,Coffee Maker,Appliances,South,Dallas,2,168.23,336.46,219.74,116.72,Credit Card
+ORD-001458,2025-04-11,CUST-0059,Morgan Ward,Stapler,Office Supplies,South,Dallas,3,15.03,45.09,19.36,25.73,Debit Card
+ORD-001459,2025-02-06,CUST-0071,Emerson Brooks,Keyboard,Electronics,South,Miami,6,144.23,865.38,463.74,401.64,Digital Wallet
+ORD-001460,2024-06-23,CUST-0195,Avery Parker,Keyboard,Electronics,South,Houston,4,135.73,542.92,314.52,228.4,Digital Wallet
+ORD-001461,2024-05-13,CUST-0231,Harper Bennett,Stapler,Office Supplies,South,Houston,2,23.65,47.3,19.68,27.62,Debit Card
+ORD-001462,2025-11-28,CUST-0003,Morgan Flores,Stapler,Office Supplies,Central,Minneapolis,1,12.54,12.54,5.24,7.3,Bank Transfer
+ORD-001463,2024-01-23,CUST-0152,Cameron Price,Coffee Maker,Appliances,Central,Chicago,3,200.74,602.22,354.77,247.45,Digital Wallet
+ORD-001464,2025-06-17,CUST-0026,Quinn Bell,Notebook,Office Supplies,South,Miami,7,11.42,79.94,30.64,49.3,Credit Card
+ORD-001465,2024-11-22,CUST-0047,Parker Brooks,Laptop,Electronics,South,Dallas,4,1239.99,4959.96,3867.05,1092.91,Digital Wallet
+ORD-001466,2025-01-22,CUST-0139,Logan Brooks,Office Chair,Furniture,West,Phoenix,1,255.77,255.77,164.0,91.77,Credit Card
+ORD-001467,2025-04-28,CUST-0193,Quinn Price,Headphones,Electronics,East,Baltimore,4,61.74,246.96,146.24,100.72,Debit Card
+ORD-001468,2025-06-08,CUST-0089,Quinn Parker,Laptop,Electronics,Central,Minneapolis,4,1019.28,4077.12,3354.67,722.45,Bank Transfer
+ORD-001469,2025-07-05,CUST-0084,Casey Carter,Monitor,Electronics,South,Miami,7,334.4,2340.8,1597.61,743.19,Digital Wallet
+ORD-001470,2024-06-21,CUST-0238,Drew Turner,Notebook,Office Supplies,South,Dallas,6,8.21,49.26,17.97,31.29,Bank Transfer
+ORD-001471,2024-11-19,CUST-0018,Skyler Reed,Desk Lamp,Furniture,Central,Minneapolis,1,20.33,20.33,11.07,9.26,Credit Card
+ORD-001472,2024-10-08,CUST-0041,Morgan Ward,Laptop,Electronics,East,Boston,3,1090.59,3271.77,2653.32,618.45,Bank Transfer
+ORD-001473,2025-02-15,CUST-0207,Alex James,Standing Desk,Furniture,West,Phoenix,3,698.13,2094.39,1539.54,554.85,Cash
+ORD-001474,2024-05-15,CUST-0093,Avery Parker,Keyboard,Electronics,East,New York,6,160.73,964.38,561.01,403.37,Cash
+ORD-001475,2025-10-01,CUST-0020,Drew Ross,Desk Lamp,Furniture,West,Phoenix,1,77.78,77.78,40.14,37.64,Bank Transfer
+ORD-001476,2024-10-26,CUST-0104,Emerson Flores,Blender,Appliances,East,Philadelphia,8,40.54,324.32,202.95,121.37,Digital Wallet
+ORD-001477,2025-07-18,CUST-0192,Sage Turner,Pen Set,Office Supplies,Central,Minneapolis,1,11.25,11.25,3.83,7.42,Debit Card
+ORD-001478,2024-01-20,CUST-0116,Parker Turner,Stapler,Office Supplies,Central,Chicago,1,13.19,13.19,5.4,7.79,Bank Transfer
+ORD-001479,2025-02-05,CUST-0109,Jordan Ward,Printer Paper,Office Supplies,West,Los Angeles,1,5.76,5.76,2.69,3.07,Debit Card
+ORD-001480,2024-04-28,CUST-0146,Jordan Bailey,Stapler,Office Supplies,South,Miami,4,20.59,82.36,36.05,46.31,Cash
+ORD-001481,2024-12-11,CUST-0105,Taylor Turner,Stapler,Office Supplies,East,Boston,5,10.14,50.7,21.3,29.4,Credit Card
+ORD-001482,2025-03-03,CUST-0190,Riley Hayes,Notebook,Office Supplies,West,Seattle,2,9.86,19.72,7.78,11.94,Credit Card
+ORD-001483,2024-08-20,CUST-0151,Skyler Hayes,Coffee Maker,Appliances,Central,Detroit,1,161.1,161.1,100.64,60.46,Credit Card
+ORD-001484,2025-05-31,CUST-0073,Emerson Morgan,Headphones,Electronics,South,Miami,4,55.15,220.6,130.19,90.41,Credit Card
+ORD-001485,2024-01-19,CUST-0113,Harper Carter,Standing Desk,Furniture,East,Baltimore,1,704.79,704.79,527.89,176.9,Bank Transfer
+ORD-001486,2025-07-15,CUST-0068,Taylor Parker,Blender,Appliances,West,San Francisco,2,156.98,313.96,182.9,131.06,Credit Card
+ORD-001487,2024-12-23,CUST-0219,Reese James,Monitor,Electronics,Central,Chicago,3,418.55,1255.65,867.8,387.85,Digital Wallet
+ORD-001488,2024-03-19,CUST-0243,Parker Bailey,Keyboard,Electronics,Central,Detroit,2,175.78,351.56,200.97,150.59,Digital Wallet
+ORD-001489,2025-04-17,CUST-0173,Drew Bennett,Stapler,Office Supplies,East,New York,1,22.1,22.1,9.4,12.7,Cash
+ORD-001490,2024-01-15,CUST-0152,Cameron Price,Office Chair,Furniture,Central,Detroit,1,235.93,235.93,160.82,75.11,Bank Transfer
+ORD-001491,2025-03-01,CUST-0141,Logan Price,Blender,Appliances,South,Dallas,1,128.24,128.24,78.2,50.04,Debit Card
+ORD-001492,2025-04-09,CUST-0232,Taylor Carter,Notebook,Office Supplies,Central,Chicago,3,4.26,12.78,4.95,7.83,Debit Card
+ORD-001493,2025-09-09,CUST-0008,Rowan Flores,Keyboard,Electronics,South,Atlanta,5,138.75,693.75,391.18,302.57,Debit Card
+ORD-001494,2024-10-04,CUST-0034,Harper Parker,Office Chair,Furniture,West,San Francisco,1,291.29,291.29,191.56,99.73,Bank Transfer
+ORD-001495,2024-05-11,CUST-0106,Quinn Morgan,Headphones,Electronics,South,Atlanta,4,206.3,825.2,504.27,320.93,Debit Card
+ORD-001496,2025-06-04,CUST-0064,Elliot Bailey,Desk Lamp,Furniture,Central,Minneapolis,2,64.9,129.8,71.04,58.76,Digital Wallet
+ORD-001497,2024-09-22,CUST-0205,Avery Flores,Headphones,Electronics,South,Houston,7,52.79,369.53,203.94,165.59,Digital Wallet
+ORD-001498,2025-06-25,CUST-0095,Skyler Ross,Standing Desk,Furniture,South,Miami,2,485.94,971.88,666.48,305.4,Bank Transfer
+ORD-001499,2024-09-19,CUST-0146,Jordan Bailey,Keyboard,Electronics,South,Atlanta,1,77.71,77.71,43.96,33.75,Digital Wallet
+ORD-001500,2024-05-05,CUST-0213,Rowan Ward,Monitor,Electronics,East,Baltimore,4,269.56,1078.24,715.38,362.86,Credit Card
